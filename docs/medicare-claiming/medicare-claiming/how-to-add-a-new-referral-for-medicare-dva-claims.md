@@ -30,7 +30,7 @@ On this page, you are able to add the referral details. You can even attach the 
 
 3\. Fill in the relevant details and then click on the Save button.
 
-**![](../../assets/images/51024563966.png){ loading=lazy }**
+**![](../../assets/images/51024563966.png){ width="665" loading=lazy }**
 
 **If the Referral Consultant's details are new to the clinic**
 

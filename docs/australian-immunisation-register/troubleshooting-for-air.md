@@ -6,7 +6,7 @@ Participating health professionals may utilise the services and information prov
 
 If your PRODA connection with Neo is not properly set up, then it may be why you cannot put through AIR encounters.  To ensure you have properly set up your connection with PRODA, please follow this guide by clicking on the link [here](../proda-account/how-to-connect-to-your-proda-account-new-medicare.md)[.](../proda-account/how-to-connect-to-your-proda-account-new-medicare.md)
 
-![](../assets/images/51161367865.png){ loading=lazy }
+![](../assets/images/51161367865.png){ width="530" loading=lazy }
 
 ---
 

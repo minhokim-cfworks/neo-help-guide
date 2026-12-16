@@ -18,7 +18,7 @@ On this page, you will see all the clinics that are within your system. Here you
 
 4\. Press on the 'Edit' pencil and paper button.
 
-![](../../assets/images/51009558674.png){ loading=lazy }
+![](../../assets/images/51009558674.png){ width="673" loading=lazy }
 
 ## Filling in the clinic online booking availability
 

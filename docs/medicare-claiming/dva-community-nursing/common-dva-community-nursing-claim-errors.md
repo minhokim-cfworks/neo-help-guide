@@ -8,13 +8,13 @@ This page will show you the different types of error messages that appear on com
 
 2\. Select or search for a patient.
 
-[![](../../assets/images/51160018020.png){ loading=lazy }](../../assets/images/51009609492.png)
+[![](../../assets/images/51160018020.png){ width="366" loading=lazy }](../../assets/images/51009609492.png)
 
 **Medicare page**
 
 3\. Click on the Medicare button to go the claiming page.
 
-![](../../assets/images/51160018025.jpeg){ loading=lazy }
+![](../../assets/images/51160018025.jpeg){ width="634" loading=lazy }
 
 **Choosing the failed or complete - not paid claim**
 

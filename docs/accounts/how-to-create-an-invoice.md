@@ -6,7 +6,7 @@ There are different ways of creating an invoice which includes making it from yo
 
 1\. From the left-hand menu, click on **Appointments**
 
-![](../assets/images/51009558737.png){ loading=lazy }
+![](../assets/images/51009558737.png){ width="331" loading=lazy }
 
 ## Creating an invoice from an appointment
 
@@ -14,7 +14,7 @@ You can create an invoice from an existing appointment, for example. After you f
 
 2\. Double click on the existing appointment.
 
-![](../assets/images/51009558738.png){ loading=lazy }
+![](../assets/images/51009558738.png){ width="259" loading=lazy }
 
 3\. Click on the new button
 
@@ -26,7 +26,7 @@ You can create an invoice from an existing appointment, for example. After you f
 
 5\. (Patient information will be automatically filled in). Fill in the product item and other information. Then click on the save button.
 
-![](../assets/images/51009558746.jpeg){ loading=lazy }
+![](../assets/images/51009558746.jpeg){ width="567" loading=lazy }
 
 ## Creating an invoice from accounts
 
@@ -34,18 +34,18 @@ You can create an invoice straight from the accounts screen, which this screen w
 
 6\. Click on the accounts button to make it expand into two options.
 
-![](../assets/images/51009558742.png){ loading=lazy }
+![](../assets/images/51009558742.png){ width="292" loading=lazy }
 
 7\. Click on the invoices button.
 
-![](../assets/images/51009558741.png){ loading=lazy }
+![](../assets/images/51009558741.png){ width="323" loading=lazy }
 
 8\. Click on the create invoice button to create a new invoice.
 
-![](../assets/images/51009558740.png){ loading=lazy }
+![](../assets/images/51009558740.png){ width="354" loading=lazy }
 
 9\. Fill in all relevant details which includes the following required information:                      Due Date, Patient, Consultant.
 
 10\. Press on the 'Save' button.
 
-![](../assets/images/51009558745.jpeg){ loading=lazy }
+![](../assets/images/51009558745.jpeg){ width="433" loading=lazy }

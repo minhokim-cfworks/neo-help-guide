@@ -6,7 +6,7 @@ During the bulk-creating process of claims for arrived appointments, the payee p
 
 1\. Click on the Settings button within the left-hand side menu.
 
-![](../../assets/images/51248431845.png){ loading=lazy }
+![](../../assets/images/51248431845.png){ width="195" loading=lazy }
 
 ## Finding the Clinic
 
@@ -16,7 +16,7 @@ NEO will automatically input the payee provider number based on the selected cli
 
 3\. Click on the 'edit' button within the clinic tile.
 
-![](../../assets/images/51248432004.png){ loading=lazy }
+![](../../assets/images/51248432004.png){ width="540" loading=lazy }
 
 4\. Select the 'Default Payee Provider Number' then click on the 'Save button.
 

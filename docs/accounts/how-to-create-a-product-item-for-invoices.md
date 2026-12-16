@@ -2,11 +2,11 @@
 
 ## Going to the settings page
 
-![](../assets/images/51009857491.png){ loading=lazy }
+![](../assets/images/51009857491.png){ width="276" loading=lazy }
 
 ## Going to the product item page
 
-![](../assets/images/51009857498.png){ loading=lazy }
+![](../assets/images/51009857498.png){ width="444" loading=lazy }
 
 ## Creating a product item
 

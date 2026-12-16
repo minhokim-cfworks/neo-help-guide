@@ -4,7 +4,7 @@
 
 1\. Click on the settings tab on the left hand menu.
 
-![](../../assets/images/51009656446.png){ loading=lazy }
+![](../../assets/images/51009656446.png){ width="185" loading=lazy }
 
 ## Go to the Appointment Types page
 
@@ -12,7 +12,7 @@ You will be able to toggle between single and class appointments through the app
 
 2\. Click on the appointment types button within the appointments tile.
 
-![](../../assets/images/51009656489.png){ loading=lazy }
+![](../../assets/images/51009656489.png){ width="461" loading=lazy }
 
 ## Select an Appointment Type
 

@@ -6,7 +6,7 @@ The appointments feature within Neo includes recurring appointments with options
 
 1\. Click on the Recurrence checkbox when in the single booking tab when creating an appointment.
 
-**![](../../assets/images/51135654530.png){ loading=lazy }**
+**![](../../assets/images/51135654530.png){ width="600" loading=lazy }**
 
 - Daily = Appointment will be created daily at the selected time.
 

@@ -6,7 +6,7 @@ This page will show you how to create a link between two patients. E.G.A child p
 
 1\. From the left-hand menu, click on **Patient.**
 
-![](../../assets/images/51009609492.png){ loading=lazy }
+![](../../assets/images/51009609492.png){ width="366" loading=lazy }
 
 ## Selecting the patient
 

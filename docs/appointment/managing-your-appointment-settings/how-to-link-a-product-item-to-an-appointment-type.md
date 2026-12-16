@@ -6,13 +6,13 @@ To change the appointment type settings go to the settings page.
 
 1\. Click on the settings tab on the left hand menu.
 
-![](../../assets/images/51009620654.png){ loading=lazy }
+![](../../assets/images/51009620654.png){ width="186" loading=lazy }
 
 ## Click on the Appointment Types button
 
 2\. Click on the Appointment Types button within the Appointments tile.
 
-![](../../assets/images/51009620734.png){ loading=lazy }
+![](../../assets/images/51009620734.png){ width="394" loading=lazy }
 
 ## Click on the appointment that needs to be linked with a product item.
 

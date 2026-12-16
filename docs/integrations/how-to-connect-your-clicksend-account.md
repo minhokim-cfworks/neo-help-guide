@@ -18,7 +18,7 @@ With a ClickSend account, you will be able to send your treatment notes as faxes
 
 3\. Click on the 'Connect' button.
 
-![](../assets/images/51009608661.png){ loading=lazy }
+![](../assets/images/51009608661.png){ width="665" loading=lazy }
 
 ## Filling in your ClickSend account settings
 

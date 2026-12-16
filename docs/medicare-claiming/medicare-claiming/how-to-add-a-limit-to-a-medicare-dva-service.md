@@ -6,7 +6,7 @@ This page will show you how to create a limit for a Medicare / DVA product item.
 
 1\. From the left-hand menu, click on Settings.
 
-![](../../assets/images/51009609242.png){ loading=lazy }
+![](../../assets/images/51009609242.png){ width="163" loading=lazy }
 
 ## Going to the product items page
 
@@ -34,4 +34,4 @@ Based on the Medicare/DVA service you can put in the relevant limit on the produ
 
 6\. Click on the save button.
 
-![](../../assets/images/51009609246.png){ loading=lazy }
+![](../../assets/images/51009609246.png){ width="1071" loading=lazy }

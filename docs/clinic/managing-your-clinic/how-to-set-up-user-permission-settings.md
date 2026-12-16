@@ -22,7 +22,7 @@ You can set a consultant's or any user's permission setting so that you have com
 
 4\. Click on the edit button to be able to edit the users permssions.
 
-![](../../assets/images/51009561795.png){ loading=lazy }
+![](../../assets/images/51009561795.png){ width="667" loading=lazy }
 
 ## Selecting the user's permission
 

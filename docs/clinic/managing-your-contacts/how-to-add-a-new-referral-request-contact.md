@@ -6,7 +6,7 @@ External referral contacts can be all saved in the system so that you can easily
 
 1\. From the left-hand menu, click on the **Contacts**tab.
 
-![](../../assets/images/51166236336.png){ loading=lazy }
+![](../../assets/images/51166236336.png){ width="164" loading=lazy }
 
 2\. Click on the 'Create Contact' drop-down menu.
 
@@ -22,7 +22,7 @@ External referral contacts can be all saved in the system so that you can easily
 
 5\. Click on the create button for Provider numbers.
 
-![](../../assets/images/51166236927.png){ loading=lazy }
+![](../../assets/images/51166236927.png){ width="484" loading=lazy }
 
 6\. Enter in the Provider Number and Clinic (If inputted into the system) then click on the 'Save' button.
 

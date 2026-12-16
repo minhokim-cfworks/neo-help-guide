@@ -6,7 +6,7 @@ Neo's default time system is set to 24 hour time however if you want to change t
 
 1\. On the top right hand corner, click on your 'User Profile' by clicking on your name.
 
-![](../assets/images/51130980630.png){ loading=lazy }
+![](../assets/images/51130980630.png){ width="449" loading=lazy }
 
 ## Editing the Time Format
 

@@ -8,7 +8,7 @@ This page will show you how to create a Medicare / DVA claim by going through th
 
 2\. Select or search for a patient.
 
-![](../../assets/images/51009609492.png){ loading=lazy }
+![](../../assets/images/51009609492.png){ width="366" loading=lazy }
 
 **New Medicare page**
 
@@ -40,7 +40,7 @@ Medicare requires specific information for a claim to be processed. The followin
 
 ## Depending on the claim, you may need to add the referral for the claim.
 
-![](../../assets/images/51009609494.png){ loading=lazy }
+![](../../assets/images/51009609494.png){ width="1126" loading=lazy }
 
 6\. Press the 'Save' button to save the claim
 

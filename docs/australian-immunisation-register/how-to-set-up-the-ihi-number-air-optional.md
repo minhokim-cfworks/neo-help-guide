@@ -10,13 +10,13 @@ The ihi number is an optional identifier that should be inputted with the treatm
 
 1\. From the left-hand menu, click on **Patients.**
 
-![](../assets/images/51025708316.png){ loading=lazy }
+![](../assets/images/51025708316.png){ width="162" loading=lazy }
 
 ## Selecting the relevant Patient
 
 2\. Click on the relevant Patient by clicking on the name or the 'eye' icon.
 
-**![](../assets/images/51025708385.png){ loading=lazy }**
+**![](../assets/images/51025708385.png){ width="631" loading=lazy }**
 
 ## Editing the Patient Medicare Details
 
@@ -24,9 +24,9 @@ The ihi number is an optional identifier that should be inputted with the treatm
 
 4\. Click on the edit button within the 'Medicare Details' box.
 
-![](../assets/images/51025779592.png){ loading=lazy }
+![](../assets/images/51025779592.png){ width="394" loading=lazy }
 
-**![](../assets/images/51025708490.png){ loading=lazy }**
+**![](../assets/images/51025708490.png){ width="386" loading=lazy }**
 
 ## Inputting the Patient's ihi number
 
@@ -36,7 +36,7 @@ You can input the patient's ihi number in the field marked below in the screensh
 
 6\. Then, click on the 'save' button.
 
-**![](../assets/images/51025708528.png){ loading=lazy }**
+**![](../assets/images/51025708528.png){ width="572" loading=lazy }**
 
 ---
 

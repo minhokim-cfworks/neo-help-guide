@@ -16,4 +16,4 @@ There are various ways in which why a claim may have an error. The error message
 
 1\. Click on the 'Fix errors' button.
 
-![](../../assets/images/51027714096.png){ loading=lazy }
+![](../../assets/images/51027714096.png){ width="550" loading=lazy }

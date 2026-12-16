@@ -6,7 +6,7 @@ This page will show you how to add the telehealth details for treatment consulta
 
 1\. From the left-hand menu, click on **Consultants**
 
-![](../../assets/images/51016677739.png){ loading=lazy }
+![](../../assets/images/51016677739.png){ width="238" loading=lazy }
 
 ## Filling in the Consultant's telehealth details
 

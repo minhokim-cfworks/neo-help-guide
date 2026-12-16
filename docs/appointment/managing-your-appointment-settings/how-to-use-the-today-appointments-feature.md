@@ -10,11 +10,11 @@ Once you first log into the system the photo displayed below will either be fill
 
 The tile below is displayed when you click on the switch view button. Clicking on the PDF button will open the Consultants Appointments for today. The 'Eye' button will view the consultant's appointments for today as a grid that will list out all the appointments.
 
-![](../../assets/images/51077569596.png){ loading=lazy }
+![](../../assets/images/51077569596.png){ width="718" loading=lazy }
 
 Once in the grid view, you can select a date range so that you can download/print the PDF version of all the appointments for the selected days.
 
-![](../../assets/images/51077570105.png){ loading=lazy }
+![](../../assets/images/51077570105.png){ width="718" loading=lazy }
 
 ## Selecting a Date Range for individual Consultants
 

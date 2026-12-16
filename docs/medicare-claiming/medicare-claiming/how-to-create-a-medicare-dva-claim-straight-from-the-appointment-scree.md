@@ -6,7 +6,7 @@ Once on the appointment screen, double click on the appointment that you wish to
 
 1\. Click on the new button.
 
-![](../../assets/images/51009616906.png){ loading=lazy }
+![](../../assets/images/51009616906.png){ width="583" loading=lazy }
 
 **Click on the relevant claim you wish to claim for.**
 
@@ -14,4 +14,4 @@ You can only click on this button if the appointment type is linked to a Medicar
 
 2\. Click on the relevant claim button.
 
-![](../../assets/images/51009616978.png){ loading=lazy }
+![](../../assets/images/51009616978.png){ width="481" loading=lazy }

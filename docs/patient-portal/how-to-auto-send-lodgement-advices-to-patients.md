@@ -6,13 +6,13 @@ This page will guide you on how to auto-send a patient's Medicare Lodgement Advi
 
 1\. On the left hand menu, click on the Settings tab.
 
-![](../assets/images/51040091341.png){ loading=lazy }
+![](../assets/images/51040091341.png){ width="167" loading=lazy }
 
 ## Going to the Clinics section
 
 2\. Click on the Clinics button within the Clinics' tile.
 
-![](../assets/images/51040092433.png){ loading=lazy }
+![](../assets/images/51040092433.png){ width="337" loading=lazy }
 
 ## Selecting a Clinic
 

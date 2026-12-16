@@ -4,7 +4,7 @@
 
 1\. Press on the 'Settings' button.
 
-![](../../assets/images/51010634624.png){ loading=lazy }
+![](../../assets/images/51010634624.png){ width="219" loading=lazy }
 
 ## Going to the Clinic settings page
 
@@ -14,7 +14,7 @@ The online registration forms are specific to each clinic. If you have multiple 
 
 3\. Select the clinic that the patient needs to register for.
 
-![](../../assets/images/51010634651.png){ loading=lazy }
+![](../../assets/images/51010634651.png){ width="440" loading=lazy }
 
 ## Selecting a clinic and selecting the Online Registration page
 

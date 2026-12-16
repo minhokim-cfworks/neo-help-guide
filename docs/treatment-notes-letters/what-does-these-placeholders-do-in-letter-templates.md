@@ -8,7 +8,7 @@ Letter template placeholders were implemented so that treatment consultants coul
 
 1\. Click on the settings tab on the left hand menu.
 
-![](../assets/images/51009620654.png){ loading=lazy }
+![](../assets/images/51009620654.png){ width="186" loading=lazy }
 
 ## Click on the Letters button
 
@@ -28,4 +28,4 @@ You can either edit an exisiting letter template or create a new letter template
 
 The main difference between Consultant and Referral is that the Consultant section would input information from the Treatment Consultant (User) that is logged in. The referral placeholders would fill in information when creating the letter itself where the user will be able to select the relevant referral consultant.
 
-![](../assets/images/51059742247.png){ loading=lazy }
+![](../assets/images/51059742247.png){ width="479" loading=lazy }

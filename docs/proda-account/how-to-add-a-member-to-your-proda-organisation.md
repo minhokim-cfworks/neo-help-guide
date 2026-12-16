@@ -8,13 +8,13 @@ Adding a member to your PRODA organisation will allow the individual to connect 
 
 2\. Go to your Organisation.
 
-![](../assets/images/51035574019.png){ loading=lazy }
+![](../assets/images/51035574019.png){ width="481" loading=lazy }
 
 ## Going to your Organisation
 
 3\. Click on your Organisation.
 
-![](../assets/images/51036740569.png){ loading=lazy }
+![](../assets/images/51036740569.png){ width="576" loading=lazy }
 
 ## Adding a member
 
@@ -22,7 +22,7 @@ Adding a member to your PRODA organisation will allow the individual to connect 
 
 5\. Then click on the 'Add Member' button.
 
-![](../assets/images/51036740780.png){ loading=lazy }
+![](../assets/images/51036740780.png){ width="487" loading=lazy }
 
 ## Finding the member
 
@@ -30,4 +30,4 @@ Adding You will need to find the individual first by inputting in their RA numbe
 
 6\. Input the details of the individual in the fields below then click on the Search button.
 
-![](../assets/images/51036740785.png){ loading=lazy }
+![](../assets/images/51036740785.png){ width="502" loading=lazy }

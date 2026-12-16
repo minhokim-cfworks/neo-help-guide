@@ -6,19 +6,19 @@ Neo's default unavailable slots for appointments are at a 25% opacity level. You
 
 1\. From the left-hand menu, click on **Appointments**
 
-![](../../assets/images/51130975698.png){ loading=lazy }
+![](../../assets/images/51130975698.png){ width="191" loading=lazy }
 
 ## Going to Clinics
 
 2\. Click on Clinics.
 
-![](../../assets/images/51130975724.png){ loading=lazy }
+![](../../assets/images/51130975724.png){ width="325" loading=lazy }
 
 ## Selecting the associated clinic
 
 3\. Click on the clinic that you want the appointment slots to be darker for.
 
-![](../../assets/images/51130975743.png){ loading=lazy }
+![](../../assets/images/51130975743.png){ width="565" loading=lazy }
 
 ## Editing the appointment settings
 

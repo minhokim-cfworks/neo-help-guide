@@ -65,13 +65,18 @@ class Conv(MarkdownConverter):
     def convert_img(self, el, text, parent_tags=None, **kw):
         src = el.get('src', '')
         if not src: return ''
-        return f'\n\n![]({src}){{ loading=lazy }}\n\n'
+        w = el.get('width')
+        attrs = (f'width="{w}" ' if w else '') + 'loading=lazy'
+        return f'\n\n![]({src}){{ {attrs} }}\n\n'
 
 def clean(desc, page):
     soup = BeautifulSoup(desc, 'html.parser')
+    for t in soup.find_all('img'):
+        w = re.search(r'(?<![-\w])width:\s*(\d+)px', t.get('style', ''))
+        if w: t['width'] = w.group(1)
     for t in soup.find_all(True):
         for att in list(t.attrs):
-            if att not in ('href', 'src', 'colspan', 'rowspan'): del t[att]
+            if att not in ('href', 'src', 'colspan', 'rowspan', 'width'): del t[att]
     for t in soup.find_all(['h1', 'h2']):
         if not t.get_text(strip=True) and not t.find('img'): t.decompose(); continue
         if t.find('img'):

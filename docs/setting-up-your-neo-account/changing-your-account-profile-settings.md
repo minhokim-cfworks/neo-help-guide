@@ -14,7 +14,7 @@ Your profile will contain your First Name, Last Name, Email, and Phone Number. F
 
 2\. Click on the Edit button to change the setting.
 
-![](../assets/images/51009551208.png){ loading=lazy }
+![](../assets/images/51009551208.png){ width="915" loading=lazy }
 
 ## Changing your password
 
@@ -24,7 +24,7 @@ On this page, you are able to change the password for your account with the hint
 
 4\. Press on the 'Change Password' button.
 
-![](../assets/images/51009551209.png){ loading=lazy }
+![](../assets/images/51009551209.png){ width="911" loading=lazy }
 
 ## Changing your logging in method
 
@@ -32,4 +32,4 @@ Turning on or off the two-factor authentication will change the way that you log
 
 5\. Click on the 'Enable' button, if you wish to toggle on or off.
 
-![](../assets/images/51009551207.png){ loading=lazy }
+![](../assets/images/51009551207.png){ width="916" loading=lazy }

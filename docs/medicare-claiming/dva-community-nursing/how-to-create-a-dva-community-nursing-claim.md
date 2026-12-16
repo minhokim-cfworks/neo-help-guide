@@ -8,7 +8,7 @@ This page will show you how to create a Medicare / DVA claim by going through th
 
 2\. Select or search for a patient.
 
-[![](../../assets/images/51157890429.png){ loading=lazy }](../../assets/images/51009609492.png)
+[![](../../assets/images/51157890429.png){ width="366" loading=lazy }](../../assets/images/51009609492.png)
 
 **Medicare page**
 
@@ -16,7 +16,7 @@ This page shows you all the claims that have been made for the patient. You can 
 
 3\. Click on the Medicare button to go the claiming page.
 
-![](../../assets/images/51157890861.png){ loading=lazy }
+![](../../assets/images/51157890861.png){ width="634" loading=lazy }
 
 **Choosing DVA claim**
 

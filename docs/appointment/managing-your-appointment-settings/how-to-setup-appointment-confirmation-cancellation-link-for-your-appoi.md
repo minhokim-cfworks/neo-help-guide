@@ -4,7 +4,7 @@
 
 1\. From the left-hand menu, click on Settings.
 
-![](../../assets/images/51078633256.png){ loading=lazy }
+![](../../assets/images/51078633256.png){ width="163" loading=lazy }
 
 ## Reminders page within the appointments tile
 

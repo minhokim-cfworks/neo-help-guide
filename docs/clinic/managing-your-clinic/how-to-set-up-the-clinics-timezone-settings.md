@@ -4,7 +4,7 @@
 
 1\. Click on the settings button from the left hand menu.
 
-![](../../assets/images/51009657200.png){ loading=lazy }
+![](../../assets/images/51009657200.png){ width="191" loading=lazy }
 
 ## Going to the Clinics page
 

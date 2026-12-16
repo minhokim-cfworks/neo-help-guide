@@ -20,7 +20,7 @@
 
 - The processing status shows claims that have been sent to Medicare and are being processed within Medicare's processes.
 
-**![](../../assets/images/51025571384.png){ loading=lazy }**
+**![](../../assets/images/51025571384.png){ width="232" loading=lazy }**
 
 ---
 

@@ -8,11 +8,11 @@ This page will guide you on how to use the Auto Create claim feature specificall
 
 2\. Select or search for a patient.
 
-[![](../../assets/images/51260042168.png){ loading=lazy }](../../assets/images/51009609492.png)
+[![](../../assets/images/51260042168.png){ width="366" loading=lazy }](../../assets/images/51009609492.png)
 
 3\. Click on the Medicare button to go the claiming page.
 
-![](../../assets/images/51260042176.jpeg){ loading=lazy }
+![](../../assets/images/51260042176.jpeg){ width="634" loading=lazy }
 
 4\. Click on the PLUS button or the different options to start the Medicare claiming process.
 

@@ -34,13 +34,13 @@ This step allows your organisation to communicate with Medicare.
 
 9\. Accept the Terms and Conditions and click 'Accept'.
 
-![](../assets/images/51026657118.png){ loading=lazy }
+![](../assets/images/51026657118.png){ width="590" loading=lazy }
 
 ![](../assets/images/51026656579.png){ loading=lazy }
 
-**![](../assets/images/51026660745.png){ loading=lazy }**
+**![](../assets/images/51026660745.png){ width="595" loading=lazy }**
 
-**![](../assets/images/51026663284.png){ loading=lazy }**
+**![](../assets/images/51026663284.png){ width="584" loading=lazy }**
 
 10\. Click on the 'No' checkbox for the PKI Site certificate.
 
@@ -60,11 +60,11 @@ This step creates a virtual device within PRODA to allow communication between M
 
 15\. Once clicking on 'Register Device', there will be 3 sections in which have to be saved separately. This is crucial as these numbers and letters will disappear when you go out of the webpage. (So please write this down somewhere, or you will have to repeat this step).
 
-![](../assets/images/51019241552.png){ loading=lazy }
+![](../assets/images/51019241552.png){ width="545" loading=lazy }
 
-![](../assets/images/51019241563.png){ loading=lazy }
+![](../assets/images/51019241563.png){ width="558" loading=lazy }
 
-![](../assets/images/51019241587.png){ loading=lazy }
+![](../assets/images/51019241587.png){ width="557" loading=lazy }
 
 \* Make sure to enter the codes that are on your webpage, not the ones in this image\*
 
@@ -80,10 +80,10 @@ Now after writing down the activation code and RA codes, it's time to enter thes
 
 19\. Then click on the 'Save' button.
 
-![](../assets/images/51019243143.png){ loading=lazy }
+![](../assets/images/51019243143.png){ width="151" loading=lazy }
 
-![](../assets/images/51019243172.png){ loading=lazy }
+![](../assets/images/51019243172.png){ width="266" loading=lazy }
 
-![](../assets/images/51019243193.png){ loading=lazy }
+![](../assets/images/51019243193.png){ width="479" loading=lazy }
 
-![](../assets/images/51019243202.png){ loading=lazy }
+![](../assets/images/51019243202.png){ width="618" loading=lazy }

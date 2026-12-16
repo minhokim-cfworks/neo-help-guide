@@ -2,7 +2,7 @@
 
 ## Go to your settings page
 
-![](../../assets/images/51009838800.png){ loading=lazy }
+![](../../assets/images/51009838800.png){ width="264" loading=lazy }
 
 ## Go to Appointment types
 

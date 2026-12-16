@@ -6,13 +6,13 @@
 
 1\. From the left-hand menu, click on **Patients.**
 
-![](../assets/images/51024253351.png){ loading=lazy }
+![](../assets/images/51024253351.png){ width="156" loading=lazy }
 
 ## Selecting the patient
 
 2\. Click on the 'Eye' icon or the name of the patient.
 
-![](../assets/images/51024253353.png){ loading=lazy }
+![](../assets/images/51024253353.png){ width="514" loading=lazy }
 
 ## Going to the Medicare tab
 
@@ -24,13 +24,13 @@
 
 4\. Click on the 'Record' link that is within the Australian Immunisation Register tile named 'Natural immunity'.
 
-![](../assets/images/51024253616.png){ loading=lazy }
+![](../assets/images/51024253616.png){ width="548" loading=lazy }
 
 ## Entering the patient's natural immunity details
 
 5\. Enter the valid details show in the screenshot below then click on the 'Record' button.
 
-![](../assets/images/51024253589.png){ loading=lazy }
+![](../assets/images/51024253589.png){ width="623" loading=lazy }
 
 ---
 

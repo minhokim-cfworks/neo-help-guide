@@ -6,7 +6,7 @@ In order for patients to upload various files to your Neo account, you will need
 
 1\. From the left-hand menu, click on **Patients.**
 
-![](../assets/images/51027286033.png){ loading=lazy }
+![](../assets/images/51027286033.png){ width="161" loading=lazy }
 
 ## Selecting the patient
 

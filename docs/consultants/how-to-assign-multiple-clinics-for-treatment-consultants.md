@@ -6,25 +6,25 @@ This guide will show you how to assign multiple clinics to a treatment consultan
 
 1\. From the left-hand menu, click on **Settings**
 
-![](../assets/images/51011301509.png){ loading=lazy }
+![](../assets/images/51011301509.png){ width="192" loading=lazy }
 
 ## Going to the users page
 
 2\. Click on the Users button within the System Users tile.
 
-![](../assets/images/51011301514.png){ loading=lazy }
+![](../assets/images/51011301514.png){ width="372" loading=lazy }
 
 ## Selecting the treatment consultant's profile
 
 3\. Click on the 'eye' icon or the name of the treatment consultant to go their profile page.
 
-![](../assets/images/51011301524.png){ loading=lazy }
+![](../assets/images/51011301524.png){ width="438" loading=lazy }
 
 ## Editing the clinic restriction page
 
 4\. Click on the 'Pen and paper' icon to edit the restrictions.
 
-![](../assets/images/51011301541.png){ loading=lazy }
+![](../assets/images/51011301541.png){ width="373" loading=lazy }
 
 ## Selecting the clinics
 

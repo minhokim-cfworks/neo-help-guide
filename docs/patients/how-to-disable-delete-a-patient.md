@@ -8,7 +8,7 @@ You might want to disable a patient because they don't come to the clinic anymor
 
 1\. From the left-hand menu, click on **Patients**.
 
-![](../assets/images/51009562364.png){ loading=lazy }
+![](../assets/images/51009562364.png){ width="221" loading=lazy }
 
 ## Selecting a patient.
 

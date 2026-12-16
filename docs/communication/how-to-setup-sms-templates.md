@@ -6,13 +6,13 @@ SMS Templates easily allows you to send manual SMS's to your patients on the go!
 
 1\. From the left-hand menu, click on **Settings.**
 
-**![](../assets/images/51130974264.png){ loading=lazy }**
+**![](../assets/images/51130974264.png){ width="196" loading=lazy }**
 
 ## Going to the Communication Settings
 
 2\. Click on Communication from the Templates box.
 
-**![](../assets/images/51131325358.png){ loading=lazy }**
+**![](../assets/images/51131325358.png){ width="371" loading=lazy }**
 
 ## Creating a template
 

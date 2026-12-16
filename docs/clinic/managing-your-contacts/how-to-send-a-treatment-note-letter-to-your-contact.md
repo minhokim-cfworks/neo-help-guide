@@ -6,7 +6,7 @@ In order for a user to send an email to a contact, the contact themself must hav
 
 1\. Click on the 'Contacts' button.
 
-![](../../assets/images/51111504392.png){ loading=lazy }
+![](../../assets/images/51111504392.png){ width="162" loading=lazy }
 
 ## Selecting or Creating a 'Referral/Request' Contact
 

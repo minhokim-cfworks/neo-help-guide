@@ -6,13 +6,13 @@ This page will guide you on how to use the 28 Day Cycle Tracker for Community Nu
 
 1\. Click on the Settings button, within the left hand side menu.
 
-![](../../assets/images/51248417352.png){ loading=lazy }
+![](../../assets/images/51248417352.png){ width="171" loading=lazy }
 
 ## Going to the dashboard page
 
 2\. Click on the Dashboard button, within the application settings tile.
 
-![](../../assets/images/51248418161.png){ loading=lazy }
+![](../../assets/images/51248418161.png){ width="461" loading=lazy }
 
 ## Enabling the 28 Day Cycle Tracker
 
@@ -28,18 +28,18 @@ For this 28 day cycle tracker to work, you must input the patient's DVA Start Da
 
 4\. Click on the Patients button within the left hand side menu.
 
-![](../../assets/images/51248420809.png){ loading=lazy }
+![](../../assets/images/51248420809.png){ width="162" loading=lazy }
 
 ## Inputting the patients DVA Start Date
 
 5\. Click on the Details Tab.
 
-![](../../assets/images/51248421303.png){ loading=lazy }
+![](../../assets/images/51248421303.png){ width="428" loading=lazy }
 
 ## 6. Click on the Medicare Details 'Edit' button.
 
-![](../../assets/images/51248421341.png){ loading=lazy }
+![](../../assets/images/51248421341.png){ width="439" loading=lazy }
 
 7\. Enter in the 'DVA Start Date' then click on the 'Save' button.
 
-![](../../assets/images/51248421373.png){ loading=lazy }
+![](../../assets/images/51248421373.png){ width="482" loading=lazy }

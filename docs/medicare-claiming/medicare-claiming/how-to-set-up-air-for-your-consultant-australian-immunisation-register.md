@@ -14,7 +14,7 @@ Go to the consultant's tab to find the consultant you want to enable the AIR set
 
 1\. From the left-hand menu, click on **Consultants.**
 
-![](../../assets/images/51023698012.png){ loading=lazy }
+![](../../assets/images/51023698012.png){ width="140" loading=lazy }
 
 ## Selecting the relevant Provider Number
 

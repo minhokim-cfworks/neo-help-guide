@@ -6,7 +6,7 @@ The consultant's page will contain all the treatment consultants in your clinic.
 
 1\. From the left-hand menu, click on **Consultants**
 
-![](../assets/images/51009541522.png){ loading=lazy }
+![](../assets/images/51009541522.png){ width="238" loading=lazy }
 
 ## Creating a consultant
 

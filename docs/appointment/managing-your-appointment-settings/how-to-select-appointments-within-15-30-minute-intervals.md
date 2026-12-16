@@ -6,13 +6,13 @@ The default appointments calendar will accurately pinpoint to where your mouse c
 
 1\. From the left-hand menu, click on **Settings.**
 
-**![](../../assets/images/51130974264.png){ loading=lazy }**
+**![](../../assets/images/51130974264.png){ width="196" loading=lazy }**
 
 ## Going to Clinics
 
 2\. Click on Clinics.
 
-![](../../assets/images/51130974354.png){ loading=lazy }
+![](../../assets/images/51130974354.png){ width="235" loading=lazy }
 
 ## Selecting the associated clinic
 
@@ -24,7 +24,7 @@ The default appointments calendar will accurately pinpoint to where your mouse c
 
 4\. Click on the edit button within the appointment settings grid.
 
-![](../../assets/images/51130974712.png){ loading=lazy }
+![](../../assets/images/51130974712.png){ width="500" loading=lazy }
 
 ## Round up time interval
 
