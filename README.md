@@ -23,7 +23,7 @@ mkdocs serve   # then open http://127.0.0.1:8000
 
 ### 2. Support email
 
-Replace `support@example.com` in `docs/contact/index.md`.
+The support email (support@neoclaiming.com.au) is set in `docs/contact/index.md`.
 
 ### 3. Tawk.to live chat
 
