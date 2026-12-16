@@ -4,7 +4,8 @@
 
 The Today's Appointment List is a list where they are able to see their appointments for today. However, the subscriber account will have access to all the treatment consultants' appointment list.
 
-1\. Go to Home and look towards the right hand side of the page.
+<span class="neo-step__num">1</span> Go to Home and look towards the right hand side of the page.
+{: .neo-step }
 
 ![](../../assets/images/51059760956.png){ loading=lazy }
 

@@ -4,9 +4,11 @@
 
 You can block appointment slots in NEO so that patients won't be able to make online bookings or users within your NEO account will be notified of the consultant's unavailability.
 
-1\. Select the Date/Time from and Date/Time to.
+<span class="neo-step__num">1</span> Select the Date/Time from and Date/Time to.
+{: .neo-step }
 
-2\. Click on the Save Button.
+<span class="neo-step__num">2</span> Click on the Save Button.
+{: .neo-step }
 
 ![](../../assets/images/51135882088.png){ loading=lazy }
 

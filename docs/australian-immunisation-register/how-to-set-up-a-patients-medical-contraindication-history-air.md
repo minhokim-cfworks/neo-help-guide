@@ -4,25 +4,29 @@
 
 ## Going to patients
 
-1\. From the left-hand menu, click on **Patients.**
+<span class="neo-step__num">1</span> From the left-hand menu, click on **Patients.**
+{: .neo-step }
 
 ![](../assets/images/51024143416.png){ width="156" loading=lazy }
 
 ## Selecting the patient
 
-2\. Click on the 'Eye' icon or the name of the patient.
+<span class="neo-step__num">2</span> Click on the 'Eye' icon or the name of the patient.
+{: .neo-step }
 
 ![](../assets/images/51024143492.png){ width="514" loading=lazy }
 
 ## Going to the Medicare tab
 
-3\. Click on the Medicare tab, once the patient is selected.
+<span class="neo-step__num">3</span> Click on the Medicare tab, once the patient is selected.
+{: .neo-step }
 
 ![](../assets/images/51024143557.png){ loading=lazy }
 
 ## Going to the Medical Contraindication page
 
-4\. Click on the 'Record' button within the 'Australian Immunisation Register' tile of the Medical Contraindication line.
+<span class="neo-step__num">4</span> Click on the 'Record' button within the 'Australian Immunisation Register' tile of the Medical Contraindication line.
+{: .neo-step }
 
 ![](../assets/images/51024323176.png){ width="602" loading=lazy }
 
@@ -30,7 +34,8 @@
 
 The outlined areas show the mandatory fields in which must be filled before recording the encounter. If you have any additional information please fill in the rest of the fields.
 
-5\. Fill in the relevant details by filling in the marked fields below. Then click on the record button to save.
+<span class="neo-step__num">5</span> Fill in the relevant details by filling in the marked fields below. Then click on the record button to save.
+{: .neo-step }
 
 ![](../assets/images/51024323185.png){ width="625" loading=lazy }
 

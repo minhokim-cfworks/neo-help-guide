@@ -4,7 +4,8 @@ This page will show you how to add telehealth placeholders in the Telehealth app
 
 ## Going to the Settings page
 
-1\. From the left-hand menu, click on **Settings**
+<span class="neo-step__num">1</span> From the left-hand menu, click on **Settings**
+{: .neo-step }
 
 ![](../../assets/images/51016718528.png){ loading=lazy }
 
@@ -16,12 +17,15 @@ This page will show you how to add telehealth placeholders in the Telehealth app
 
 ## Creating a reminder
 
-3\. Click on the 'Create reminder' button.
+<span class="neo-step__num">3</span> Click on the 'Create reminder' button.
+{: .neo-step }
 
 **![](../../assets/images/51016718529.png){ loading=lazy }**
 
-4\. After filling in the relevant details as well as the telehealth URL and Password, click the 'Save' button to save your reminder.
+<span class="neo-step__num">4</span> After filling in the relevant details as well as the telehealth URL and Password, click the 'Save' button to save your reminder.
+{: .neo-step }
 
-5\. After saving the telehealth reminder now you can go link this to a specific appointment type for this reminder to go out.
+<span class="neo-step__num">5</span> After saving the telehealth reminder now you can go link this to a specific appointment type for this reminder to go out.
+{: .neo-step }
 
 ****![](../../assets/images/51136532283.png){ loading=lazy }****

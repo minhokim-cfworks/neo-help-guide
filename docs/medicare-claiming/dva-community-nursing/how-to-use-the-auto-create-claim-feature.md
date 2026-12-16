@@ -4,29 +4,34 @@
 
 This page will guide you on how to use the Auto Create claim feature specifically for Community Nursing Claiming. This feature is so that you can easily create your overnight claims. This feature will only work if you have the same number of hours/minutes/visits per overnight claim. The system will automatically input the Date of Service, Admission Date, Nurse Hours and Item Number.
 
-1\. From the left-hand menu, click on **Patients**
+<span class="neo-step__num">1</span> From the left-hand menu, click on **Patients**
+{: .neo-step }
 
-2\. Select or search for a patient.
+<span class="neo-step__num">2</span> Select or search for a patient.
+{: .neo-step }
 
 [![](../../assets/images/51260042168.png){ width="366" loading=lazy }](../../assets/images/51009609492.png)
 
-3\. Click on the Medicare button to go the claiming page.
+<span class="neo-step__num">3</span> Click on the Medicare button to go the claiming page.
+{: .neo-step }
 
 ![](../../assets/images/51260042176.jpeg){ width="634" loading=lazy }
 
-4\. Click on the PLUS button or the different options to start the Medicare claiming process.
+<span class="neo-step__num">4</span> Click on the PLUS button or the different options to start the Medicare claiming process.
+{: .neo-step }
 
 [![](../../assets/images/51260042171.png){ loading=lazy }](../../assets/images/51009609491.png)
 
-**Enter claim details to set the format for automatic creation**
+## Enter claim details to set the format for automatic creation
 
 If you would like to learn more about inputting information for overnight claims, you can click the [link below](example-overnight-claims.md).
 
-5\. Click on the checkbox for 'Auto-Create Start Date'
+<span class="neo-step__num">5</span> Click on the checkbox for 'Auto-Create Start Date'
+{: .neo-step }
 
 ![](../../assets/images/51260042806.png){ loading=lazy }
 
-**How to enter the auto-create claim details**
+## How to enter the auto-create claim details
 
 The following example shows how to correctly enter details for the **Auto-Create Claim** function.
 
@@ -36,9 +41,11 @@ You saw a patient from 1**July 2025 to 28 July 2025**. During this period, a **S
 
 To save time when entering claim details:
 
-1\. On the **previous claiming page**, enter the**Date of Service** as **1 July 2025**.
+<span class="neo-step__num">1</span> On the **previous claiming page**, enter the**Date of Service** as **1 July 2025**.
+{: .neo-step }
 
-2\. In the **Auto-Create Claims** section:
+<span class="neo-step__num">2</span> In the **Auto-Create Claims** section:
+{: .neo-step }
 
 - Set the **Start Date** to **2 July 2025.**
 - In **How many claims to create**, enter **27**.
@@ -46,10 +53,13 @@ To save time when entering claim details:
 
 This setup will automatically generate **28 separate claims**, one for each day from **1 July to 28 July 2025**, ensuring efficient and accurate claim creation.
 
-6\. Select a date for the Auto Create Start Date
+<span class="neo-step__num">6</span> Select a date for the Auto Create Start Date
+{: .neo-step }
 
-7\. Enter in a number for the 'How many claims to create' field.
+<span class="neo-step__num">7</span> Enter in a number for the 'How many claims to create' field.
+{: .neo-step }
 
-8\. Select the item number that you wish to claim for and then click on the Save button.
+<span class="neo-step__num">8</span> Select the item number that you wish to claim for and then click on the Save button.
+{: .neo-step }
 
 ![](../../assets/images/51260045440.png){ loading=lazy }

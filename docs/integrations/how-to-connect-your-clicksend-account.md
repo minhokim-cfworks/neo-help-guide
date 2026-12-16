@@ -4,19 +4,22 @@
 
 With a ClickSend account, you will be able to send your treatment notes as faxes to your referring Doctors or consultants and this page will show you how to connect to your ClickSend account.
 
-1\. From the left-hand menu, click on **Settings.**
+<span class="neo-step__num">1</span> From the left-hand menu, click on **Settings.**
+{: .neo-step }
 
 ![](../assets/images/51009608660.png){ loading=lazy }
 
 ## Going to the integrations page
 
-2\. Click on the 'ClickSend' button from the integrations tile.
+<span class="neo-step__num">2</span> Click on the 'ClickSend' button from the integrations tile.
+{: .neo-step }
 
 ![](../assets/images/51009608662.png){ loading=lazy }
 
 ## Connect to ClickSend page
 
-3\. Click on the 'Connect' button.
+<span class="neo-step__num">3</span> Click on the 'Connect' button.
+{: .neo-step }
 
 ![](../assets/images/51009608661.png){ width="665" loading=lazy }
 
@@ -24,9 +27,11 @@ With a ClickSend account, you will be able to send your treatment notes as faxes
 
 This page will require you to fill in your ClickSend account settings. If you already know the setting details, you can just type those details in. If not, continue to scroll down and we will show you where to find these details.
 
-4\. Fill in the API User Name, Fax Number and API Key**.**
+<span class="neo-step__num">4</span> Fill in the API User Name, Fax Number and API Key**.**
+{: .neo-step }
 
-5\. Then click Save to successfully connect with ClickSend.
+<span class="neo-step__num">5</span> Then click Save to successfully connect with ClickSend.
+{: .neo-step }
 
 ![](../assets/images/51009608664.png){ loading=lazy }
 
@@ -34,7 +39,8 @@ This page will require you to fill in your ClickSend account settings. If you al
 
 After successfully creating your ClickSend account you will see ClickSend's dashboard page. From this page, you will be able to view the relevant details that are required to connect to NEO with ClickSend so that you can send and receive faxes.
 
-6\. Click on the Key button**.**
+<span class="neo-step__num">6</span> Click on the Key button**.**
+{: .neo-step }
 
 ![](../assets/images/51009608665.png){ loading=lazy }
 
@@ -44,8 +50,10 @@ The API credentials will be used to connect NEO and ClickSend. Make sure to put 
 
 We will notify you in NEO if your ClickSend account lacks funds.
 
-7\. The Username field goes into API User Name for NEO.
+<span class="neo-step__num">7</span> The Username field goes into API User Name for NEO.
+{: .neo-step }
 
-8\. The API Key goes into the API Key for NEO.
+<span class="neo-step__num">8</span> The API Key goes into the API Key for NEO.
+{: .neo-step }
 
 ![](../assets/images/51009608663.png){ loading=lazy }

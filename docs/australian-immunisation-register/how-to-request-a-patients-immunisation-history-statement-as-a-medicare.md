@@ -4,19 +4,22 @@
 
 ## Going to patients
 
-1\. From the left-hand menu, click on **Patients.**
+<span class="neo-step__num">1</span> From the left-hand menu, click on **Patients.**
+{: .neo-step }
 
 ![](../assets/images/51024143416.png){ width="156" loading=lazy }
 
 ## Selecting the patient
 
-2\. Click on the 'Eye' icon or the name of the patient.
+<span class="neo-step__num">2</span> Click on the 'Eye' icon or the name of the patient.
+{: .neo-step }
 
 ![](../assets/images/51024143492.png){ width="514" loading=lazy }
 
 ## Going to the Medicare tab
 
-3\. Click on the Medicare tab, once the patient is selected.
+<span class="neo-step__num">3</span> Click on the Medicare tab, once the patient is selected.
+{: .neo-step }
 
 ![](../assets/images/51024143557.png){ loading=lazy }
 
@@ -24,7 +27,8 @@
 
 The request button shown in the form of a link will allow NEO to request the details from AIR.
 
-4\. Click on the 'Request' Link within the Australian immunisation register tile.
+<span class="neo-step__num">4</span> Click on the 'Request' Link within the Australian immunisation register tile.
+{: .neo-step }
 
 ![](../assets/images/51024241061.png){ width="599" loading=lazy }
 
@@ -32,7 +36,8 @@ The request button shown in the form of a link will allow NEO to request the det
 
 Requesting the patient's immunisation history statement will open a new tab with the patient's immunisation history statement in PDF form.  However, if you want to view the patient's history statement within NEO, [click here.](how-to-view-and-request-the-patients-immunisation-information-from-air.md)
 
-5\. Click on the request link that is shown in the red box below.
+<span class="neo-step__num">5</span> Click on the request link that is shown in the red box below.
+{: .neo-step }
 
 ![](../assets/images/51024241984.png){ loading=lazy }
 

@@ -2,13 +2,15 @@
 
 ## Going to the settings page
 
-1\. From the left-hand menu, click on **Settings.**
+<span class="neo-step__num">1</span> From the left-hand menu, click on **Settings.**
+{: .neo-step }
 
 ![](../../assets/images/51009558673.png){ loading=lazy }
 
 ## Going to the online bookings page
 
-2\. Click on the '**Online Booking**' button within the clinics tile.
+<span class="neo-step__num">2</span> Click on the '**Online Booking**' button within the clinics tile.
+{: .neo-step }
 
 ![](../../assets/images/51009558672.png){ loading=lazy }
 
@@ -16,7 +18,8 @@
 
 On this page, you will see all the clinics that are within your system. Here you are able to see the basic details of the online bookings settings.
 
-4\. Press on the 'Edit' pencil and paper button.
+<span class="neo-step__num">4</span> Press on the 'Edit' pencil and paper button.
+{: .neo-step }
 
 ![](../../assets/images/51009558674.png){ width="673" loading=lazy }
 
@@ -29,6 +32,7 @@ On this page, you can configure your clinic's online booking availability and de
 - **Terms of Use** = Any terms and conditions you want to display to the patients.
 - **Change Image** = Mainly used to show the logo of the online bookings page.
 
-5\. Fill in the relevant information and then click on the 'Save' button.
+<span class="neo-step__num">5</span> Fill in the relevant information and then click on the 'Save' button.
+{: .neo-step }
 
 ![](../../assets/images/51024578663.png){ loading=lazy }

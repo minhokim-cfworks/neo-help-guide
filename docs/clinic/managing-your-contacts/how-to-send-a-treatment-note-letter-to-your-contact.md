@@ -4,7 +4,8 @@
 
 In order for a user to send an email to a contact, the contact themself must have a work email inputted.
 
-1\. Click on the 'Contacts' button.
+<span class="neo-step__num">1</span> Click on the 'Contacts' button.
+{: .neo-step }
 
 ![](../../assets/images/51111504392.png){ width="162" loading=lazy }
 
@@ -12,13 +13,15 @@ In order for a user to send an email to a contact, the contact themself must hav
 
 Currently the only way of sending your contacts an email or fax is through the 'referral/request' contact.
 
-2\. Click on the existing 'Referral/Request' or Create a new Contact.
+<span class="neo-step__num">2</span> Click on the existing 'Referral/Request' or Create a new Contact.
+{: .neo-step }
 
 ![](../../assets/images/51111504529.png){ loading=lazy }
 
 ## Adding the relevant work email address
 
-3\. Click on the 'Phone' button.
+<span class="neo-step__num">3</span> Click on the 'Phone' button.
+{: .neo-step }
 
 ![](../../assets/images/51111505045.png){ loading=lazy }
 
@@ -26,11 +29,14 @@ Currently the only way of sending your contacts an email or fax is through the '
 
 You can either create a new reminder for telehealth or edit an existing reminder to link to your appointment type.
 
-4\. Click on the 'Contact Type' drop-down menu and select  work email.
+<span class="neo-step__num">4</span> Click on the 'Contact Type' drop-down menu and select  work email.
+{: .neo-step }
 
-5\. Input the contacts work email address in the 'Contact Value' field.
+<span class="neo-step__num">5</span> Input the contacts work email address in the 'Contact Value' field.
+{: .neo-step }
 
-6\. Then click on the 'Save' button.
+<span class="neo-step__num">6</span> Then click on the 'Save' button.
+{: .neo-step }
 
 ![](../../assets/images/51111505296.png){ loading=lazy }
 
@@ -38,11 +44,14 @@ You can either create a new reminder for telehealth or edit an existing reminder
 
 Once you have successfully saved the contacts work email address, you will now be able to send off Treatment Notes and Letters to these contacts.
 
-7\. Click on the 'Send' button.
+<span class="neo-step__num">7</span> Click on the 'Send' button.
+{: .neo-step }
 
-8\. Click on the 'Email' tab.
+<span class="neo-step__num">8</span> Click on the 'Email' tab.
+{: .neo-step }
 
-9\. Click on the 'Contact' drop-down menu and select the relevant contact. Then click on the send button.
+<span class="neo-step__num">9</span> Click on the 'Contact' drop-down menu and select the relevant contact. Then click on the send button.
+{: .neo-step }
 
 ![](../../assets/images/51111506002.png){ loading=lazy }
 

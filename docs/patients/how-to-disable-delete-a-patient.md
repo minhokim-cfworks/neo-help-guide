@@ -6,18 +6,21 @@ You might want to disable a patient because they don't come to the clinic anymor
 
 \*We currently don't allow users to delete a patient due to Government Regulations. Disabling the patients instead will hide them from your appointments, Medicare claiming, and Invoices.\*
 
-1\. From the left-hand menu, click on **Patients**.
+<span class="neo-step__num">1</span> From the left-hand menu, click on **Patients**.
+{: .neo-step }
 
 ![](../assets/images/51009562364.png){ width="221" loading=lazy }
 
-## Selecting a patient.
+## Selecting a patient
 
-2\. Click on either the 'Eye Icon' or the name of the patient.
+<span class="neo-step__num">2</span> Click on either the 'Eye Icon' or the name of the patient.
+{: .neo-step }
 
 ![](../assets/images/51009562365.png){ loading=lazy }
 
 ## Disabling the patient
 
-3\. Click on the disable button.
+<span class="neo-step__num">3</span> Click on the disable button.
+{: .neo-step }
 
 ![](../assets/images/51009562366.png){ loading=lazy }

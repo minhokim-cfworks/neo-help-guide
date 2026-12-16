@@ -71,6 +71,51 @@ class Conv(MarkdownConverter):
         attrs = (f'width="{w}" ' if w else '') + 'loading=lazy'
         return f'\n\n![]({src}){{ {attrs} }}\n\n'
 
+STEP = re.compile(r'^(\d+)\\\.\s+(.*)$')
+
+def structure(md, title):
+    """Tidy the imported article: real headings, styled steps, and a table of contents."""
+    blocks = md.split('\n\n')
+    out = []
+    for b in blocks:
+        b = b.strip()
+        if not b: continue
+        # A bold-only short line used as a heading in Freshdesk -> real heading
+        m = re.fullmatch(r'\*\*([^*!\n]{3,70}?)\*\*', b)
+        if m and not re.match(r'(?i)(note|tip|important)\b', m.group(1).strip()):
+            b = '## ' + m.group(1).strip()
+        if b.startswith('## '):
+            h = b[3:].strip().strip('*').strip()
+            sm = re.match(r'^(\d+)\\?\.\s+(.*)$', h)
+            if sm:                                   # a step written as a heading
+                b = f'{sm.group(1)}\\. {sm.group(2)}'
+            elif len(h) > 70 or re.match(r'(?i)^(note|\\?\*)', h) or h.endswith(':') and len(h) < 12:
+                b = f'**{h}**'                     # a sentence or label, not a heading
+            else:
+                h = h.rstrip('.: ').strip()
+                b = '## ' + h if h else ''
+        sm = STEP.match(b)
+        if sm and '\n' not in b:
+            b = f'<span class="neo-step__num">{sm.group(1)}</span> {sm.group(2)}\n{{: .neo-step }}'
+        if b: out.append(b)
+    # Pages without any heading still get a table of contents
+    if not any(x.startswith('## ') for x in out):
+        if title[:4].strip().isdigit() and 'error code' in title.lower():
+            text = ' '.join(x for x in out)
+            parts = re.split(r'(?<=[.!?])\s+(?=[A-Z])', text, maxsplit=1)
+            out = ['## What this error means', parts[0]]
+            if len(parts) > 1: out += ['## How to fix it', parts[1]]
+        else:
+            first_step = next((i for i, x in enumerate(out) if 'neo-step__num' in x), None)
+            first_table = next((i for i, x in enumerate(out) if x.startswith('|')), None)
+            if first_step is not None:
+                out.insert(first_step, '## Steps')
+            elif first_table is not None:
+                out.insert(first_table, '## Codes')
+            if first_step not in (None, 0) or first_table not in (None, 0):
+                out.insert(0, '## Overview')
+    return '\n\n'.join(out)
+
 def clean(desc, page):
     soup = BeautifulSoup(desc, 'html.parser')
     for t in soup.find_all('img'):
@@ -136,7 +181,7 @@ for c, folders in cats:
             fnav.append(folder_path[f['id']])
         for a in arts:
             p = art_path[a['id']]; t = re.sub(r'\bNeo\b', 'NEO', re.sub(r'\s+', ' ', html.unescape(a['title'])).strip())
-            body = clean(a['description'], p)
+            body = structure(clean(a['description'], p), t)
             write(p, f'# {t}\n\n{body}\n')
             lines.append(f'- [{t}]({rel(cat_path[c["id"]], p)})')
             fnav.append({t: p})

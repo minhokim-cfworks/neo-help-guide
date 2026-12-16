@@ -14,7 +14,8 @@ This page will guide you on how to create a treatment note template. This templa
 
 Creating a treatment note template means that you will be able to create treatment notes for patients with your customised template. If you prefer to have your own customised template you will be able to copy over an existing template such as from Microsoft Office Word and then paste it onto the template. Or you can make it from scratch with our template maker.
 
-1\. Click on the create template button.
+<span class="neo-step__num">1</span> Click on the create template button.
+{: .neo-step }
 
 ![](../assets/images/51009667821.png){ loading=lazy }
 

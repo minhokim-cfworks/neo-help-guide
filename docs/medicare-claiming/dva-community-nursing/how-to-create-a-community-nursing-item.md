@@ -14,7 +14,8 @@ Your product items page will contain both normal product items as well as Medica
 
 ## Creating the product item
 
-1\. On the right hand side, click on the 'Create product item' button.
+<span class="neo-step__num">1</span> On the right hand side, click on the 'Create product item' button.
+{: .neo-step }
 
 ![](../../assets/images/51182761861.jpeg){ loading=lazy }
 
@@ -22,7 +23,8 @@ Your product items page will contain both normal product items as well as Medica
 
 You'll only be able to create Medicare / DVA product items if you only check the Medicare checkbox in the image below. All other product items that are not saved with the Medicare checkbox are regular product items ([Here is a guide](../../accounts/how-to-create-a-product-item-for-invoices.md) if you wish to create a regular product item)
 
-2\. Click on the Medicare checkbox.
+<span class="neo-step__num">2</span> Click on the Medicare checkbox.
+{: .neo-step }
 
 ![](../../assets/images/51182761863.jpeg){ loading=lazy }
 

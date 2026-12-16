@@ -4,20 +4,26 @@
 
 The code 259 means that DVA/Medicare will be further assessing your claim and once approved will pay for your claim. Unfortunately we won't be able to receive an update from DVA/Medicare to obtain a payment report however once you've checked that the claim has been paid through your bank account, you can mark this on NEO.
 
-1\. From the left-hand menu, click on **Patients**
+<span class="neo-step__num">1</span> From the left-hand menu, click on **Patients**
+{: .neo-step }
 
-2\. Select or search for a patient.
+<span class="neo-step__num">2</span> Select or search for a patient.
+{: .neo-step }
 
 [![](../../assets/images/51185559553.png){ width="366" loading=lazy }](../../assets/images/51009609492.png)
 
-3\. Click on the Medicare tab.
+<span class="neo-step__num">3</span> Click on the Medicare tab.
+{: .neo-step }
 
 ![](../../assets/images/51185559560.jpeg){ width="634" loading=lazy }
 
-4\. Click on the relevant claim with the explanation code 259.
+<span class="neo-step__num">4</span> Click on the relevant claim with the explanation code 259.
+{: .neo-step }
 
-5\. Then click on either Paid or Unpaid based on your situation.
+<span class="neo-step__num">5</span> Then click on either Paid or Unpaid based on your situation.
+{: .neo-step }
 
-6\. Clicking on the Paid button will open up a window in which you can input the amount that you got paid, enter in the amount and then click Save.
+<span class="neo-step__num">6</span> Clicking on the Paid button will open up a window in which you can input the amount that you got paid, enter in the amount and then click Save.
+{: .neo-step }
 
 ![](../../assets/images/51185560782.png){ width="506" loading=lazy }

@@ -2,19 +2,22 @@
 
 ## Going to the Settings page
 
-1\. From the left-hand menu, click on **Settings**
+<span class="neo-step__num">1</span> From the left-hand menu, click on **Settings**
+{: .neo-step }
 
 ![](../assets/images/51009562864.png){ loading=lazy }
 
 ## Going to the Document Sharing Settings
 
-2\. Click on the Document Sharing button.
+<span class="neo-step__num">2</span> Click on the Document Sharing button.
+{: .neo-step }
 
 ![](../assets/images/51075747894.png){ loading=lazy }
 
 ## Edit document-sharing settings
 
-3\. Click on the Edit button.
+<span class="neo-step__num">3</span> Click on the Edit button.
+{: .neo-step }
 
 ![](../assets/images/51075749593.png){ loading=lazy }
 
@@ -27,6 +30,7 @@ NEO allows you to select which parts of the system you can send via email or fax
 - To Patient = Patient (Home Email must be filled in)
 - To Anyone = Input an email address or fax number to send via email/fax.
 
-4\. Select the desired options for email and fax then click on the save button.
+<span class="neo-step__num">4</span> Select the desired options for email and fax then click on the save button.
+{: .neo-step }
 
 ![](../assets/images/51075749927.png){ loading=lazy }
