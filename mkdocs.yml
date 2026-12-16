@@ -8,7 +8,6 @@ theme:
   custom_dir: overrides
   language: en
   features:
-    - navigation.tabs
     - navigation.sections
     - navigation.top
     - navigation.footer
@@ -67,8 +66,204 @@ copyright: Copyright &copy; CF Works
 
 nav:
   - Home: index.md
-  - Getting started:
-      - getting-started/index.md
-      - First steps: getting-started/first-steps.md
-  - FAQ: faq/index.md
+  - Setting up your Neo Account:
+    - setting-up-your-neo-account/index.md
+    - Quick Start Guide: setting-up-your-neo-account/quick-start-guide.md
+    - How to find the location/minor ID: setting-up-your-neo-account/how-to-find-the-location-minor-id.md
+    - Changing your account profile settings: setting-up-your-neo-account/changing-your-account-profile-settings.md
+    - Setting up 2 factor authentication: setting-up-your-neo-account/setting-up-2-factor-authentication.md
+    - How to setup document sharing (Email/Fax): setting-up-your-neo-account/how-to-setup-document-sharing-email-fax.md
+    - How to lock specific users to a Specific IP Address: setting-up-your-neo-account/how-to-lock-specific-users-to-a-specific-ip-address.md
+    - How to change to AM and PM: setting-up-your-neo-account/how-to-change-to-am-and-pm.md
+  - Clinic:
+    - clinic/index.md
+    - Managing your Clinic:
+      - clinic/managing-your-clinic/index.md
+      - How to set up a user to your clinic: clinic/managing-your-clinic/how-to-set-up-a-user-to-your-clinic.md
+      - How to set up user permission settings: clinic/managing-your-clinic/how-to-set-up-user-permission-settings.md
+      - How to set up the clinic's online booking page: clinic/managing-your-clinic/how-to-set-up-the-clinics-online-booking-page.md
+      - How to find the clinic's online booking page: clinic/managing-your-clinic/how-to-find-the-clinics-online-booking-page.md
+      - How to set up the clinic's Timezone Settings: clinic/managing-your-clinic/how-to-set-up-the-clinics-timezone-settings.md
+      - How to use the Registration Form: clinic/managing-your-clinic/how-to-use-the-registration-form.md
+      - How to find the clinic's Online Registration Form page: clinic/managing-your-clinic/how-to-find-the-clinics-online-registration-form-page.md
+    - Managing your Contacts:
+      - clinic/managing-your-contacts/index.md
+      - What is the contacts feature in Neo?: clinic/managing-your-contacts/what-is-the-contacts-feature-in-neo.md
+      - How to send a Treatment Note/Letter to your contact: clinic/managing-your-contacts/how-to-send-a-treatment-note-letter-to-your-contact.md
+      - How to add a new referral/request contact: clinic/managing-your-contacts/how-to-add-a-new-referral-request-contact.md
+  - Consultants:
+    - consultants/index.md
+    - How to add a new treatment consultant: consultants/how-to-add-a-new-treatment-consultant.md
+    - How to edit a consultant's availability: consultants/how-to-edit-a-consultants-availability.md
+    - How to create an account for a consultant: consultants/how-to-create-an-account-for-a-consultant.md
+    - How to assign a treatment consultant to their clinics: consultants/how-to-assign-a-treatment-consultant-to-their-clinics.md
+    - How to assign multiple clinics for treatment consultants: consultants/how-to-assign-multiple-clinics-for-treatment-consultants.md
+    - How to edit a Treatment Consultant's Provider Number: consultants/how-to-edit-a-treatment-consultants-provider-number.md
+  - Patients:
+    - patients/index.md
+    - How to create a new patient: patients/how-to-create-a-new-patient.md
+    - How to Disable/Delete a patient: patients/how-to-disable-delete-a-patient.md
+    - How to create and search for patient tags: patients/how-to-create-and-search-for-patient-tags.md
+    - How to assign a patient to a clinic: patients/how-to-assign-a-patient-to-a-clinic.md
+    - How to use Patient Comments: patients/how-to-use-patient-comments.md
+    - How to send 1-Way SMS to patients: patients/how-to-send-1-way-sms-to-patients.md
+  - Medicare Claiming:
+    - medicare-claiming/index.md
+    - Medicare Claiming:
+      - medicare-claiming/medicare-claiming/index.md
+      - How to create a Medicare / DVA claim: medicare-claiming/medicare-claiming/how-to-create-a-medicare-dva-claim.md
+      - How to add a new referral for Medicare/DVA claims: medicare-claiming/medicare-claiming/how-to-add-a-new-referral-for-medicare-dva-claims.md
+      - How to create a Medicare/DVA claim straight from the appointment screen: medicare-claiming/medicare-claiming/how-to-create-a-medicare-dva-claim-straight-from-the-appointment-scree.md
+      - How to add a limit to a Medicare / DVA service: medicare-claiming/medicare-claiming/how-to-add-a-limit-to-a-medicare-dva-service.md
+      - How to create all Medicare / DVA claims for the day: medicare-claiming/medicare-claiming/how-to-create-all-medicare-dva-claims-for-the-day.md
+      - How to create a Medicare / DVA product item for claims: medicare-claiming/medicare-claiming/how-to-create-a-medicare-dva-product-item-for-claims.md
+      - How to make a Patient Claim Interactive (PCI): medicare-claiming/medicare-claiming/how-to-make-a-patient-claim-interactive-pci.md
+      - What do the filters/buttons mean when Claiming (Medicare/DVA): medicare-claiming/medicare-claiming/what-do-the-filters-buttons-mean-when-claiming-medicare-dva.md
+      - How to set up AIR for your consultant (Australian Immunisation Register): medicare-claiming/medicare-claiming/how-to-set-up-air-for-your-consultant-australian-immunisation-register.md
+      - How to update Medicare Product Items: medicare-claiming/medicare-claiming/how-to-update-medicare-product-items.md
+      - How to fix errors for your Medicare/DVA Claims: medicare-claiming/medicare-claiming/how-to-fix-errors-for-your-medicare-dva-claims.md
+      - How to view Payment and Processing Reports: medicare-claiming/medicare-claiming/how-to-view-payment-and-processing-reports.md
+      - How to create a PCI with third-party claimant details: medicare-claiming/medicare-claiming/how-to-create-a-pci-with-third-party-claimant-details.md
+      - How to link patients together for claimant details: medicare-claiming/medicare-claiming/how-to-link-patients-together-for-claimant-details.md
+      - How to look at a Medicare Claim Report: medicare-claiming/medicare-claiming/how-to-look-at-a-medicare-claim-report.md
+      - How to use the copy claim button: medicare-claiming/medicare-claiming/how-to-use-the-copy-claim-button.md
+      - What does Total Price and Total Charge Amount Mean?: medicare-claiming/medicare-claiming/what-does-total-price-and-total-charge-amount-mean.md
+      - Automatically input the payee provider number for Bulk-Creating Claims: medicare-claiming/medicare-claiming/automatically-input-the-payee-provider-number-for-bulk-creating-claims.md
+    - DVA Community Nursing:
+      - medicare-claiming/dva-community-nursing/index.md
+      - Quick Start Guide for DVA Customers (Claiming): medicare-claiming/dva-community-nursing/quick-start-guide-for-dva-customers-claiming.md
+      - How to create a DVA Community Nursing Claim: medicare-claiming/dva-community-nursing/how-to-create-a-dva-community-nursing-claim.md
+      - Common DVA Community Nursing Claim Errors: medicare-claiming/dva-community-nursing/common-dva-community-nursing-claim-errors.md
+      - How to create a Community Nursing Item: medicare-claiming/dva-community-nursing/how-to-create-a-community-nursing-item.md
+      - Marking a code 259 as paid: medicare-claiming/dva-community-nursing/marking-a-code-259-as-paid.md
+      - 'Example: Overnight Claims': medicare-claiming/dva-community-nursing/example-overnight-claims.md
+      - Setting up the 28-Day Cycle for DVA Community Nursing Users: medicare-claiming/dva-community-nursing/setting-up-the-28-day-cycle-for-dva-community-nursing-users.md
+      - How to use the Auto-Create Claim Feature: medicare-claiming/dva-community-nursing/how-to-use-the-auto-create-claim-feature.md
+  - Medicare Error Codes:
+    - medicare-error-codes/index.md
+    - 129 Medicare error code (Service is not payable without the base item/s): medicare-error-codes/129-medicare-error-code-service-is-not-payable-without-the-base-item-s.md
+    - 137 Medicare error code (Details of requesting provider not shown on account / receipt): medicare-error-codes/137-medicare-error-code-details-of-requesting-provider-not-shown-on-ac.md
+    - 141 Medicare error codes (No Benefit payable for services performed by this provider): medicare-error-codes/141-medicare-error-codes-no-benefit-payable-for-services-performed-by.md
+    - 159 Medicare error code (Item associated with other service on which benefit payable): medicare-error-codes/159-medicare-error-code-item-associated-with-other-service-on-which-be.md
+    - 160 Medicare error code (The maximum number of services for this item has already been paid): medicare-error-codes/160-medicare-error-code-the-maximum-number-of-services-for-this-item-h.md
+    - 162 Medicare error code (benefit has been previously paid for this service): medicare-error-codes/162-medicare-error-code-benefit-has-been-previously-paid-for-this-serv.md
+    - 179 Medicare error code (Benefit not payable associated service already paid): medicare-error-codes/179-medicare-error-code-benefit-not-payable-associated-service-already.md
+    - 238 Medicare error code (Travel allowance not payable in this instance): medicare-error-codes/238-medicare-error-code-travel-allowance-not-payable-in-this-instance.md
+    - 239 Medicare error code (Please not Veteran's file number): medicare-error-codes/239-medicare-error-code-please-not-veterans-file-number.md
+    - 255 Medicare error code (Benefit assigned has been increased): medicare-error-codes/255-medicare-error-code-benefit-assigned-has-been-increased.md
+    - 297 Medicare error code (Patient's name stated is different to that under file number): medicare-error-codes/297-medicare-error-code-patients-name-stated-is-different-to-that-unde.md
+    - 338 Medicare error code (Provider not registered to claim benefit at date of service): medicare-error-codes/338-medicare-error-code-provider-not-registered-to-claim-benefit-at-da.md
+    - 374 Medicare error code (Old card issue used - benefit not payable): medicare-error-codes/374-medicare-error-code-old-card-issue-used-benefit-not-payable.md
+    - 376 Medicare error code (Patient cannot be identified from information supplied): medicare-error-codes/376-medicare-error-code-patient-cannot-be-identified-from-information.md
+    - 377 Medicare error code (Number of patients seen not indicated): medicare-error-codes/377-medicare-error-code-number-of-patients-seen-not-indicated.md
+    - 378 Medicare error code (Provider cannot refer/request service at date of service): medicare-error-codes/378-medicare-error-code-provider-cannot-refer-request-service-at-date.md
+    - 532 Medicare error code (GST details incomplete - Phone DVA): medicare-error-codes/532-medicare-error-code-gst-details-incomplete-phone-dva.md
+    - 550 Medicare error code (Associated service not claimed - no benefit payable): medicare-error-codes/550-medicare-error-code-associated-service-not-claimed-no-benefit-paya.md
+    - 581 Medicare error code (Condition treated has not been stated): medicare-error-codes/581-medicare-error-code-condition-treated-has-not-been-stated.md
+    - 583 Medicare error code (Service does not relate to Veterans specific condition/s): medicare-error-codes/583-medicare-error-code-service-does-not-relate-to-veterans-specific-c.md
+    - 605 Medicare error code (Referral Expired - No benefit payable): medicare-error-codes/605-medicare-error-code-referral-expired-no-benefit-payable.md
+    - 606 Medicare error code (Referring provider not open at the date of referral): medicare-error-codes/606-medicare-error-code-referring-provider-not-open-at-the-date-of-ref.md
+    - 611 Medicare error code (Referral/request details not supplied - no benefit payable): medicare-error-codes/611-medicare-error-code-referral-request-details-not-supplied-no-benef.md
+    - 619 Medicare error code (Servicing provider number not open at date of service): medicare-error-codes/619-medicare-error-code-servicing-provider-number-not-open-at-date-of.md
+    - 654 Medicare error code (Item transmitted via incorrect online claiming channel): medicare-error-codes/654-medicare-error-code-item-transmitted-via-incorrect-online-claiming.md
+    - 9632 Medicare error code (Duplicate of service already paid. If not duplicate submit with appropriate indication): medicare-error-codes/9632-medicare-error-code-duplicate-of-service-already-paid-if-not-dupl.md
+  - Treatment Notes / Letters:
+    - treatment-notes-letters/index.md
+    - How to Fax a patient's Treatment Note: treatment-notes-letters/how-to-fax-a-patients-treatment-note.md
+    - How to create a Treatment Note Template: treatment-notes-letters/how-to-create-a-treatment-note-template.md
+    - How to create a Letter Template: treatment-notes-letters/how-to-create-a-letter-template.md
+    - What does these placeholders do in Letter Templates?: treatment-notes-letters/what-does-these-placeholders-do-in-letter-templates.md
+  - Appointment:
+    - appointment/index.md
+    - Managing your Appointment Settings:
+      - appointment/managing-your-appointment-settings/index.md
+      - How to create and edit an Appointment: appointment/managing-your-appointment-settings/how-to-create-and-edit-an-appointment.md
+      - How to set up appointment reminders: appointment/managing-your-appointment-settings/how-to-set-up-appointment-reminders.md
+      - How to colour code your appointments: appointment/managing-your-appointment-settings/how-to-colour-code-your-appointments.md
+      - How to link a product item to an appointment type: appointment/managing-your-appointment-settings/how-to-link-a-product-item-to-an-appointment-type.md
+      - How to set up Class Appointments: appointment/managing-your-appointment-settings/how-to-set-up-class-appointments.md
+      - What does the Latest Appointment Status icons mean?: appointment/managing-your-appointment-settings/what-does-the-latest-appointment-status-icons-mean.md
+      - What do these appointment indicators mean?: appointment/managing-your-appointment-settings/what-do-these-appointment-indicators-mean.md
+      - How to use the Today's Appointment List: appointment/managing-your-appointment-settings/how-to-use-the-todays-appointment-list.md
+      - How to use the Today Appointment's feature: appointment/managing-your-appointment-settings/how-to-use-the-today-appointments-feature.md
+      - How to setup Appointment Confirmation/Cancellation link for your appointment: appointment/managing-your-appointment-settings/how-to-setup-appointment-confirmation-cancellation-link-for-your-appoi.md
+      - How to see only available treatment consultants for today: appointment/managing-your-appointment-settings/how-to-see-only-available-treatment-consultants-for-today.md
+      - How to setup patient appointment confirmation and cancellation: appointment/managing-your-appointment-settings/how-to-setup-patient-appointment-confirmation-and-cancellation.md
+      - How to select appointments within 15/30 minute intervals: appointment/managing-your-appointment-settings/how-to-select-appointments-within-15-30-minute-intervals.md
+      - How to get a darker unavailable slots for appointments: appointment/managing-your-appointment-settings/how-to-get-a-darker-unavailable-slots-for-appointments.md
+      - How to setup Recurring Appointments: appointment/managing-your-appointment-settings/how-to-setup-recurring-appointments.md
+      - How to setup block appointments: appointment/managing-your-appointment-settings/how-to-setup-block-appointments.md
+      - How to Reschedule all appointment reminders: appointment/managing-your-appointment-settings/how-to-reschedule-all-appointment-reminders.md
+    - Telehealth:
+      - appointment/telehealth/index.md
+      - How to Link Telehealth Appointment Reminders to Appointment Types: appointment/telehealth/how-to-link-telehealth-appointment-reminders-to-appointment-types.md
+      - How to add the Treatment Consultant's Telehealth Details: appointment/telehealth/how-to-add-the-treatment-consultants-telehealth-details.md
+      - How to Find telehealth details for Zoom: appointment/telehealth/how-to-find-telehealth-details-for-zoom.md
+    - Waiting List:
+      - appointment/waiting-list/index.md
+      - How to use the 'Waiting List': appointment/waiting-list/how-to-use-the-waiting-list.md
+      - How to delete a patient in the 'waiting list': appointment/waiting-list/how-to-delete-a-patient-in-the-waiting-list.md
+      - How to add a patient to the appointment calendar: appointment/waiting-list/how-to-add-a-patient-to-the-appointment-calendar.md
+    - Online Appointments:
+      - appointment/online-appointments/index.md
+      - How to setup Online Appointment Types: appointment/online-appointments/how-to-setup-online-appointment-types.md
+      - How to setup Online Appointments: appointment/online-appointments/how-to-setup-online-appointments.md
+      - How to generate a single-day booking link: appointment/online-appointments/how-to-generate-a-single-day-booking-link.md
+  - Integrations:
+    - integrations/index.md
+    - How to connect your ClickSend account: integrations/how-to-connect-your-clicksend-account.md
+    - How to connect your Xero account: integrations/how-to-connect-your-xero-account.md
+  - Accounts:
+    - accounts/index.md
+    - How to create an Invoice: accounts/how-to-create-an-invoice.md
+    - How to create a product item for invoices: accounts/how-to-create-a-product-item-for-invoices.md
+    - How to create an invoice from a failed PCI: accounts/how-to-create-an-invoice-from-a-failed-pci.md
+    - Invoice and Payment Complete Settings: accounts/invoice-and-payment-complete-settings.md
+    - How to set up your invoicing settings: accounts/how-to-set-up-your-invoicing-settings.md
+    - How to customise payment advice: accounts/how-to-customise-payment-advice.md
+  - Australian Immunisation Register:
+    - australian-immunisation-register/index.md
+    - How to record an encounter (AIR): australian-immunisation-register/how-to-record-an-encounter-air.md
+    - How to Request a Patient's Immunisation Details: australian-immunisation-register/how-to-request-a-patients-immunisation-details.md
+    - How to activate the planned catch up dates (AIR): australian-immunisation-register/how-to-activate-the-planned-catch-up-dates-air.md
+    - How to view and request the patient's immunisation information from AIR: australian-immunisation-register/how-to-view-and-request-the-patients-immunisation-information-from-air.md
+    - How to view and set the patients indigenous status (AIR): australian-immunisation-register/how-to-view-and-set-the-patients-indigenous-status-air.md
+    - How to set up a patient's Medical Contraindication history (AIR): australian-immunisation-register/how-to-set-up-a-patients-medical-contraindication-history-air.md
+    - How to record the patient's natural immunity history (AIR): australian-immunisation-register/how-to-record-the-patients-natural-immunity-history-air.md
+    - How to request a patient's immunisation history statement as a Medicare PDF(AIR): australian-immunisation-register/how-to-request-a-patients-immunisation-history-statement-as-a-medicare.md
+    - How to update an immunisation encounter (AIR): australian-immunisation-register/how-to-update-an-immunisation-encounter-air.md
+    - How to identify a patients vaccine trial histoy (AIR): australian-immunisation-register/how-to-identify-a-patients-vaccine-trial-histoy-air.md
+    - How to add/remove a patients vaccine indicator (AIR): australian-immunisation-register/how-to-add-remove-a-patients-vaccine-indicator-air.md
+    - How to set up the hpio Number (AIR) *Optional*: australian-immunisation-register/how-to-set-up-the-hpio-number-air-optional.md
+    - How to set up the ihi Number (AIR) *Optional*: australian-immunisation-register/how-to-set-up-the-ihi-number-air-optional.md
+    - How to set up the hpii Number for the Consultant (AIR) *Optional*: australian-immunisation-register/how-to-set-up-the-hpii-number-for-the-consultant-air-optional.md
+    - AIR Error Codes: australian-immunisation-register/air-error-codes.md
+    - How to edit an incorrect encounter: australian-immunisation-register/how-to-edit-an-incorrect-encounter.md
+    - Troubleshooting for AIR: australian-immunisation-register/troubleshooting-for-air.md
+  - Patient Portal:
+    - patient-portal/index.md
+    - How to use the Patient Portal: patient-portal/how-to-use-the-patient-portal.md
+    - How to enable a patient's online access account: patient-portal/how-to-enable-a-patients-online-access-account.md
+    - How to enable patient upload file settings: patient-portal/how-to-enable-patient-upload-file-settings.md
+    - How to enable treatment note sharing to patients: patient-portal/how-to-enable-treatment-note-sharing-to-patients.md
+    - How to 'Auto-send' Lodgement Advices to Patients: patient-portal/how-to-auto-send-lodgement-advices-to-patients.md
+  - Insights:
+    - insights/index.md
+    - What is the Insights Feature?: insights/what-is-the-insights-feature.md
+  - PRODA Account:
+    - proda-account/index.md
+    - How to connect to your PRODA Account (New Medicare): proda-account/how-to-connect-to-your-proda-account-new-medicare.md
+    - Adding the Medicare Identifier to your PRODA Account: proda-account/adding-the-medicare-identifier-to-your-proda-account.md
+    - How to Extend your device expiry: proda-account/how-to-extend-your-device-expiry.md
+    - How to add a member to your PRODA Organisation: proda-account/how-to-add-a-member-to-your-proda-organisation.md
+    - Errors for not being able to Create or Join an Organisation: proda-account/errors-for-not-being-able-to-create-or-join-an-organisation.md
+    - How to add delegation attributes to a member in PRODA: proda-account/how-to-add-delegation-attributes-to-a-member-in-proda.md
+    - How to extend your B2B Device Expiry: proda-account/how-to-extend-your-b2b-device-expiry.md
+    - How to setup your PRODA account again: proda-account/how-to-setup-your-proda-account-again.md
+    - What to do after your PRODA device has expired: proda-account/what-to-do-after-your-proda-device-has-expired.md
+  - Communication:
+    - communication/index.md
+    - SMS Conversation (2-Way SMS): communication/sms-conversation-2-way-sms.md
+    - How to setup SMS Templates: communication/how-to-setup-sms-templates.md
+    - Email Communication: communication/email-communication.md
   - Contact support: contact/index.md

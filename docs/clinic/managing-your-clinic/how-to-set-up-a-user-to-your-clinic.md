@@ -1,0 +1,25 @@
+# How to set up a user to your clinic
+
+You can set up a user with different kinds of options such as assigning their permissions, personal details, and login information. These users can then be set up as employees within your clinic. (which may include consultants, receptions, and so on)
+
+1\. From the left-hand menu, click on the **Settings** tab.
+
+![](../../assets/images/51009557566.png){ loading=lazy }
+
+## Users page
+
+This page will show you a list of all users and allow you to create a new user. The list will include all consultants and patients user accounts. From this page, you are able to manually disable or enable a user's account.
+
+2\. Click on the plus icon 'create user'.
+
+![](../../assets/images/51009557565.png){ loading=lazy }
+
+## Filling the user's details
+
+This page will be creating the user's login and password. The user is able to change their password easily when logging in as this step is to create their account.
+
+3\. Fill in all of the boxes that is required to save the user.
+
+4\. Click on the 'Save' button
+
+![](../../assets/images/51009557567.jpeg){ loading=lazy }

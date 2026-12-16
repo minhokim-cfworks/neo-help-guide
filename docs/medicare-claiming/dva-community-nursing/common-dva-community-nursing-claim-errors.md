@@ -1,0 +1,59 @@
+# Common DVA Community Nursing Claim Errors
+
+## Finding what's wrong
+
+This page will show you the different types of error messages that appear on community nursing claims and how you can find these messages.
+
+1\. From the left-hand menu, click on **Patients**
+
+2\. Select or search for a patient.
+
+[![](../../assets/images/51160018020.png){ loading=lazy }](../../assets/images/51009609492.png)
+
+**Medicare page**
+
+3\. Click on the Medicare button to go the claiming page.
+
+![](../../assets/images/51160018025.jpeg){ loading=lazy }
+
+**Choosing the failed or complete - not paid claim**
+
+DVA may say that the claim has been completed yet they have not paid the actual claim. This will show up as a complete - not paid claim.
+
+4\. Click on the Eye Icon or the Reference ID to go into the claim.
+
+![](../../assets/images/51160025086.png){ loading=lazy }
+
+**Choosing the failed claim**
+
+4\. Click on the Eye Icon or the Reference ID to go into the claim.
+
+![](../../assets/images/51160025086.png){ loading=lazy }
+
+**What to look for**
+
+There are two different ways to look for why the claim has not been paid or it has failed.
+
+4\. First Method: hover your mouse over the icon in the 'Explanation Code' column.
+
+5\. Second Method: Expand the processing report by clicking on the window button found on the top right hand corner within the Processing Report box.
+
+![](../../assets/images/51160025870.png){ loading=lazy }
+
+**Explanation Code:**
+
+There are many different codes that DVA can come back with. Below are some of the most common codes and the explanations of what those codes mean.
+
+|  |  |
+| --- | --- |
+| **Explanation Code** | **What it Means** |
+| 129 | This means you have not included a core item for the beginning of the 28-day claiming period. |
+| 159 | Your claims are most likely mixed up. (Between Core Items and Add-ons/Consumables) |
+| 263 | This means that you have already claimed for this particular claim and have already been paid for it. |
+| 532 | (GST Details Incomplete) - Some of your paperwork is most likely not filled in and unless you clear this up with DVA, your future claims will not go through. Please phone 1300 550 457 |
+
+**Further Enquiry through DVA:**
+
+If you are still unsure what had gone wrong with your claim, please give the following number a call to identify what went wrong with your claim. The following PMS Claim ID should be referenced when talking with DVA to accurately pinpoint your enquiry.
+
+![](../../assets/images/51239204618.png){ loading=lazy }
