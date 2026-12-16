@@ -58,8 +58,8 @@ extra:
   # Tawk.to live chat. Leave both blank to hide the chat widget.
   # Find them in Tawk.to: Administration > Channels > Chat Widget.
   # The widget link looks like https://embed.tawk.to/<PROPERTY_ID>/<WIDGET_ID>
-  tawk_property_id: ""   # TODO: paste PROPERTY_ID
-  tawk_widget_id: ""     # TODO: paste WIDGET_ID (often "default")
+  tawk_property_id: "6b21ed674f24b943bea47ed4"
+  tawk_widget_id: "1k9u8enk8"
   # ---------------------------------------------------------------
   generator: false
 
