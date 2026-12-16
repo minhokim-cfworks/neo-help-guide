@@ -8,6 +8,7 @@ theme:
   custom_dir: overrides
   language: en
   features:
+    - navigation.tabs
     - navigation.sections
     - navigation.top
     - navigation.footer
@@ -253,4 +254,3 @@ nav:
     - SMS Conversation (2-Way SMS): communication/sms-conversation-2-way-sms.md
     - How to setup SMS Templates: communication/how-to-setup-sms-templates.md
     - Email Communication: communication/email-communication.md
-  - Contact support: contact/index.md

@@ -23,7 +23,7 @@ mkdocs serve   # then open http://127.0.0.1:8000
 
 ### 2. Support email
 
-The support address is set as `support_email` in `mkdocs.yml` (used in the footer) and written out on `docs/contact/index.md` and the home page.
+The support address is set as `support_email` in `mkdocs.yml` (used in the footer) and written out in the "Still need help?" banner on the home page (`docs/index.md`).
 
 ## Custom domain (later)
 
