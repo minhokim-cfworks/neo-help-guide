@@ -20,9 +20,11 @@ def slug(s):
 cats = []  # (cat, [(folder, [articles])])
 for c in data:
     c = c['category']
+    c['name'] = re.sub(r'\bNeo\b', 'NEO', c['name'])
     folders = []
     for f in sorted(c['all_folders'], key=lambda f: f['position'] or 0):
-        if f['visibility'] != 1: continue          # agents-only / restricted
+        if f['visibility'] != 1: continue
+        f['name'] = re.sub(r'\bNeo\b', 'NEO', f['name'])          # agents-only / restricted
         arts = [a for a in sorted(f['articles'], key=lambda a: a['position'] or 0) if a['status'] == 2]
         if arts: folders.append((f, arts))
     if c['name'] == 'Support': continue            # just the support email; lives on Contact page
@@ -105,6 +107,7 @@ def clean(desc, page):
     md = re.sub(r'(?m)^(#+ )\*\*(.*?)\*\*$', r'\1\2', md)
     md = re.sub(r'(?m)^(#+ .*?) {2,}', r'\1 ', md)
     md = re.sub(r'(?m)^\*\*\s*\*\*$', '', md)
+    md = re.sub(r'\bNeo\b', 'NEO', md)  # brand name is always written in capitals
     md = re.sub(r'\n{3,}', '\n\n', md).strip()
     return md
 
@@ -132,7 +135,7 @@ for c, folders in cats:
             lines += [f'## {f["name"]}', '']
             fnav.append(folder_path[f['id']])
         for a in arts:
-            p = art_path[a['id']]; t = re.sub(r'\s+', ' ', html.unescape(a['title'])).strip()
+            p = art_path[a['id']]; t = re.sub(r'\bNeo\b', 'NEO', re.sub(r'\s+', ' ', html.unescape(a['title'])).strip())
             body = clean(a['description'], p)
             write(p, f'# {t}\n\n{body}\n')
             lines.append(f'- [{t}]({rel(cat_path[c["id"]], p)})')

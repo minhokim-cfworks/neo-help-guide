@@ -1,6 +1,6 @@
 # How to Find telehealth details for Zoom
 
-This page will show you how to find your telehealth details for Zoom. Once you find the details, [click here](how-to-add-the-treatment-consultants-telehealth-details.md) for the guide to add it within Neo.
+This page will show you how to find your telehealth details for Zoom. Once you find the details, [click here](how-to-add-the-treatment-consultants-telehealth-details.md) for the guide to add it within NEO.
 
 ## Go to Zoom and Log In
 

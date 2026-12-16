@@ -22,7 +22,7 @@
 
 ## Requesting the Patients Immunisation Details
 
-The request button shown in the form of a link will allow Neo to request the details from AIR.
+The request button shown in the form of a link will allow NEO to request the details from AIR.
 
 4\. Click on the 'Request' Link within the Australian immunisation register tile.
 
@@ -30,7 +30,7 @@ The request button shown in the form of a link will allow Neo to request the det
 
 ## Requesting the patient's immunisation details
 
-Requesting the patient's immunisation details will allow Neo to retrieve and display the patient's immnuisation within the system. If you want to view the patient's immunisation details through Medicare's PDF format [click here.](how-to-request-a-patients-immunisation-history-statement-as-a-medicare.md)
+Requesting the patient's immunisation details will allow NEO to retrieve and display the patient's immnuisation within the system. If you want to view the patient's immunisation details through Medicare's PDF format [click here.](how-to-request-a-patients-immunisation-history-statement-as-a-medicare.md)
 
 5\. Click on the request link that is shown in the red box below.
 
@@ -40,4 +40,4 @@ Requesting the patient's immunisation details will allow Neo to retrieve and dis
 
 ---
 
-Please note, that all example data, names, numbers, IDs, etc in these documents are for demonstration purposes only. They should not be entered into Neo.
+Please note, that all example data, names, numbers, IDs, etc in these documents are for demonstration purposes only. They should not be entered into NEO.

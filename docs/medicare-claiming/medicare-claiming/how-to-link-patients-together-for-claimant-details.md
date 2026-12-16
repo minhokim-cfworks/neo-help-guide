@@ -2,7 +2,7 @@
 
 ## Going to the patient's page
 
-This page will show you how to create a link between two patients. E.G.A child patient requires a parent's Medicare details in order for a PCI claim to go through. By linking the patients together, Neo can allow you to easily add in all of their information (if parent's information is stored).
+This page will show you how to create a link between two patients. E.G.A child patient requires a parent's Medicare details in order for a PCI claim to go through. By linking the patients together, NEO can allow you to easily add in all of their information (if parent's information is stored).
 
 1\. From the left-hand menu, click on **Patient.**
 

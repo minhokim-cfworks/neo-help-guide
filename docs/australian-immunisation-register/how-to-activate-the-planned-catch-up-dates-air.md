@@ -22,7 +22,7 @@
 
 ## Navigating to the planned catch up date link
 
-The planned catch up date link is located at the bottom of the page within the tile named Australian Immunisation Register. Clicking on this link will prompt you with another popup screen in which you would have read the disclaimer and accept it, for Neo to activate with all the planned catch up dates.
+The planned catch up date link is located at the bottom of the page within the tile named Australian Immunisation Register. Clicking on this link will prompt you with another popup screen in which you would have read the disclaimer and accept it, for NEO to activate with all the planned catch up dates.
 
 4\. Click on the link that is within the Australian Immunisation Register tile named ' Planned Catch Up Date'.
 
@@ -30,4 +30,4 @@ The planned catch up date link is located at the bottom of the page within the t
 
 ---
 
-Please note, that all example data, names, numbers, IDs, etc in these documents are for demonstration purposes only. They should not be entered into Neo.
+Please note, that all example data, names, numbers, IDs, etc in these documents are for demonstration purposes only. They should not be entered into NEO.

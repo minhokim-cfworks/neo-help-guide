@@ -32,7 +32,7 @@ The hpio number is an optional identifier that should be inputted with the clini
 
 ## Inputting the hpio number
 
-The hpio number is used to identify the healthcare organisation that is to be set within Neo so that all correct information is received and sent.
+The hpio number is used to identify the healthcare organisation that is to be set within NEO so that all correct information is received and sent.
 
 5\. Input the Clinic's hpio number in the field marked below**.**
 
@@ -42,4 +42,4 @@ The hpio number is used to identify the healthcare organisation that is to be se
 
 ---
 
-Please note, that all example data, names, numbers, IDs, etc in these documents are for demonstration purposes only. They should not be entered into Neo.
+Please note, that all example data, names, numbers, IDs, etc in these documents are for demonstration purposes only. They should not be entered into NEO.

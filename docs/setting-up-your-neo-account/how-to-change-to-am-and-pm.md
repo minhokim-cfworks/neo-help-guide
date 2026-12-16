@@ -2,7 +2,7 @@
 
 ## AM and PM System
 
-Neo's default time system is set to 24 hour time however if you want to change this to an AM/PM system, follow the guide below.
+NEO's default time system is set to 24 hour time however if you want to change this to an AM/PM system, follow the guide below.
 
 1\. On the top right hand corner, click on your 'User Profile' by clicking on your name.
 
@@ -16,7 +16,7 @@ Neo's default time system is set to 24 hour time however if you want to change t
 
 ## Choosing the 12H Time Format
 
-Once saved, all time formats within Neo will refer to the AM/PM system.
+Once saved, all time formats within NEO will refer to the AM/PM system.
 
 5\. Check the 12H Time Format Checkbox and then click on the save button.
 

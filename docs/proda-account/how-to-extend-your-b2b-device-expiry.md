@@ -18,7 +18,7 @@ After successfully logging in continue to go into your organisation that is link
 
 ## Clicking on the B2B Devices.
 
-You may have more than 1 B2B device within the organisation details however the name usually is linked to the clinic/organisation name that is associated with Neo.
+You may have more than 1 B2B device within the organisation details however the name usually is linked to the clinic/organisation name that is associated with NEO.
 
 4\. Select 'B2B Devices' and click on the first device.
 
@@ -26,7 +26,7 @@ You may have more than 1 B2B device within the organisation details however the 
 
 ## Extending your B2B Device Expiry
 
-After clicking on the extend B2B device expiry, the message within Neo will not disappear immediately. However, the message will disappear once you make a connection with Medicare (E.G. Check a patient's Medicare Card Number, Submit a Claim and/or Neo's automatic background checks)
+After clicking on the extend B2B device expiry, the message within NEO will not disappear immediately. However, the message will disappear once you make a connection with Medicare (E.G. Check a patient's Medicare Card Number, Submit a Claim and/or NEO's automatic background checks)
 
 5\. Click on the 'Extend B2B Device Expiry'.
 

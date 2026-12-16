@@ -8,7 +8,7 @@ hide:
 <section class="neo-hero" markdown>
 <p class="neo-hero__eyebrow">NEO Help Centre</p>
 <h1 class="neo-hero__title">How can we help?</h1>
-<p class="neo-hero__lead">Step-by-step guides for setting up Neo, claiming with Medicare and DVA, and running your clinic.</p>
+<p class="neo-hero__lead">Step-by-step guides for setting up NEO, claiming with Medicare and DVA, and running your clinic.</p>
 <label class="neo-hero__search" for="__search" tabindex="0" role="button" aria-label="Search the help centre">
 <span class="neo-hero__search-icon">:material-magnify:</span>
 <span>Search articles, e.g. &ldquo;PRODA&rdquo; or &ldquo;error 160&rdquo;</span>
@@ -21,8 +21,8 @@ hide:
 <div class="neo-grid" markdown>
 <a class="neo-card" href="setting-up-your-neo-account/" markdown="span">
 <span class="neo-card__icon">:material-rocket-launch:</span>
-<span class="neo-card__title">Setting up your Neo Account</span>
-<span class="neo-card__desc">Get started with Neo and find the details you need for your Medicare paperwork.</span>
+<span class="neo-card__title">Setting up your NEO Account</span>
+<span class="neo-card__desc">Get started with NEO and find the details you need for your Medicare paperwork.</span>
 <span class="neo-card__meta">7 articles</span>
 </a>
 <a class="neo-card" href="clinic/" markdown="span">
@@ -70,7 +70,7 @@ hide:
 <a class="neo-card" href="integrations/" markdown="span">
 <span class="neo-card__icon">:material-puzzle-outline:</span>
 <span class="neo-card__title">Integrations</span>
-<span class="neo-card__desc">Connect Neo to ClickSend and Xero.</span>
+<span class="neo-card__desc">Connect NEO to ClickSend and Xero.</span>
 <span class="neo-card__meta">2 articles</span>
 </a>
 <a class="neo-card" href="accounts/" markdown="span">
@@ -100,7 +100,7 @@ hide:
 <a class="neo-card" href="proda-account/" markdown="span">
 <span class="neo-card__icon">:material-shield-key-outline:</span>
 <span class="neo-card__title">PRODA Account</span>
-<span class="neo-card__desc">Connect Neo to PRODA and manage your device expiry.</span>
+<span class="neo-card__desc">Connect NEO to PRODA and manage your device expiry.</span>
 <span class="neo-card__meta">9 articles</span>
 </a>
 <a class="neo-card" href="communication/" markdown="span">
@@ -127,7 +127,7 @@ hide:
 <section class="neo-cta" markdown>
 <div>
 <h2>Still need help?</h2>
-<p>Chat with us using the bubble in the corner, or email <a href="mailto:support@neoclaiming.com.au">support@neoclaiming.com.au</a>.</p>
+<p>Email our support team at <a href="mailto:support@neoclaiming.com.au">support@neoclaiming.com.au</a> and we'll get back to you.</p>
 </div>
 <a class="neo-cta__button" href="contact/">Contact support</a>
 </section>

@@ -2,7 +2,7 @@
 
 ## Go to your patient's page
 
-This page will guide you on how to use the patient comments feature within Neo. You can use these comments to put general comments such as being unable to contact the patient or if this patient needs immediate attention.
+This page will guide you on how to use the patient comments feature within NEO. You can use these comments to put general comments such as being unable to contact the patient or if this patient needs immediate attention.
 
 1\. On the top right corner menu, click on your (**Name)**.
 

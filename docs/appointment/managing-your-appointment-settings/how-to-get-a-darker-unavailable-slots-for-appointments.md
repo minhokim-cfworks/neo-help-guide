@@ -2,7 +2,7 @@
 
 ## Appointments Calendar
 
-Neo's default unavailable slots for appointments are at a 25% opacity level. You can increase this level by following the guide below.
+NEO's default unavailable slots for appointments are at a 25% opacity level. You can increase this level by following the guide below.
 
 1\. From the left-hand menu, click on **Appointments**
 

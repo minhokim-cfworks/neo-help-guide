@@ -1,29 +1,20 @@
-/* ---------- Brand tokens ---------- */
+/* ---------- Brand tokens (from the NEO logo) ---------- */
 :root {
-  --neo-brand: #2563eb;
-  --neo-brand-dark: #1d4ed8;
-  --neo-brand-soft: #eff4ff;
-  --neo-ink: #0f172a;
-  --neo-muted: #64748b;
-  --neo-line: #e2e8f0;
+  --neo-sky: #03a9f4;          /* logo blue */
+  --neo-brand: #0288d1;        /* slightly deeper blue for links and buttons (readable on white) */
+  --neo-brand-dark: #0277bd;
+  --neo-brand-soft: #e6f6fe;
+  --neo-charcoal: #263238;     /* logo dark grey */
+  --neo-ink: #1f2a30;
+  --neo-muted: #5f6f78;
+  --neo-line: #e3e9ed;
   --neo-surface: #ffffff;
-  --neo-bg: #f8fafc;
+  --neo-bg: #f6f9fb;
   --neo-radius: 14px;
-  --neo-shadow: 0 1px 2px rgba(15, 23, 42, .04), 0 4px 16px rgba(15, 23, 42, .06);
-  --neo-shadow-hover: 0 2px 4px rgba(15, 23, 42, .06), 0 12px 32px rgba(37, 99, 235, .14);
+  --neo-shadow: 0 1px 2px rgba(38, 50, 56, .04), 0 4px 16px rgba(38, 50, 56, .06);
+  --neo-shadow-hover: 0 2px 4px rgba(38, 50, 56, .06), 0 12px 32px rgba(3, 169, 244, .18);
 }
-[data-md-color-scheme="slate"] {
-  --neo-brand: #60a5fa;
-  --neo-brand-dark: #93c5fd;
-  --neo-brand-soft: rgba(96, 165, 250, .12);
-  --neo-ink: #e2e8f0;
-  --neo-muted: #94a3b8;
-  --neo-line: rgba(148, 163, 184, .18);
-  --neo-surface: #111827;
-  --neo-bg: #0b1120;
-  --md-default-bg-color: #0b1120;
-}
-
+/* Material sets its own colours on this selector, so ours must match it to win */
 [data-md-color-scheme="default"] {
   --md-primary-fg-color: #ffffff;
   --md-primary-fg-color--light: #ffffff;
@@ -34,13 +25,6 @@
   --md-typeset-a-color: var(--neo-brand);
   --md-default-fg-color: var(--neo-ink);
 }
-[data-md-color-scheme="slate"] {
-  --md-primary-fg-color: #0b1120;
-  --md-primary-fg-color--dark: #0b1120;
-  --md-primary-bg-color: var(--neo-ink);
-  --md-accent-fg-color: var(--neo-brand);
-  --md-typeset-a-color: var(--neo-brand);
-}
 
 /* ---------- Header ---------- */
 .md-header {
@@ -50,8 +34,12 @@
 }
 .md-header--shadow { box-shadow: 0 1px 12px rgba(15, 23, 42, .06); }
 .md-header__title { font-weight: 700; letter-spacing: -.01em; }
-.md-header__button.md-logo { color: var(--neo-brand); }
-.md-header__button.md-logo .md-icon svg, .md-header__button.md-logo svg { height: 1.6rem; width: 1.6rem; }
+.md-header__button.md-logo { padding: .3rem .4rem; margin-right: .2rem; }
+.md-header__button.md-logo img { height: 2.1rem; width: auto; }
+/* The logo already says NEO, so the header title just reads "Help Centre" */
+.md-header__title .md-header__topic:first-child .md-ellipsis { font-size: 0; }
+.md-header__title .md-header__topic:first-child .md-ellipsis::after { content: "Help Centre"; font-size: .9rem; font-weight: 600; color: var(--neo-muted);
+  padding-left: .8rem; border-left: 1px solid var(--neo-line); }
 @media screen and (min-width: 60em) {
   .md-search__form { border-radius: 999px; background: var(--neo-bg); border: 1px solid var(--neo-line); }
   .md-search__form:hover { background: var(--neo-brand-soft); }
@@ -103,12 +91,6 @@
   .md-nav--primary .md-nav__link--active { background: var(--neo-brand-soft); }
 }
 
-/* ---------- Footer ---------- */
-.md-footer { background: var(--neo-surface); color: var(--neo-muted); border-top: 1px solid var(--neo-line); }
-.md-footer-meta { background: var(--neo-surface); }
-.md-footer-meta, .md-footer__link, .md-copyright { color: var(--neo-muted) !important; }
-.md-footer__title { color: var(--neo-ink); }
-
 /* ---------- Home page ---------- */
 .md-main:has(.neo-hero) { background: var(--neo-bg); }
 .md-content__inner:has(.neo-hero) { max-width: 72rem; margin: 0 auto; padding-top: 0; }
@@ -121,9 +103,9 @@
   text-align: center;
   border-radius: 0 0 28px 28px;
   background:
-    radial-gradient(900px 300px at 15% -10%, rgba(96, 165, 250, .35), transparent 60%),
-    radial-gradient(700px 300px at 90% 10%, rgba(129, 140, 248, .35), transparent 60%),
-    linear-gradient(135deg, #1e3a8a 0%, #2563eb 55%, #4f46e5 100%);
+    radial-gradient(900px 320px at 12% -10%, rgba(255, 255, 255, .22), transparent 60%),
+    radial-gradient(700px 300px at 92% 110%, rgba(38, 50, 56, .35), transparent 60%),
+    linear-gradient(135deg, #0277bd 0%, #03a9f4 60%, #29b6f6 100%);
   color: #fff;
 }
 .md-typeset .neo-hero__eyebrow { display: inline-block; margin: 0 0 .9rem; padding: .25rem .8rem; border-radius: 999px;
@@ -138,7 +120,7 @@
 }
 .neo-hero__search:hover { transform: translateY(-1px); box-shadow: 0 14px 48px rgba(15, 23, 42, .3); }
 .neo-hero__search > span:nth-child(2) { flex: 1; }
-.neo-hero__search-icon svg { width: 1.2rem; height: 1.2rem; fill: #2563eb; }
+.neo-hero__search-icon svg { width: 1.2rem; height: 1.2rem; fill: var(--neo-brand); }
 .md-typeset .neo-hero__search kbd { font-size: .65rem; color: #64748b; background: #f1f5f9; box-shadow: none; border: 1px solid #e2e8f0; }
 
 .neo-section { margin: 0 0 2.8rem; }
@@ -152,7 +134,7 @@
   box-shadow: var(--neo-shadow); color: var(--neo-ink);
   transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
 }
-.md-typeset a.neo-card:hover { transform: translateY(-3px); box-shadow: var(--neo-shadow-hover); border-color: rgba(37, 99, 235, .35); text-decoration: none; }
+.md-typeset a.neo-card:hover { transform: translateY(-3px); box-shadow: var(--neo-shadow-hover); border-color: rgba(3, 169, 244, .45); text-decoration: none; }
 .neo-card__icon { display: inline-grid; place-items: center; width: 2.4rem; height: 2.4rem; border-radius: 10px;
   background: var(--neo-brand-soft); margin-bottom: .4rem; }
 .md-typeset .neo-card__icon svg { width: 1.3rem; height: 1.3rem; fill: var(--neo-brand); }
@@ -172,7 +154,7 @@
 
 .neo-cta {
   display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap;
-  margin: 0 0 3rem; padding: 1.6rem 1.8rem; border-radius: var(--neo-radius);
+  margin: 0 0 1rem; padding: 1.8rem 2rem; border-radius: var(--neo-radius);
   background: var(--neo-surface); border: 1px solid var(--neo-line); box-shadow: var(--neo-shadow);
 }
 .md-typeset .neo-cta h2 { border: 0; padding: 0; margin: 0 0 .3rem; font-size: 1.1rem; }
@@ -202,4 +184,35 @@
 @media screen and (min-width: 76.25em) {
   /* The site name already sits in the header; drop the duplicate sidebar title */
   .md-sidebar--primary .md-nav--primary > .md-nav__title { display: none; }
+}
+
+/* Home page breathing room above the footer */
+.md-content__inner:has(.neo-hero) { padding-bottom: 4rem; }
+
+/* ---------- Footer ---------- */
+.neo-footer { margin-top: 0; }
+.neo-footer__pager { padding-top: 2rem !important; }
+.neo-footer__pager { display: flex; justify-content: space-between; gap: 1rem; padding: 0 .8rem 2rem; }
+.neo-footer__pager-link { display: flex; flex-direction: column; gap: .15rem; max-width: 48%; padding: .8rem 1rem;
+  border: 1px solid var(--neo-line); border-radius: 12px; color: var(--neo-ink); font-size: .78rem; font-weight: 600; background: var(--neo-surface); }
+.neo-footer__pager-link span { font-size: .62rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--neo-brand); }
+.neo-footer__pager-link--next { margin-left: auto; text-align: right; }
+.neo-footer__pager-link:hover { border-color: var(--neo-sky); background: var(--neo-brand-soft); }
+
+.neo-footer__main { background: var(--neo-charcoal); color: rgba(255, 255, 255, .72); font-size: .75rem; }
+.neo-footer__inner { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 2rem; padding: 2.8rem .8rem 2rem; }
+.neo-footer__brand img { display: block; margin-bottom: .9rem; }
+.neo-footer__brand p { margin: 0; max-width: 22rem; line-height: 1.6; }
+.neo-footer__col { display: flex; flex-direction: column; gap: .55rem; }
+.neo-footer__col h4 { margin: 0 0 .3rem; color: #fff; font-size: .72rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.neo-footer__col a { color: rgba(255, 255, 255, .72); }
+.neo-footer__col a:hover { color: var(--neo-sky); }
+.neo-footer__bottom { padding: 1.1rem .8rem 1.4rem; border-top: 1px solid rgba(255, 255, 255, .1); font-size: .68rem; color: rgba(255, 255, 255, .5); }
+@media screen and (max-width: 44.9375em) {
+  .neo-footer__inner { grid-template-columns: 1fr; gap: 1.6rem; }
+  .neo-footer__pager-link { max-width: 100%; }
+}
+@media screen and (max-width: 76.1875em) {
+  /* On small screens the logo moves into the menu, so spell out the name */
+  .md-header__title .md-header__topic:first-child .md-ellipsis::after { content: "NEO Help Centre"; color: var(--neo-ink); border-left: 0; padding-left: 0; font-weight: 700; }
 }

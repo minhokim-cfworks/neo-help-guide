@@ -18,22 +18,11 @@ theme:
     - search.highlight
     - content.code.copy
   palette:
-    - media: "(prefers-color-scheme: light)"
-      scheme: default
-      primary: custom
-      accent: custom
-      toggle:
-        icon: material/brightness-7
-        name: Switch to dark mode
-    - media: "(prefers-color-scheme: dark)"
-      scheme: slate
-      primary: custom
-      accent: custom
-      toggle:
-        icon: material/brightness-4
-        name: Switch to light mode
-  icon:
-    logo: material/lifebuoy
+    scheme: default
+    primary: custom
+    accent: custom
+  logo: assets/brand/neo-logo.png
+  favicon: assets/brand/favicon.png
   font:
     text: Inter
     code: JetBrains Mono
@@ -57,24 +46,14 @@ markdown_extensions:
       permalink: true
 
 extra:
-  # ---------------------------------------------------------------
-  # SUPPORT SETTINGS — fill these in, then commit.
-  # ---------------------------------------------------------------
-  # The support email lives in docs/contact/index.md (search for TODO).
-  #
-  # Tawk.to live chat. Leave both blank to hide the chat widget.
-  # Find them in Tawk.to: Administration > Channels > Chat Widget.
-  # The widget link looks like https://embed.tawk.to/<PROPERTY_ID>/<WIDGET_ID>
-  tawk_property_id: "6b21ed674f24b943bea47ed4"
-  tawk_widget_id: "1k9u8enk8"
-  # ---------------------------------------------------------------
   generator: false
+  support_email: support@neoclaiming.com.au
 
 copyright: Copyright &copy; CF Works
 
 nav:
   - Home: index.md
-  - Setting up your Neo Account:
+  - Setting up your NEO Account:
     - setting-up-your-neo-account/index.md
     - Quick Start Guide: setting-up-your-neo-account/quick-start-guide.md
     - How to find the location/minor ID: setting-up-your-neo-account/how-to-find-the-location-minor-id.md
@@ -96,7 +75,7 @@ nav:
       - How to find the clinic's Online Registration Form page: clinic/managing-your-clinic/how-to-find-the-clinics-online-registration-form-page.md
     - Managing your Contacts:
       - clinic/managing-your-contacts/index.md
-      - What is the contacts feature in Neo?: clinic/managing-your-contacts/what-is-the-contacts-feature-in-neo.md
+      - What is the contacts feature in NEO?: clinic/managing-your-contacts/what-is-the-contacts-feature-in-neo.md
       - How to send a Treatment Note/Letter to your contact: clinic/managing-your-contacts/how-to-send-a-treatment-note-letter-to-your-contact.md
       - How to add a new referral/request contact: clinic/managing-your-contacts/how-to-add-a-new-referral-request-contact.md
   - Consultants:

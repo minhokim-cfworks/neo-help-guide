@@ -20,11 +20,11 @@ Creating a treatment note template means that you will be able to create treatme
 
 ## How to create the treatment note template
 
-If you are not copying and pasting the template from your own template, Neo's dynamic treatment note template maker will help you build a customised template.
+If you are not copying and pasting the template from your own template, NEO's dynamic treatment note template maker will help you build a customised template.
 
 Name = Name of the template
 
-Placeholders = Clicking on the placeholders button, will open up a bunch of options.     Clicking on these options will paste a some words onto the template with a [ ] and     some special characters. In these spaces, Neo will automatically fill those spaces         with the relevant information. For example, if you pressed the 'First Name' button it         Neo, will fill it in with the patients first name when creating the treatment note.
+Placeholders = Clicking on the placeholders button, will open up a bunch of options.     Clicking on these options will paste a some words onto the template with a [ ] and     some special characters. In these spaces, NEO will automatically fill those spaces         with the relevant information. For example, if you pressed the 'First Name' button it         NEO, will fill it in with the patients first name when creating the treatment note.
 
 Template = You will be able to edit the font style, size and various different styles of         the font. You are also able to put in tables and attach pictures.
 

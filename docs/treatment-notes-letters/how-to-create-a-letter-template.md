@@ -20,7 +20,7 @@ Creating a letter template means that you will be able to create letters for pat
 
 ## How to create the letter template
 
-If you are not copying and pasting the template from your own template, Neo's dynamic letter template maker will help you build a customised template.
+If you are not copying and pasting the template from your own template, NEO's dynamic letter template maker will help you build a customised template.
 
 Placeholders: Different types of options, where putting a placeholder within the template will make the system automatically fill in the valid information within that space.
 

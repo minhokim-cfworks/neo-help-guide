@@ -2,7 +2,7 @@
 
 ## Online Appointments
 
-Neo allows your patients to book online appointments straight from their devices. In addition to these online appointments, you are able to set which appointment types you want to provide via online appointments. However, if you have yet to create an online appointment page, click this [link here](../../clinic/managing-your-clinic/how-to-set-up-the-clinics-online-booking-page.md).
+NEO allows your patients to book online appointments straight from their devices. In addition to these online appointments, you are able to set which appointment types you want to provide via online appointments. However, if you have yet to create an online appointment page, click this [link here](../../clinic/managing-your-clinic/how-to-set-up-the-clinics-online-booking-page.md).
 
 1\. Click on the settings tab on the left hand menu.
 

@@ -16,7 +16,7 @@ The clinic's page will contain all the clinics that were created for your system
 
 ## Medicare Minor ID
 
-The location ID that is required for your Medicare paperwork is identified as the Minor ID in Neo. Carefully look at the alpha-numeric characters in that line to fill in your paperwork!
+The location ID that is required for your Medicare paperwork is identified as the Minor ID in NEO. Carefully look at the alpha-numeric characters in that line to fill in your paperwork!
 
 3\. Medicare minor id : " Location ID for Medicare Paperwork"
 

@@ -2,7 +2,7 @@
 
 ## Adding a member
 
-Adding a member to your PRODA organisation will allow the individual to connect Neo with Medicare on your behalf. Or this allows the individual to be part of the organisation within the PRODA's account.
+Adding a member to your PRODA organisation will allow the individual to connect NEO with Medicare on your behalf. Or this allows the individual to be part of the organisation within the PRODA's account.
 
 1\. Log into your Proda Account.
 

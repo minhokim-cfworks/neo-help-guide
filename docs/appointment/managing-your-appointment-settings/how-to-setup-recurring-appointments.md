@@ -2,7 +2,7 @@
 
 ## Recurring Appointments
 
-The appointments feature within Neo includes recurring appointments with options to set them as daily, weekly and monthly recurrences.
+The appointments feature within NEO includes recurring appointments with options to set them as daily, weekly and monthly recurrences.
 
 1\. Click on the Recurrence checkbox when in the single booking tab when creating an appointment.
 

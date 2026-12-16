@@ -2,7 +2,7 @@
 
 ## What is the registration form?
 
-The registration form that is found on the left-hand side of the menu is used to complete the online registration form that you may give to your patients. Neo allows patients to enter all their details on their device or a device given by the clinic by having an [online registration page](how-to-find-the-clinics-online-registration-form-page.md).
+The registration form that is found on the left-hand side of the menu is used to complete the online registration form that you may give to your patients. NEO allows patients to enter all their details on their device or a device given by the clinic by having an [online registration page](how-to-find-the-clinics-online-registration-form-page.md).
 
 1\. On the left hand menu, click on 'Registration Forms'.
 
@@ -10,7 +10,7 @@ The registration form that is found on the left-hand side of the menu is used to
 
 ## Selecting the patient
 
-You'll see all of the patients that have successfully saved their details on the online registration form. You'll be able to confirm and create the patient profile onto your Neo system. (If you don't know how to find the online registration form [click here](how-to-find-the-clinics-online-registration-form-page.md))
+You'll see all of the patients that have successfully saved their details on the online registration form. You'll be able to confirm and create the patient profile onto your NEO system. (If you don't know how to find the online registration form [click here](how-to-find-the-clinics-online-registration-form-page.md))
 
 2\. Click on the 'Eye' icon or the 'Name' of the patient.
 

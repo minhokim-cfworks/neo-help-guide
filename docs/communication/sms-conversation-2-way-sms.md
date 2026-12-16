@@ -2,7 +2,7 @@
 
 ## SMS Conversation
 
-Neo has implemented a 2-way SMS communication channel so that you can communicate with your patients more efficiently and effectively. We've designed the conversation window to look just like your mobile phone's SMS system. Below are some of the areas in which you can find to open the SMS conversation window.
+NEO has implemented a 2-way SMS communication channel so that you can communicate with your patients more efficiently and effectively. We've designed the conversation window to look just like your mobile phone's SMS system. Below are some of the areas in which you can find to open the SMS conversation window.
 
 ## 1. Appointment Details
 

@@ -2,7 +2,7 @@
 
 ## Going to your profile page
 
-After logging into Neo, you will need to access the profile page. This page will contain your account settings. On this account settings page, you will be able to change a variety of account settings which includes how to view, edit, and save.
+After logging into NEO, you will need to access the profile page. This page will contain your account settings. On this account settings page, you will be able to change a variety of account settings which includes how to view, edit, and save.
 
 1\. On the top right corner menu, click on your (**Name)**.
 
@@ -16,7 +16,7 @@ After logging into Neo, you will need to access the profile page. This page will
 
 ## Enable Two-Factor Authentication
 
-Two-factor authentication is a method so that you secure your account in Neo. Enabling it will prompt Neo to send emails to your designated email account with a code in which you have to enter when logging in. Another method is Google Authenticator.
+Two-factor authentication is a method so that you secure your account in NEO. Enabling it will prompt NEO to send emails to your designated email account with a code in which you have to enter when logging in. Another method is Google Authenticator.
 
 3\. Click on the enable buttton on the two-factor authentication tab.
 

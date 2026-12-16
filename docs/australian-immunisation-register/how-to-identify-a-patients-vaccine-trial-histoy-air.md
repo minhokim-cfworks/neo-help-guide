@@ -22,7 +22,7 @@
 
 ## Requesting the Patients Immunisation Details
 
-The request button shown in the form of a link will allow Neo to request the details from AIR.
+The request button shown in the form of a link will allow NEO to request the details from AIR.
 
 4\. Click on the 'Request' Link within the Australian immunisation register tile.
 
@@ -30,7 +30,7 @@ The request button shown in the form of a link will allow Neo to request the det
 
 ## Requesting the Patients Vaccine Trial
 
-The request button will allow Neo to request the details from AIR to retrieve the Patient's vaccine trial.
+The request button will allow NEO to request the details from AIR to retrieve the Patient's vaccine trial.
 
 5\. Click on the 'Request' Link within the Australian immunisation register tile in the Vaccine Trial line.
 
@@ -46,4 +46,4 @@ Viewing the patient's vaccine trial history will take you to a page in which wil
 
 ---
 
-Please note, that all example data, names, numbers, IDs, etc in these documents are for demonstration purposes only. They should not be entered into Neo.
+Please note, that all example data, names, numbers, IDs, etc in these documents are for demonstration purposes only. They should not be entered into NEO.

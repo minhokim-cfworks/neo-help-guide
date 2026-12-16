@@ -1,6 +1,6 @@
 # Consultants
 
-This category will guide you in managing your consultant settings within Neo.
+This category will guide you in managing your consultant settings within NEO.
 
 - [How to add a new treatment consultant](how-to-add-a-new-treatment-consultant.md)
 - [How to edit a consultant's availability](how-to-edit-a-consultants-availability.md)

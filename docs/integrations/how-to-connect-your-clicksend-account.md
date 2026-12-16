@@ -32,7 +32,7 @@ This page will require you to fill in your ClickSend account settings. If you al
 
 ## Finding your ClickSend API Key
 
-After successfully creating your ClickSend account you will see ClickSend's dashboard page. From this page, you will be able to view the relevant details that are required to connect to Neo with ClickSend so that you can send and receive faxes.
+After successfully creating your ClickSend account you will see ClickSend's dashboard page. From this page, you will be able to view the relevant details that are required to connect to NEO with ClickSend so that you can send and receive faxes.
 
 6\. Click on the Key button**.**
 

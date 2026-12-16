@@ -23,14 +23,7 @@ mkdocs serve   # then open http://127.0.0.1:8000
 
 ### 2. Support email
 
-The support email (support@neoclaiming.com.au) is set in `docs/contact/index.md`.
-
-### 3. Tawk.to live chat
-
-1. In Tawk.to, open **Administration > Channels > Chat Widget** and copy the widget link, which looks like `https://embed.tawk.to/<PROPERTY_ID>/<WIDGET_ID>`.
-2. Paste the two values into `tawk_property_id` and `tawk_widget_id` under `extra:` in `mkdocs.yml`.
-
-The chat bubble only appears once both are set.
+The support address is set as `support_email` in `mkdocs.yml` (used in the footer) and written out on `docs/contact/index.md` and the home page.
 
 ## Custom domain (later)
 
@@ -40,7 +33,6 @@ To serve the site at something like `help.cfworks.com.au`:
 2. Add a file `docs/CNAME` containing just `help.cfworks.com.au` (so it survives every deploy).
 3. In **Settings > Pages**, enter `help.cfworks.com.au` as the custom domain and tick **Enforce HTTPS** once the certificate is issued.
 4. Set `site_url: https://help.cfworks.com.au/` in `mkdocs.yml`.
-5. In Tawk.to, add the new domain to the widget's allowed sites if you've restricted them.
 
 ## Moving to Cloudflare Pages (optional)
 

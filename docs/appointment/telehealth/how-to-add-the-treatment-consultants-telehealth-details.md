@@ -1,6 +1,6 @@
 # How to add the Treatment Consultant's Telehealth Details
 
-This page will show you how to add the telehealth details for treatment consultants within Neo. Adding in the telehealth details will allow you to send SMS and Email reminders as Telehealth alerts to your patients in which will show them the link and password to access the telehealth service. If you have already entered in the details [click here](../managing-your-appointment-settings/how-to-set-up-appointment-reminders.md) to set up the telehealth reminders to the appointment types.
+This page will show you how to add the telehealth details for treatment consultants within NEO. Adding in the telehealth details will allow you to send SMS and Email reminders as Telehealth alerts to your patients in which will show them the link and password to access the telehealth service. If you have already entered in the details [click here](../managing-your-appointment-settings/how-to-set-up-appointment-reminders.md) to set up the telehealth reminders to the appointment types.
 
 ## Going to the consultant's page
 

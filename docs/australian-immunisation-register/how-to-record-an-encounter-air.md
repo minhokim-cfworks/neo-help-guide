@@ -35,9 +35,9 @@ The outlined areas show the mandatory fields that must be filled before recordin
 - **Vaccine Code**: The type of vaccine based on the brand + vaccine.
 - **Vaccine Dose**: The dosage of the administered vaccine.
 - **Vaccine Batch Number**: The batch number that the administered vaccine is associated with.
-- **Vaccine Type**: Required for some vaccines. Neo will prompt if necessary.
+- **Vaccine Type**: Required for some vaccines. NEO will prompt if necessary.
 Possible values: Antenatal, NIP/Commonwealth, Private, State Program.
-- **Route of****Administration**: Required for some vaccines. Neo will prompt if necessary.
+- **Route of****Administration**: Required for some vaccines. NEO will prompt if necessary.
 Possible values: Oral, Subcutaneous, Intradermal, Intramuscular.
 
 5\. Fill in the relevant details by filling in the marked fields below. Then click on the record button to save.
@@ -46,7 +46,7 @@ Possible values: Oral, Subcutaneous, Intradermal, Intramuscular.
 
 ## Note:
 
-- Neo is constantly updated with the latest vaccine codes released from the Australian Immunisation Register. You can expect all vaccine codes to be automatically updated when using Neo.
+- NEO is constantly updated with the latest vaccine codes released from the Australian Immunisation Register. You can expect all vaccine codes to be automatically updated when using NEO.
 
 ---
 
@@ -62,4 +62,4 @@ The diagram below highlights the checkbox that will mark this specific encounter
 
 ---
 
-Please note, that all example data, names, numbers, IDs, etc in these documents are for demonstration purposes only. They should not be entered into Neo.
+Please note, that all example data, names, numbers, IDs, etc in these documents are for demonstration purposes only. They should not be entered into NEO.
