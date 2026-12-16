@@ -1,0 +1,31 @@
+# What does these placeholders do in Letter Templates?
+
+## Letter Template Placeholders
+
+Letter template placeholders were implemented so that treatment consultants could easily create a referral letter. These placeholders are spaces that will automatically fill in with the information that is available in your Neo account.
+
+## Going to the settings page
+
+1\. Click on the settings tab on the left hand menu.
+
+![](../assets/images/51009620654.png){ loading=lazy }
+
+## Click on the Letters button
+
+2\. Click on the letters button within the Templates tile.
+
+![](../assets/images/51059741396.png){ loading=lazy }
+
+## Creating a new letter template
+
+You can either edit an exisiting letter template or create a new letter template.
+
+3\. Click on the 'Create Template' button on the right hand side.
+
+![](../assets/images/51059741623.png){ loading=lazy }
+
+## Difference between Consultant and Referral in Placeholders
+
+The main difference between Consultant and Referral is that the Consultant section would input information from the Treatment Consultant (User) that is logged in. The referral placeholders would fill in information when creating the letter itself where the user will be able to select the relevant referral consultant.
+
+![](../assets/images/51059742247.png){ loading=lazy }

@@ -1,0 +1,49 @@
+# How to set up AIR for your consultant (Australian Immunisation Register)
+
+## Australian Immunisation Register
+
+If you need to send vaccine data to the Australian Immunisation Register (AIR), you are able to utilise Neo Practice Management to send this data. Your normal doctor's provider number can be used to submit data to AIR. An AIR provider number can also be used for other non-doctor providers. It can be entered into Neo in the same location as a normal doctor's provider number.
+
+## PRODA Account
+
+You must have a valid PRODA account for AIR to work within Neo. The provider number provided within Neo must also be valid to successfully connect to PRODA in order for the correct information to go to AIR. Please visit [this link](https://www.servicesaustralia.gov.au/organisations/business/services/proda-provider-digital-access) for more information.
+
+## Enabling AIR for your Consultant within Neo
+
+Go to the consultant's tab to find the consultant you want to enable the AIR settings for.
+
+1\. From the left-hand menu, click on **Consultants.**
+
+![](../../assets/images/51023698012.png){ loading=lazy }
+
+## Selecting the relevant Provider Number
+
+You can select the relevant provider number straight from the listed provider numbers within the Treatment Consultants tile or you can click on the consultant's profile and search for their provider number within their provider number tab.
+
+2\. Click on the relevant Provider Number.
+
+**![](../../assets/images/51023698029.png){ loading=lazy }**
+
+## Editing the Provider Number
+
+You have to edit the provider number so that you are prompt with enabling AIR. This will allow Neo to bring all the required information from Medicare.
+
+3\. Once clicked on the relevant provider number, click on the 'Edit' button.
+
+![](../../assets/images/51023698083.png){ loading=lazy }
+
+## Checking the AIR checkbox
+
+4\. Click on the checkbox for "Use this provider number for Medicare AIR".
+
+5\. Then click on the Save button.
+
+![](../../assets/images/51023698141.png){ loading=lazy }
+
+## Getting the AIR Authorisation for the provider number
+
+Clicking on the Air Authorisation button will refresh all the relevant authorisations that the consultant has with AIR. This will then allow the consultant to mark all encounters with their patients and register them with AIR.
+
+6\. Click on the 'AIR Authorisation' button.
+
+![](../../assets/images/51023698152.png){ loading=lazy }
