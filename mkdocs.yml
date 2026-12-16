@@ -31,6 +31,9 @@ theme:
 extra_css:
   - stylesheets/extra.css
 
+extra_javascript:
+  - javascripts/home-search.js
+
 plugins:
   - search
 

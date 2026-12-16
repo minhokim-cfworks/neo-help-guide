@@ -9,11 +9,12 @@ hide:
 <p class="neo-hero__eyebrow">NEO Help Centre</p>
 <h1 class="neo-hero__title">How can we help?</h1>
 <p class="neo-hero__lead">Step-by-step guides for setting up NEO, claiming with Medicare and DVA, and running your clinic.</p>
-<label class="neo-hero__search" for="__search" tabindex="0" role="button" aria-label="Search the help centre">
-<span class="neo-hero__search-icon">:material-magnify:</span>
-<span>Search articles, e.g. &ldquo;PRODA&rdquo; or &ldquo;error 160&rdquo;</span>
+<div class="neo-hero__search" id="neo-hero-search" role="search">
+<span class="neo-hero__search-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg></span>
+<input type="search" placeholder="Search articles, e.g. “PRODA” or “error 160”" aria-label="Search the help centre" autocomplete="off" spellcheck="false" role="combobox" aria-controls="neo-search-results" aria-expanded="false">
 <kbd>/</kbd>
-</label>
+<div class="neo-search-results" id="neo-search-results" role="listbox" hidden></div>
+</div>
 </section>
 
 <section class="neo-section" markdown>
