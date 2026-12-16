@@ -8,7 +8,7 @@ This page will show you a brief guide on how to do claims specific to 'Overnight
 
 2\. Select or search for a patient.
 
-[![](../../assets/images/51232010444.png){ loading=lazy }](../../assets/images/51009609492.png)
+[![](../../assets/images/51232010444.png){ width="366" loading=lazy }](../../assets/images/51009609492.png)
 
 **Medicare page**
 
@@ -16,7 +16,7 @@ This page shows you all the claims that have been made for the patient. You can 
 
 3\. Click on the Medicare button to go the claiming page.
 
-![](../../assets/images/51232010453.jpeg){ loading=lazy }
+![](../../assets/images/51232010453.jpeg){ width="634" loading=lazy }
 
 **Choosing DVA claim**
 

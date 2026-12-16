@@ -18,7 +18,7 @@ There are various ways to customise your invoices in Neo so that you can show al
 
 3\. Click on the 'Edit' pencil and paper button.
 
-![](../assets/images/51009550873.png){ loading=lazy }
+![](../assets/images/51009550873.png){ width="715" loading=lazy }
 
 ## Filling in the invoice defaults for your clinic
 

@@ -6,11 +6,11 @@ If your PRODA device has expired you will not be able to do any Medicare or DVA 
 
 1\. Go to settings
 
-![](../assets/images/51323874326.png){ loading=lazy }
+![](../assets/images/51323874326.png){ width="229" loading=lazy }
 
 2\. Click on Medicare
 
-![](../assets/images/51323874587.png){ loading=lazy }
+![](../assets/images/51323874587.png){ width="376" loading=lazy }
 
 3\. Check if the image below of 'Medicare Integration' section and 'PRODA device has expired' looks the same as your account.
 

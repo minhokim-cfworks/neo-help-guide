@@ -12,7 +12,7 @@ Neo allows your patients to book online appointments straight from their devices
 
 2\. Click on the Online Booking button.
 
-![](../../assets/images/51146692219.png){ loading=lazy }
+![](../../assets/images/51146692219.png){ width="387" loading=lazy }
 
 ## Selecting the relevant clinic with online appointments
 

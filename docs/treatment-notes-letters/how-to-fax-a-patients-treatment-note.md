@@ -32,4 +32,4 @@ You will be able to send faxes to your referral consultants/GP's if you have the
 
 5\. Click on the send button.
 
-![](../assets/images/51009665855.png){ loading=lazy }
+![](../assets/images/51009665855.png){ width="638" loading=lazy }

@@ -8,11 +8,11 @@ The code 259 means that DVA/Medicare will be further assessing your claim and on
 
 2\. Select or search for a patient.
 
-[![](../../assets/images/51185559553.png){ loading=lazy }](../../assets/images/51009609492.png)
+[![](../../assets/images/51185559553.png){ width="366" loading=lazy }](../../assets/images/51009609492.png)
 
 3\. Click on the Medicare tab.
 
-![](../../assets/images/51185559560.jpeg){ loading=lazy }
+![](../../assets/images/51185559560.jpeg){ width="634" loading=lazy }
 
 4\. Click on the relevant claim with the explanation code 259.
 
@@ -20,4 +20,4 @@ The code 259 means that DVA/Medicare will be further assessing your claim and on
 
 6\. Clicking on the Paid button will open up a window in which you can input the amount that you got paid, enter in the amount and then click Save.
 
-![](../../assets/images/51185560782.png){ loading=lazy }
+![](../../assets/images/51185560782.png){ width="506" loading=lazy }

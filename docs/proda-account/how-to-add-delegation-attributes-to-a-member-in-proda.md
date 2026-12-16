@@ -8,25 +8,25 @@ This step involves inputting the Clinic's identifier for the location ID (suppli
 
 2\. Go to your Organisation.
 
-![](../assets/images/51035574019.png){ loading=lazy }
+![](../assets/images/51035574019.png){ width="456" loading=lazy }
 
 ## Going to your Organisation
 
 3\. Click on your Organisation.
 
-![](../assets/images/51036740569.png){ loading=lazy }
+![](../assets/images/51036740569.png){ width="537" loading=lazy }
 
 ## Selecting the member
 
 4\. Select the required individual within the Member list.
 
-![](../assets/images/51036741749.png){ loading=lazy }
+![](../assets/images/51036741749.png){ width="491" loading=lazy }
 
 ## Delegating attributes to the member
 
 5\. Select the 'Delegate to this member' button.
 
-![](../assets/images/51036742052.png){ loading=lazy }
+![](../assets/images/51036742052.png){ width="516" loading=lazy }
 
 ## Selecting the correct delegations
 

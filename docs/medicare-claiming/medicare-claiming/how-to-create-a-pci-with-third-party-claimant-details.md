@@ -6,7 +6,7 @@ This page will show you how to create a PCI claim with a third-party claimant de
 
 1\. From the left-hand menu, click on **Patient.**
 
-![](../../assets/images/51009609492.png){ loading=lazy }
+![](../../assets/images/51009609492.png){ width="366" loading=lazy }
 
 ## Selecting the patient
 

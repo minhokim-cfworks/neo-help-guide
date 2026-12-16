@@ -6,7 +6,7 @@ This page will show you how to create a batch of claims for the day. There are c
 
 1\. From the left-hand menu, click on **Appointments**
 
-![](../../assets/images/51009618363.png){ loading=lazy }
+![](../../assets/images/51009618363.png){ width="246" loading=lazy }
 
 ## Marking the appointment as arrived.
 
@@ -14,7 +14,7 @@ For Neo to convert the appointments straight into claims, the appointments must 
 
 2\. Double click on an appointment and then click on the Action button.                                                                                                                                                                           3. Click on the arrived button.
 
-![](../../assets/images/51009619027.png){ loading=lazy }
+![](../../assets/images/51009619027.png){ width="718" loading=lazy }
 
 ## Creating the arrived appointments into claims.
 
@@ -22,8 +22,8 @@ Once you have marked all the appointments as arrived, you are now ready to creat
 
 4\. Click on the Medicare tab from the left hand menu.
 
-![](../../assets/images/51009619621.png){ loading=lazy }
+![](../../assets/images/51009619621.png){ width="232" loading=lazy }
 
 5\. Click on the relevant claims linked to your appointments that was made during          the day.
 
-![](../../assets/images/51009619758.png){ loading=lazy }
+![](../../assets/images/51009619758.png){ width="350" loading=lazy }

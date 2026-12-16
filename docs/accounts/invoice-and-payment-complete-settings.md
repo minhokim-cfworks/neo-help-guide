@@ -6,11 +6,11 @@ Currently, when completing an invoice or payment there will be a pop-up disclaim
 
 1\. Click on the Settings button.
 
-**![](../assets/images/51141257632.png){ loading=lazy }**
+**![](../assets/images/51141257632.png){ width="191" loading=lazy }**
 
 2\. Click on Clinics.
 
-![](../assets/images/51141257912.png){ loading=lazy }
+![](../assets/images/51141257912.png){ width="350" loading=lazy }
 
 3\. Select the clinic that you wish all invoices/payments to toggle the setting on for.
 

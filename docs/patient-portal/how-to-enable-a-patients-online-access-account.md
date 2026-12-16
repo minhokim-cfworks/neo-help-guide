@@ -6,7 +6,7 @@ This page will guide you on how to enable a patient's online access. Enabling th
 
 1\. On the left hand menu, click on the patient's tab.
 
-![](../assets/images/51009720238.png){ loading=lazy }
+![](../assets/images/51009720238.png){ width="221" loading=lazy }
 
 ## Select a patient and go to the details page
 

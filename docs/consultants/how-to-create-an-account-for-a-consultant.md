@@ -6,7 +6,7 @@ This guide will show you how to create an account for a consultant so that they 
 
 1\. From the left-hand menu, click on **Consultants**
 
-![](../assets/images/51009561687.png){ loading=lazy }
+![](../assets/images/51009561687.png){ width="238" loading=lazy }
 
 ## Selecting the relevant consultant
 

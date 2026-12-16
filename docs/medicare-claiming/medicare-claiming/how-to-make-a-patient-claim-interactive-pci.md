@@ -14,7 +14,7 @@ Once a PCI is completed either a Statement of Claim and Benefit, or Lodgement Ad
 
 2\. Select or search for a patient.
 
-![](../../assets/images/51024463656.png){ loading=lazy }
+![](../../assets/images/51024463656.png){ width="366" loading=lazy }
 
 **Medicare page**
 

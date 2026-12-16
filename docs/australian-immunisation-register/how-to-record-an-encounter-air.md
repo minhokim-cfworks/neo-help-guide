@@ -6,7 +6,7 @@ Participating health professionals may utilise the services and information prov
 
 1\. From the left-hand menu, click on **Patients.**
 
-![](../assets/images/51024143416.png){ loading=lazy }
+![](../assets/images/51024143416.png){ width="156" loading=lazy }
 
 ## Selecting the patient
 
@@ -58,7 +58,7 @@ The diagram below highlights the checkbox that will mark this specific encounter
 
 \*. Click on the checkbox 'Administered overseas'**.\***
 
-![](../assets/images/51025808169.png){ loading=lazy }
+![](../assets/images/51025808169.png){ width="462" loading=lazy }
 
 ---
 

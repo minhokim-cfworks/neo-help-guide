@@ -8,7 +8,7 @@ The waiting list is a feature that has been added into Neo for a list of patient
 
 1\. From the left-hand menu, click on **Appointments.**
 
-![](../../assets/images/51040586384.png){ loading=lazy }
+![](../../assets/images/51040586384.png){ width="183" loading=lazy }
 
 ## Clicking on the waiting list
 
@@ -28,4 +28,4 @@ The waiting list is a feature that has been added into Neo for a list of patient
 
 5\. Select the Patient in the 'Patient' Drop down box. Then click on the 'Save' button.
 
-![](../../assets/images/51040587524.png){ loading=lazy }
+![](../../assets/images/51040587524.png){ width="596" loading=lazy }

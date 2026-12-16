@@ -6,13 +6,13 @@
 
 1\. From the left-hand menu, click on **Patients.**
 
-![](../assets/images/51024143416.png){ loading=lazy }
+![](../assets/images/51024143416.png){ width="156" loading=lazy }
 
 ## Selecting the patient
 
 2\. Click on the 'Eye' icon or the name of the patient.
 
-![](../assets/images/51024143492.png){ loading=lazy }
+![](../assets/images/51024143492.png){ width="514" loading=lazy }
 
 ## Going to the Medicare tab
 
@@ -26,7 +26,7 @@ The request button shown in the form of a link will allow Neo to request the det
 
 4\. Click on the 'Request' Link within the Australian immunisation register tile.
 
-![](../assets/images/51024241061.png){ loading=lazy }
+![](../assets/images/51024241061.png){ width="599" loading=lazy }
 
 ---
 

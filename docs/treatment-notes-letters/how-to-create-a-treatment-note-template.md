@@ -4,7 +4,7 @@
 
 This page will guide you on how to create a treatment note template. This template will then be able to use when creating new treatment notes for your patients.
 
-![](../assets/images/51009667812.png){ loading=lazy }
+![](../assets/images/51009667812.png){ width="171" loading=lazy }
 
 ## Going to the treatment notes page
 
@@ -28,4 +28,4 @@ Placeholders = Clicking on the placeholders button, will open up a bunch of opti
 
 Template = You will be able to edit the font style, size and various different styles of         the font. You are also able to put in tables and attach pictures.
 
-![](../assets/images/51009667831.png){ loading=lazy }
+![](../assets/images/51009667831.png){ width="579" loading=lazy }

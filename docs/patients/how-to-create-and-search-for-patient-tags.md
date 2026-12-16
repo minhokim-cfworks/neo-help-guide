@@ -6,7 +6,7 @@ This page will show you how to create and search patient tags. Patient tags are 
 
 1\. From the left-hand menu, click on **Patients.**
 
-![](../assets/images/51009562444.png){ loading=lazy }
+![](../assets/images/51009562444.png){ width="221" loading=lazy }
 
 ## Selecting a patient or searching for a tag
 

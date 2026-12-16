@@ -6,7 +6,7 @@ In order for the consultant to share their treatment notes with the patients, th
 
 1\. From the left-hand menu, click on **Settings.**
 
-![](../assets/images/51027287192.png){ loading=lazy }
+![](../assets/images/51027287192.png){ width="142" loading=lazy }
 
 ## Going to the clinics section
 

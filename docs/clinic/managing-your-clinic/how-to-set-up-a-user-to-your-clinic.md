@@ -4,7 +4,7 @@ You can set up a user with different kinds of options such as assigning their pe
 
 1\. From the left-hand menu, click on the **Settings** tab.
 
-![](../../assets/images/51009557566.png){ loading=lazy }
+![](../../assets/images/51009557566.png){ width="185" loading=lazy }
 
 ## Users page
 
@@ -12,7 +12,7 @@ This page will show you a list of all users and allow you to create a new user. 
 
 2\. Click on the plus icon 'create user'.
 
-![](../../assets/images/51009557565.png){ loading=lazy }
+![](../../assets/images/51009557565.png){ width="380" loading=lazy }
 
 ## Filling the user's details
 
@@ -22,4 +22,4 @@ This page will be creating the user's login and password. The user is able to ch
 
 4\. Click on the 'Save' button
 
-![](../../assets/images/51009557567.jpeg){ loading=lazy }
+![](../../assets/images/51009557567.jpeg){ width="780" loading=lazy }

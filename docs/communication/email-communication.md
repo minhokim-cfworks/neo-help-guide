@@ -6,8 +6,8 @@ In this email communication center, you will be able to see all sent and schedul
 
 1\. Click on the Communication button then click on the Email button.
 
-![](../assets/images/51141266685.png){ loading=lazy }
+![](../assets/images/51141266685.png){ width="216" loading=lazy }
 
 2\. Click on the Email button.
 
-![](../assets/images/51141267983.png){ loading=lazy }
+![](../assets/images/51141267983.png){ width="214" loading=lazy }

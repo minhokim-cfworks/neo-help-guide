@@ -4,13 +4,13 @@
 
 A claiming product item is different from a regular product item. These claiming product items will be used for claims for Medicare / DVA services.
 
-![](../../assets/images/51182761859.png){ loading=lazy }
+![](../../assets/images/51182761859.png){ width="191" loading=lazy }
 
 ## Going to your product items page
 
 Your product items page will contain both normal product items as well as Medicare / DVA product items.
 
-![](../../assets/images/51182761857.png){ loading=lazy }
+![](../../assets/images/51182761857.png){ width="441" loading=lazy }
 
 ## Creating the product item
 

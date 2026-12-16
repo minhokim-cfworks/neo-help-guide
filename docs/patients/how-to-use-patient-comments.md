@@ -6,7 +6,7 @@ This page will guide you on how to use the patient comments feature within Neo. 
 
 1\. On the top right corner menu, click on your (**Name)**.
 
-![](../assets/images/51016675612.png){ loading=lazy }
+![](../assets/images/51016675612.png){ width="221" loading=lazy }
 
 ## Selecting a patient to leave a comment on
 

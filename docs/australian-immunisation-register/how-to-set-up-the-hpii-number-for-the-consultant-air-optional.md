@@ -10,19 +10,19 @@ The hpii number is an optional identifier that should be inputted with the treat
 
 1\. From the left-hand menu, click on **Consultants.**
 
-![](../assets/images/51025709618.png){ loading=lazy }
+![](../assets/images/51025709618.png){ width="188" loading=lazy }
 
 ## Selecting the relevant consultant
 
 2\. Click on the 'eye icon' or the name of the relevant consultant within the Treatment consultant box. Otherwise, click on the 'window' button if you cannot find the relevant consultant.
 
-![](../assets/images/51025709666.png){ loading=lazy }
+![](../assets/images/51025709666.png){ width="557" loading=lazy }
 
 ## Editing the consultant's details
 
 3\. Click on the 'edit' button in the Treatment Consultant Details box.
 
-![](../assets/images/51025709696.png){ loading=lazy }
+![](../assets/images/51025709696.png){ width="437" loading=lazy }
 
 ## Inputting the hpii number
 
@@ -30,7 +30,7 @@ The hpii number is used to identify the healthcare individual that is to be set 
 
 4\. Input the treatment consultants hpii number in the field marked below**.**Then click on the save button.
 
-![](../assets/images/51025709736.png){ loading=lazy }
+![](../assets/images/51025709736.png){ width="428" loading=lazy }
 
 ---
 

@@ -4,7 +4,7 @@
 
 1\. From the left-hand menu, click on Insights**.**
 
-![](../assets/images/51027448388.png){ loading=lazy }
+![](../assets/images/51027448388.png){ width="185" loading=lazy }
 
 ## Selecting the Relevant Dates and Clinic
 
@@ -20,4 +20,4 @@ Expanding each insights section will take you to a reports screen which will dis
 
 2\. Select the relevant date range or Clinic.
 
-![](../assets/images/51027448911.png){ loading=lazy }
+![](../assets/images/51027448911.png){ width="104" loading=lazy }

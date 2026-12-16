@@ -4,7 +4,7 @@
 
 1\. From the left-hand menu click on '**Settings**'.
 
-![](../../assets/images/51027432104.png){ loading=lazy }
+![](../../assets/images/51027432104.png){ width="155" loading=lazy }
 
 ## Going to the product items page
 
@@ -30,4 +30,4 @@ In this page you can edit various types of information for a Medicare Product It
 
 5\. Edit the 'Medicare Charge Amount' to change the Medicare Service Fee. Then click on the 'Save' button.
 
-![](../../assets/images/51027433498.png){ loading=lazy }
+![](../../assets/images/51027433498.png){ width="633" loading=lazy }

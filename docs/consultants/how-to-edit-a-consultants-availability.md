@@ -6,7 +6,7 @@ This guide will show you how to change the availability of a treatment consultan
 
 1\. From the left-hand menu, click on **Consultants**
 
-![](../assets/images/51009561625.png){ loading=lazy }
+![](../assets/images/51009561625.png){ width="238" loading=lazy }
 
 ## Selecting a consultant
 
@@ -28,7 +28,7 @@ On this page, you are able to toggle the consultant's availability for a specifi
 
 5\. Click on the 'edit' button to edit the consultants availability for that clinic.
 
-![](../assets/images/51009561638.png){ loading=lazy }
+![](../assets/images/51009561638.png){ width="615" loading=lazy }
 
 ## Selecting the available days
 
@@ -42,4 +42,4 @@ On this page, you are able to specifically edit/disable a consultant's availabil
 
 8\. Click 'Save' button to save the consultants availability.
 
-![](../assets/images/51009561645.png){ loading=lazy }
+![](../assets/images/51009561645.png){ width="936" loading=lazy }

@@ -6,19 +6,19 @@ This page will show you how to assign a patient to a specific clinic. This featu
 
 1\. Click on the paitents tab on the left hand menu.
 
-![](../assets/images/51011243831.png){ loading=lazy }
+![](../assets/images/51011243831.png){ width="178" loading=lazy }
 
 ## Selecting the patient
 
 2\. Select a relevant patient by clicking on the 'Eye' icon or the name.
 
-![](../assets/images/51011243839.png){ loading=lazy }
+![](../assets/images/51011243839.png){ width="473" loading=lazy }
 
 ## Editing the patient's details
 
 3\. Click on 'Pencil and paper' icon to edit the patient details.
 
-![](../assets/images/51011243850.png){ loading=lazy }
+![](../assets/images/51011243850.png){ width="514" loading=lazy }
 
 ## Restricting to the clinic
 
@@ -26,7 +26,7 @@ Restricting the patient to a specific clinic just means that consultants with sp
 
 4\. Click on the checkbox for 'Restrict to Clinic'.
 
-![](../assets/images/51011243864.png){ loading=lazy }
+![](../assets/images/51011243864.png){ width="387" loading=lazy }
 
 ## Restricting to the clinic
 
@@ -34,4 +34,4 @@ Restricting the patient to a specific clinic just means that consultants with sp
 
 6\. Click on the 'Save' button.
 
-![](../assets/images/51011243891.png){ loading=lazy }
+![](../assets/images/51011243891.png){ width="541" loading=lazy }

@@ -6,13 +6,13 @@
 
 1\. From the left-hand menu, click on **Patients.**
 
-![](../assets/images/51024253065.png){ loading=lazy }
+![](../assets/images/51024253065.png){ width="156" loading=lazy }
 
 ## Selecting the patient
 
 2\. Click on the 'Eye' icon or the name of the patient.
 
-![](../assets/images/51024253066.png){ loading=lazy }
+![](../assets/images/51024253066.png){ width="514" loading=lazy }
 
 ## Going to the Medicare tab
 
@@ -26,7 +26,7 @@ A disclaimer pop-up window will appear show to make sure you select the patient'
 
 4\. Click on the 'Is Indigenous' link that is within the Australian Immunisation Register tile.
 
-![](../assets/images/51024253106.png){ loading=lazy }
+![](../assets/images/51024253106.png){ width="546" loading=lazy }
 
 ---
 

@@ -24,4 +24,4 @@ Two-factor authentication is a method so that you secure your account in Neo. En
 
 The Google Authenticator, method can be enabled by following the promot below
 
-![](../assets/images/51009704886.png){ loading=lazy }
+![](../assets/images/51009704886.png){ width="718" loading=lazy }

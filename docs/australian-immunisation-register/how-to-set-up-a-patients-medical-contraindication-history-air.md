@@ -6,13 +6,13 @@
 
 1\. From the left-hand menu, click on **Patients.**
 
-![](../assets/images/51024143416.png){ loading=lazy }
+![](../assets/images/51024143416.png){ width="156" loading=lazy }
 
 ## Selecting the patient
 
 2\. Click on the 'Eye' icon or the name of the patient.
 
-![](../assets/images/51024143492.png){ loading=lazy }
+![](../assets/images/51024143492.png){ width="514" loading=lazy }
 
 ## Going to the Medicare tab
 
@@ -24,7 +24,7 @@
 
 4\. Click on the 'Record' button within the 'Australian Immunisation Register' tile of the Medical Contraindication line.
 
-![](../assets/images/51024323176.png){ loading=lazy }
+![](../assets/images/51024323176.png){ width="602" loading=lazy }
 
 ## Filling in the patient's contraindication details
 
@@ -32,7 +32,7 @@ The outlined areas show the mandatory fields in which must be filled before reco
 
 5\. Fill in the relevant details by filling in the marked fields below. Then click on the record button to save.
 
-![](../assets/images/51024323185.png){ loading=lazy }
+![](../assets/images/51024323185.png){ width="625" loading=lazy }
 
 ---
 

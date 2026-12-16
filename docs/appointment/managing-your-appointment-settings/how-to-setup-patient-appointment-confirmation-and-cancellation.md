@@ -46,4 +46,4 @@ E.G. Hi [Patient] you have an appointment on [Appointment Date] at [Time]. To co
 
 6\. Once successfully editing the messaging settings, go to your appointment reminder settings and enter in a message so that your patients can respond accordingly.
 
-![](../../assets/images/51114714510.png){ loading=lazy }
+![](../../assets/images/51114714510.png){ width="718" loading=lazy }

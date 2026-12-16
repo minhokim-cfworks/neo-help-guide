@@ -6,13 +6,13 @@
 
 1\. From the left-hand menu, click on **Patients.**
 
-![](../assets/images/51024143416.png){ loading=lazy }
+![](../assets/images/51024143416.png){ width="156" loading=lazy }
 
 ## Selecting the patient
 
 2\. Click on the 'Eye' icon or the name of the patient.
 
-![](../assets/images/51024143492.png){ loading=lazy }
+![](../assets/images/51024143492.png){ width="514" loading=lazy }
 
 ## Going to the Medicare tab
 
@@ -26,7 +26,7 @@ The request button shown in the form of a link will allow Neo to request the det
 
 4\. Click on the 'Request' Link within the Australian immunisation register tile.
 
-![](../assets/images/51024241061.png){ loading=lazy }
+![](../assets/images/51024241061.png){ width="599" loading=lazy }
 
 ## Requesting the Patients Vaccine Trial
 
@@ -34,7 +34,7 @@ The request button will allow Neo to request the details from AIR to retrieve th
 
 5\. Click on the 'Request' Link within the Australian immunisation register tile in the Vaccine Trial line.
 
-![](../assets/images/51024792149.png){ loading=lazy }
+![](../assets/images/51024792149.png){ width="512" loading=lazy }
 
 ## Viewing the Patient's Vaccine Trial History
 
@@ -42,7 +42,7 @@ Viewing the patient's vaccine trial history will take you to a page in which wil
 
 6\. Click on the 'View' Link within the Australian immunisation register tile in the Vaccine Trial line.
 
-![](../assets/images/51024765068.png){ loading=lazy }
+![](../assets/images/51024765068.png){ width="563" loading=lazy }
 
 ---
 

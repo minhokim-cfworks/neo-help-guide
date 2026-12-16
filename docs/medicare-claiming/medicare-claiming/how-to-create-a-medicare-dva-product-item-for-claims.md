@@ -4,13 +4,13 @@
 
 A claiming product item is different from a regular product item. These claiming product items will be used for claims for Medicare / DVA services.
 
-![](../../assets/images/51009854313.png){ loading=lazy }
+![](../../assets/images/51009854313.png){ width="191" loading=lazy }
 
 ## Going to your product items page
 
 Your product items page will contain both normal product items as well as Medicare / DVA product items.
 
-![](../../assets/images/51009854379.png){ loading=lazy }
+![](../../assets/images/51009854379.png){ width="441" loading=lazy }
 
 ## Creating the product item
 
@@ -42,4 +42,4 @@ Below is a guide on what each field means.
 
 **Medicare charge amount** = The exact charge amount assigned by Medicare.
 
-![](../../assets/images/51009854878.png){ loading=lazy }
+![](../../assets/images/51009854878.png){ width="718" loading=lazy }

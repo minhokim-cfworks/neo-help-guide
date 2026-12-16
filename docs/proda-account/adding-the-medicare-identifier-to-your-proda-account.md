@@ -8,9 +8,9 @@ This step involves inputting the Clinic's identifier for the location ID (suppli
 
 2\. Go to your Organisation.
 
-![](../assets/images/51035539675.png){ loading=lazy }
+![](../assets/images/51035539675.png){ width="481" loading=lazy }
 
-![](../assets/images/51035539700.png){ loading=lazy }
+![](../assets/images/51035539700.png){ width="482" loading=lazy }
 
 ## Adding a service provider?
 
@@ -18,9 +18,9 @@ This part of the guide will allow your Organisation's PRODA account to link to M
 
 3\. Click on the 'Add Service Provider' button.
 
-![](../assets/images/51035539772.png){ loading=lazy }
+![](../assets/images/51035539772.png){ width="482" loading=lazy }
 
-![](../assets/images/51035542640.png){ loading=lazy }
+![](../assets/images/51035542640.png){ width="450" loading=lazy }
 
 ## What is the Identifier?
 

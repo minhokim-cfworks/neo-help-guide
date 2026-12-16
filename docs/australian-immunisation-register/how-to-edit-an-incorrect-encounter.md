@@ -6,7 +6,7 @@
 
 1\. From the left-hand menu, click on **Patients.**
 
-![](../assets/images/51024143416.png){ loading=lazy }
+![](../assets/images/51024143416.png){ width="156" loading=lazy }
 
 ## Selecting the patient
 
@@ -26,7 +26,7 @@ The request button shown in the form of a link will allow Neo to request the det
 
 4\. Click on the 'Request' Link within the Australian immunisation register tile.
 
-![](../assets/images/51024241061.png){ loading=lazy }
+![](../assets/images/51024241061.png){ width="599" loading=lazy }
 
 ## Requesting the patient's immunisation details
 
@@ -34,9 +34,9 @@ Requesting the patient's immunisation details will allow Neo to retrieve and dis
 
 5\. Click on the request link that is shown in the red box below.
 
-![](../assets/images/51024241049.png){ loading=lazy }
+![](../assets/images/51024241049.png){ width="666" loading=lazy }
 
-![](../assets/images/51024325532.png){ loading=lazy }
+![](../assets/images/51024325532.png){ width="664" loading=lazy }
 
 ## Editing the incorrect Encounter
 

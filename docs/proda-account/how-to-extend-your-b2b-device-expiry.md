@@ -22,7 +22,7 @@ You may have more than 1 B2B device within the organisation details however the 
 
 4\. Select 'B2B Devices' and click on the first device.
 
-![](../assets/images/51054994851.png){ loading=lazy }
+![](../assets/images/51054994851.png){ width="663" loading=lazy }
 
 ## Extending your B2B Device Expiry
 
