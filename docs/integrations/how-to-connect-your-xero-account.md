@@ -2,7 +2,7 @@
 
 ## Settings page
 
-This page will show you a guide on how to connect your Clinic's Xero account to Neo's invoicing system.
+This page will show you a guide on how to connect your Clinic's Xero account to NEO's invoicing system.
 
 1\. On the left hand side menu, click on the Settings tab.
 
@@ -14,7 +14,7 @@ This page will show you a guide on how to connect your Clinic's Xero account to 
 
 ![](../assets/images/51009717862.png){ width="453" loading=lazy }
 
-## Connecting your Xero account to Neo
+## Connecting your Xero account to NEO
 
 3\. Click on the Connect button within the Xero integration Tile.
 
@@ -22,7 +22,7 @@ This page will show you a guide on how to connect your Clinic's Xero account to 
 
 ## Going to your profile page
 
-If you already have Xero logged into your browser, this screen will pop up. You can then just press the 'Allow Access' button and Neo will have access to your Xero account so that all invoices are synced. However, if you do not have Xero logged into your browser you will see a different screen. (Refer to Step 5).
+If you already have Xero logged into your browser, this screen will pop up. You can then just press the 'Allow Access' button and NEO will have access to your Xero account so that all invoices are synced. However, if you do not have Xero logged into your browser you will see a different screen. (Refer to Step 5).
 
 4\. Click on the Allow Access button.
 

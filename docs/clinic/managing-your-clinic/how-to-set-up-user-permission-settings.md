@@ -28,10 +28,10 @@ You can set a consultant's or any user's permission setting so that you have com
 
 There are a few different permission templates that you can assign a user to. All the included templates have different permission settings on what they are allowed to view and edit. However, if you would like to create custom settings for a particular user, you are able to do so by clicking on the 'View' and 'Full Control' checkboxes.
 
-- The 'View' checkbox allows the user to view a particular part of Neo.
+- The 'View' checkbox allows the user to view a particular part of NEO.
 
  - E.G. Checking the consultants 'view' would allow the user to view the consultant's page but not be able to edit any of the details. (Such as availability or contact details)
-- The 'Full Control' checkbox allows the user to make edits to a particular part of Neo.
+- The 'Full Control' checkbox allows the user to make edits to a particular part of NEO.
 
  - E.G. Checking the accounting 'Full Control' checkbox allows the user to make and edit invoices. This also includes making payments and making the PDFs of the invoices/payments.
 

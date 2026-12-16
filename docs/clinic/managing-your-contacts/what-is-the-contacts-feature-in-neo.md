@@ -1,8 +1,8 @@
-# What is the contacts feature in Neo?
+# What is the contacts feature in NEO?
 
 ## Contact
 
-We have moved our referral consultants within Neo into our contacts feature. This was to reduce confusion between internal contacts as well as external contacts. Your treatment consultants will be located in the consultants for all internal contact. Anyone outside of the clinic can be accessed through the contacts tab.
+We have moved our referral consultants within NEO into our contacts feature. This was to reduce confusion between internal contacts as well as external contacts. Your treatment consultants will be located in the consultants for all internal contact. Anyone outside of the clinic can be accessed through the contacts tab.
 
 The contacts feature was designed to be a central contactbook in which all external contacts can be saved and looked up, reducing the need for multiple sources of information.
 
@@ -12,7 +12,7 @@ You are able to add an external clinics contact details such as their phone numb
 
 ## Organization
 
-Organization's can include any type of supplier or external organization that you want to add onto your contacts within Neo. You can also add their phone number, email address and/or addresses.
+Organization's can include any type of supplier or external organization that you want to add onto your contacts within NEO. You can also add their phone number, email address and/or addresses.
 
 ## Referral/Request
 

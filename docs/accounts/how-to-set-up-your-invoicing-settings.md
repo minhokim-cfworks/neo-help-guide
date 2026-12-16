@@ -2,7 +2,7 @@
 
 ## Invoicing Settings
 
-There are various ways to customise your invoices in Neo so that you can show all the important information that you need.
+There are various ways to customise your invoices in NEO so that you can show all the important information that you need.
 
 1\. From the left-hand menu, click on **Settings.**
 
@@ -25,7 +25,7 @@ There are various ways to customise your invoices in Neo so that you can show al
 The following steps will explain what boxes are for:
 
 - **Invoice Business Name =**The default name for invoices is the name of the clinic. However if you have multiple locations of clinics and each have different names, this field can be used to override the invoice's title.
-- **Default Due Date (Days)** = The default due date is the day that the invoice must be paid by the patient. Inputting a number within this field will allow Neo to automatically calculate the due date when creating an invoice
+- **Default Due Date (Days)** = The default due date is the day that the invoice must be paid by the patient. Inputting a number within this field will allow NEO to automatically calculate the due date when creating an invoice
 - **Clinic Operational Message** = This message will be displayed on the very bottom of the page in which can show the clinic's message to the patients.
 - **Clinic Marketing Message** = This message will be displayed above the operational message. If you have any marketing-related or general information that you want to show to the patients, input details here.
 - Change Image = This button will allow you to upload the Clinic Logo or an image of your choice that will be shown on the invoice

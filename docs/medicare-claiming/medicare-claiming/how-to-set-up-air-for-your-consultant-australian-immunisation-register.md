@@ -2,13 +2,13 @@
 
 ## Australian Immunisation Register
 
-If you need to send vaccine data to the Australian Immunisation Register (AIR), you are able to utilise Neo Practice Management to send this data. Your normal doctor's provider number can be used to submit data to AIR. An AIR provider number can also be used for other non-doctor providers. It can be entered into Neo in the same location as a normal doctor's provider number.
+If you need to send vaccine data to the Australian Immunisation Register (AIR), you are able to utilise NEO Practice Management to send this data. Your normal doctor's provider number can be used to submit data to AIR. An AIR provider number can also be used for other non-doctor providers. It can be entered into NEO in the same location as a normal doctor's provider number.
 
 ## PRODA Account
 
-You must have a valid PRODA account for AIR to work within Neo. The provider number provided within Neo must also be valid to successfully connect to PRODA in order for the correct information to go to AIR. Please visit [this link](https://www.servicesaustralia.gov.au/organisations/business/services/proda-provider-digital-access) for more information.
+You must have a valid PRODA account for AIR to work within NEO. The provider number provided within NEO must also be valid to successfully connect to PRODA in order for the correct information to go to AIR. Please visit [this link](https://www.servicesaustralia.gov.au/organisations/business/services/proda-provider-digital-access) for more information.
 
-## Enabling AIR for your Consultant within Neo
+## Enabling AIR for your Consultant within NEO
 
 Go to the consultant's tab to find the consultant you want to enable the AIR settings for.
 
@@ -26,7 +26,7 @@ You can select the relevant provider number straight from the listed provider nu
 
 ## Editing the Provider Number
 
-You have to edit the provider number so that you are prompt with enabling AIR. This will allow Neo to bring all the required information from Medicare.
+You have to edit the provider number so that you are prompt with enabling AIR. This will allow NEO to bring all the required information from Medicare.
 
 3\. Once clicked on the relevant provider number, click on the 'Edit' button.
 

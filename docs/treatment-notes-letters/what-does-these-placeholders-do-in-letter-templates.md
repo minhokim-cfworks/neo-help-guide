@@ -2,7 +2,7 @@
 
 ## Letter Template Placeholders
 
-Letter template placeholders were implemented so that treatment consultants could easily create a referral letter. These placeholders are spaces that will automatically fill in with the information that is available in your Neo account.
+Letter template placeholders were implemented so that treatment consultants could easily create a referral letter. These placeholders are spaces that will automatically fill in with the information that is available in your NEO account.
 
 ## Going to the settings page
 

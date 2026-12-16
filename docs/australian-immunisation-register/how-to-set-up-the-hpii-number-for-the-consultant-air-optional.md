@@ -26,7 +26,7 @@ The hpii number is an optional identifier that should be inputted with the treat
 
 ## Inputting the hpii number
 
-The hpii number is used to identify the healthcare individual that is to be set within Neo so that all correct information is received and sent.
+The hpii number is used to identify the healthcare individual that is to be set within NEO so that all correct information is received and sent.
 
 4\. Input the treatment consultants hpii number in the field marked below**.**Then click on the save button.
 
@@ -34,4 +34,4 @@ The hpii number is used to identify the healthcare individual that is to be set 
 
 ---
 
-Please note, that all example data, names, numbers, IDs, etc in these documents are for demonstration purposes only. They should not be entered into Neo.
+Please note, that all example data, names, numbers, IDs, etc in these documents are for demonstration purposes only. They should not be entered into NEO.

@@ -2,7 +2,7 @@
 
 ## Explanation Code 259
 
-The code 259 means that DVA/Medicare will be further assessing your claim and once approved will pay for your claim. Unfortunately we won't be able to receive an update from DVA/Medicare to obtain a payment report however once you've checked that the claim has been paid through your bank account, you can mark this on Neo.
+The code 259 means that DVA/Medicare will be further assessing your claim and once approved will pay for your claim. Unfortunately we won't be able to receive an update from DVA/Medicare to obtain a payment report however once you've checked that the claim has been paid through your bank account, you can mark this on NEO.
 
 1\. From the left-hand menu, click on **Patients**
 

@@ -1,6 +1,6 @@
-# Setting up your Neo Account
+# Setting up your NEO Account
 
-This category will help you find general settings in Neo to get you set up or find relevant information when filing Medicare paperwork.
+This category will help you find general settings in NEO to get you set up or find relevant information when filing Medicare paperwork.
 
 - [Quick Start Guide](quick-start-guide.md)
 - [How to find the location/minor ID](how-to-find-the-location-minor-id.md)

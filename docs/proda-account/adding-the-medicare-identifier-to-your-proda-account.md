@@ -24,7 +24,7 @@ This part of the guide will allow your Organisation's PRODA account to link to M
 
 ## What is the Identifier?
 
-This identifier code is supplied to Medicare to notify them of the addition of your clinic to a Medicare service.  This will help Medicare identify your clinic with Neo Practice Management's Medicare Claiming.
+This identifier code is supplied to Medicare to notify them of the addition of your clinic to a Medicare service.  This will help Medicare identify your clinic with NEO Practice Management's Medicare Claiming.
 
 4\. Click on the 'No' checkbox for the PKI Site certificate.
 

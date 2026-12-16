@@ -2,7 +2,7 @@
 
 ## Online Appointments
 
-Neo allows your patients to book online appointments straight from their devices. There are various settings involved in online appointments and the following guide will give you a breakdown of these settings.
+NEO allows your patients to book online appointments straight from their devices. There are various settings involved in online appointments and the following guide will give you a breakdown of these settings.
 
 1\. Click on the settings tab on the left hand menu.
 
@@ -22,7 +22,7 @@ Neo allows your patients to book online appointments straight from their devices
 
 ## Selecting the single day
 
-Once you are on this page you can select as many days for Neo to generate the link. Patients will not be able to book during the blocked appointments as well as during the consultants break time.
+Once you are on this page you can select as many days for NEO to generate the link. Patients will not be able to book during the blocked appointments as well as during the consultants break time.
 
 5\. Click on the limit booking for day 'Date Picker'. Then click on the save button.
 

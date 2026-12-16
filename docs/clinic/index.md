@@ -1,6 +1,6 @@
 # Clinic
 
-This category will guide you in managing the clinic settings within Neo.
+This category will guide you in managing the clinic settings within NEO.
 
 ## Managing your Clinic
 
@@ -14,6 +14,6 @@ This category will guide you in managing the clinic settings within Neo.
 
 ## Managing your Contacts
 
-- [What is the contacts feature in Neo?](managing-your-contacts/what-is-the-contacts-feature-in-neo.md)
+- [What is the contacts feature in NEO?](managing-your-contacts/what-is-the-contacts-feature-in-neo.md)
 - [How to send a Treatment Note/Letter to your contact](managing-your-contacts/how-to-send-a-treatment-note-letter-to-your-contact.md)
 - [How to add a new referral/request contact](managing-your-contacts/how-to-add-a-new-referral-request-contact.md)

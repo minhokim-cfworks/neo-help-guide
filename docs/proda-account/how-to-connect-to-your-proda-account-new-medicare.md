@@ -2,7 +2,7 @@
 
 ## What is PRODA?
 
-Provider Digital Access known as PRODA is an online identity proofing and authentication management system administered by Services Australia used to link Medicare, Neo, and Your Organisation. You will need to create an account with PRODA and connect to the Medicare Online/ECLIPSE/DVA/AIR Service Provider. (Note - Neo does not currently provide ECLIPSE functions). For more information about PRODA please visit this link: <https://www.servicesaustralia.gov.au/organisations/business/services/proda-provider-digital-access>.
+Provider Digital Access known as PRODA is an online identity proofing and authentication management system administered by Services Australia used to link Medicare, NEO, and Your Organisation. You will need to create an account with PRODA and connect to the Medicare Online/ECLIPSE/DVA/AIR Service Provider. (Note - NEO does not currently provide ECLIPSE functions). For more information about PRODA please visit this link: <https://www.servicesaustralia.gov.au/organisations/business/services/proda-provider-digital-access>.
 
 1\. <https://proda.humanservices.gov.au/prodalogin/pages/public/login.jsf?TAM_OP=login&USER>
 
@@ -52,11 +52,11 @@ This step allows your organisation to communicate with Medicare.
 
 ## Connecting your PRODA account with NEO (B2B Devices)
 
-This step creates a virtual device within PRODA to allow communication between Medicare and Neo on behalf of your organisation. During this step, credentials are created within PRODA which must be entered into your Neo account.
+This step creates a virtual device within PRODA to allow communication between Medicare and NEO on behalf of your organisation. During this step, credentials are created within PRODA which must be entered into your NEO account.
 
 13\. Select the organisation.
 
-14\. Then Click on the Register New B2B Device. (Then name the Device E.G. Neo Practice Management)
+14\. Then Click on the Register New B2B Device. (Then name the Device E.G. NEO Practice Management)
 
 15\. Once clicking on 'Register Device', there will be 3 sections in which have to be saved separately. This is crucial as these numbers and letters will disappear when you go out of the webpage. (So please write this down somewhere, or you will have to repeat this step).
 
@@ -68,11 +68,11 @@ This step creates a virtual device within PRODA to allow communication between M
 
 \* Make sure to enter the codes that are on your webpage, not the ones in this image\*
 
-## Entering the codes into Neo.
+## Entering the codes into NEO.
 
-Now after writing down the activation code and RA codes, it's time to enter these onto Neo so that they are connected and you are able to make Medicare claims (New Technical Changes from Medicare).
+Now after writing down the activation code and RA codes, it's time to enter these onto NEO so that they are connected and you are able to make Medicare claims (New Technical Changes from Medicare).
 
-16\. Click on the Settings button the left hand Menu (Neo).
+16\. Click on the Settings button the left hand Menu (NEO).
 
 17\. Click on the Medicare button within the Integration tile. Then Click on the Connect Button.
 

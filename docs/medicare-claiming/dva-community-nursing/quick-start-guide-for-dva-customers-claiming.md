@@ -6,19 +6,19 @@ This page will show you the overall process of how we set up our claiming DVA cu
 
 ## 1. Account Setup
 
-Make sure you have registered with Neo Practice Management by using the following link: <https://neopractice.com/Account/Register>
+Make sure you have registered with NEO Practice Management by using the following link: <https://neopractice.com/Account/Register>
 
 ## 2. Paperwork
 
-We will send you two paperwork forms which are named HW027 and HW052. These are Medicare paperwork forms that allow your clinic to receive funds and assign your provider numbers with Neo.
+We will send you two paperwork forms which are named HW027 and HW052. These are Medicare paperwork forms that allow your clinic to receive funds and assign your provider numbers with NEO.
 
 ## 3. Data Import
 
-If you require your patient data, product item data or any associated with your current software provider to be transferred to Neo Practice Management, let us know and we will assist you with this.
+If you require your patient data, product item data or any associated with your current software provider to be transferred to NEO Practice Management, let us know and we will assist you with this.
 
 ## 4. PRODA Setup
 
-Once you've set up your account on Neo and have sent the Medicare paperwork, we'll now continue to set up your PRODA account. For a guide on what's involved, click on this [link](../../proda-account/how-to-connect-to-your-proda-account-new-medicare.md).
+Once you've set up your account on NEO and have sent the Medicare paperwork, we'll now continue to set up your PRODA account. For a guide on what's involved, click on this [link](../../proda-account/how-to-connect-to-your-proda-account-new-medicare.md).
 
 ## 5. Patient
 

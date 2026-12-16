@@ -1,6 +1,6 @@
 # AIR Error Codes
 
-This page is dedicated to showing you some of the most common error codes when inputting an encounter within Neo. If you've encountered any of these codes and want to make changes, click on the link [here](how-to-edit-an-incorrect-encounter.md).
+This page is dedicated to showing you some of the most common error codes when inputting an encounter within NEO. If you've encountered any of these codes and want to make changes, click on the link [here](how-to-edit-an-incorrect-encounter.md).
 
 |  |  |
 | --- | --- |

@@ -10,7 +10,7 @@ This page will show you how to create a batch of claims for the day. There are c
 
 ## Marking the appointment as arrived.
 
-For Neo to convert the appointments straight into claims, the appointments must be marked as arrived. Not doing so, won't create the claim. Also, note that the referring consultant must also be in the appointment details for the referrals to be added (The most recent referral is added by default)
+For NEO to convert the appointments straight into claims, the appointments must be marked as arrived. Not doing so, won't create the claim. Also, note that the referring consultant must also be in the appointment details for the referrals to be added (The most recent referral is added by default)
 
 2\. Double click on an appointment and then click on the Action button.                                                                                                                                                                           3. Click on the arrived button.
 

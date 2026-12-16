@@ -20,7 +20,7 @@
 
 ## Toggling the different settings
 
-Neo allows you to select which parts of the system you can send via email or fax. The PDF versions of Treatment Notes, Letts, Invoices and Payments can be sent to the consultant, contacts, patients or anyone (manual override).
+NEO allows you to select which parts of the system you can send via email or fax. The PDF versions of Treatment Notes, Letts, Invoices and Payments can be sent to the consultant, contacts, patients or anyone (manual override).
 
 - To Consultant = Treatment Consultant (Work email must be filled in consultant contact details)
 - To Contact = Anyone in the contacts list (Work Email or Work Fax must be filled in)

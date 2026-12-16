@@ -29,7 +29,7 @@ The following steps will explain how to fill in your reminders. Depending on the
 - **Reminder Type** = Can be set to hours, days, or weeks prior to the appointment.
 - **Send SMS** = This checkbox is to indicate if you want to send the message as an SMS.
 - **Send Email** = This checkbox is to indicate if you want to send the message as an email.
-- **Placeholders** = Clicking on the placeholders button will open up various options that can be placed inside the message. There are various options such as 'Patient Name' or 'Provider Number' clicking on these buttons will make Neo automatically replace those words with the relevant details saved in Neo.
+- **Placeholders** = Clicking on the placeholders button will open up various options that can be placed inside the message. There are various options such as 'Patient Name' or 'Provider Number' clicking on these buttons will make NEO automatically replace those words with the relevant details saved in NEO.
 
 4\. Click on the Placeholders button.
 
@@ -57,7 +57,7 @@ You can either create a new appointment type that you want to link the telehealt
 
 ## How to fill in the appointment type details
 
-You will either need to make a single or class appointment depending on your telehealth appointment type. Based on that Fill in the name, duration, color, and description that you want however the appointment reminder must be selected with the telehealth reminder that was created previously for Neo to automatically send the telehealth details to your patients.
+You will either need to make a single or class appointment depending on your telehealth appointment type. Based on that Fill in the name, duration, color, and description that you want however the appointment reminder must be selected with the telehealth reminder that was created previously for NEO to automatically send the telehealth details to your patients.
 
 9\. Click on either the Single or Class Appointment Type
 

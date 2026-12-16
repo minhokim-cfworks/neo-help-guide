@@ -2,7 +2,7 @@
 
 ## Block Appointments
 
-You can block appointment slots in Neo so that patients won't be able to make online bookings or users within your Neo account will be notified of the consultant's unavailability.
+You can block appointment slots in NEO so that patients won't be able to make online bookings or users within your NEO account will be notified of the consultant's unavailability.
 
 1\. Select the Date/Time from and Date/Time to.
 

@@ -24,7 +24,7 @@ You'll need to enter the patient's contact details for them to get their online 
 
 ## Entering the details
 
-For you to give your patient online access, Neo requires two forms of information. This is their mobile phone number and email address. If you don't have these two details in the system you won't be able to enable the patient's online access.
+For you to give your patient online access, NEO requires two forms of information. This is their mobile phone number and email address. If you don't have these two details in the system you won't be able to enable the patient's online access.
 
 ## \* Must enter:
 
@@ -42,7 +42,7 @@ For you to give your patient online access, Neo requires two forms of informatio
 
 ## Enabling the patient with online access
 
-Once enabling the patient's online account, Neo will send them a link to create their own password so that they can access their Neo account. Once that's done you can freely share invoices, treatments or etc.
+Once enabling the patient's online account, NEO will send them a link to create their own password so that they can access their NEO account. Once that's done you can freely share invoices, treatments or etc.
 
 7\. Click on the 'Enable patient onlien access' button'.
 

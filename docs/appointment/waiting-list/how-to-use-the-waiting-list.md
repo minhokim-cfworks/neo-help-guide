@@ -2,7 +2,7 @@
 
 ## What is the waiting list?
 
-The waiting list is a feature that has been added into Neo for a list of patients who could not get placement slots for their appointments. A list of these patients can allow you to identify who is waiting for an available appointment if a prior patient cancels their appointment.
+The waiting list is a feature that has been added into NEO for a list of patients who could not get placement slots for their appointments. A list of these patients can allow you to identify who is waiting for an available appointment if a prior patient cancels their appointment.
 
 ## Going to Appointments
 

@@ -1,6 +1,6 @@
 # Australian Immunisation Register
 
-This category will show you how to use Medicare AIR within Neo.
+This category will show you how to use Medicare AIR within NEO.
 
 - [How to record an encounter (AIR)](how-to-record-an-encounter-air.md)
 - [How to Request a Patient's Immunisation Details](how-to-request-a-patients-immunisation-details.md)

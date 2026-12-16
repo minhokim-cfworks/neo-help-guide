@@ -28,7 +28,7 @@ This guide will show you how to assign multiple clinics to a treatment consultan
 
 ## Selecting the clinics
 
-On this page, you are able to select as many clinics that you have saved onto Neo. Restricting the treatment consultants' access will only allow them to see patients, treatment notes, appointments and etc just from the selected clinics. However, if you also wish to restrict certain features such as Invoices or settings, [click here](../clinic/managing-your-clinic/how-to-set-up-user-permission-settings.md). (This won't affect the subscriber accounts access, just the consultant's view.)
+On this page, you are able to select as many clinics that you have saved onto NEO. Restricting the treatment consultants' access will only allow them to see patients, treatment notes, appointments and etc just from the selected clinics. However, if you also wish to restrict certain features such as Invoices or settings, [click here](../clinic/managing-your-clinic/how-to-set-up-user-permission-settings.md). (This won't affect the subscriber accounts access, just the consultant's view.)
 
 5\. Select as many clinics from the drop down menu.
 

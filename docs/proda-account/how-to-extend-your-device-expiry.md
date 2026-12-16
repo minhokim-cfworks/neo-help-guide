@@ -2,7 +2,7 @@
 
 When setting up your connection to Medicare through PRODA you created a logical device for your organisation. Medicare requires that this device expires after six months. Within thirty days of expiry, it is possible to log on to PRODA and extends the expiry for another six months.
 
-Note: If your device has already expired you will need to re-enable it through PRODA by generating a new activation code and entering it into Neo.
+Note: If your device has already expired you will need to re-enable it through PRODA by generating a new activation code and entering it into NEO.
 
 **This warning will display when your device expiry will occur in 7 - 30 days.**
 
@@ -24,7 +24,7 @@ Note: If your device has already expired you will need to re-enable it through P
 
 ![](../assets/images/51026796302.png){ loading=lazy }
 
-4\. Select the device you use with Neo.
+4\. Select the device you use with NEO.
 
 ![](../assets/images/51026796943.png){ loading=lazy }
 
@@ -34,4 +34,4 @@ Note: If your device has already expired you will need to re-enable it through P
 
 6\. You have extended you device and can now logout of PRODA.
 
-7\. The device expiry warning will now be removed from Neo.
+7\. The device expiry warning will now be removed from NEO.

@@ -10,7 +10,7 @@
 
 ## Queued
 
-- The queued status shows all claims that are getting ready to be sent to Medicare with Neo's internal Medicare checks.
+- The queued status shows all claims that are getting ready to be sent to Medicare with NEO's internal Medicare checks.
 
 ![](../../assets/images/51025570853.png){ loading=lazy }
 
@@ -82,7 +82,7 @@
 
 ## Pendable
 
-- Pendable claims are claims that require further assessment by the user within Neo. These claims require additional checks due to the details of the claim.
+- Pendable claims are claims that require further assessment by the user within NEO. These claims require additional checks due to the details of the claim.
 
 **![](../../assets/images/51025594736.png){ loading=lazy }**
 

@@ -2,7 +2,7 @@
 
 ## Go to your patient's page
 
-Before you are able to send faxes to your referral consultant you have to be connected with ClickSend and have an account with them. Click on this [link](../integrations/how-to-connect-your-clicksend-account.md) to learn how to connect your ClickSend account with Neo.
+Before you are able to send faxes to your referral consultant you have to be connected with ClickSend and have an account with them. Click on this [link](../integrations/how-to-connect-your-clicksend-account.md) to learn how to connect your ClickSend account with NEO.
 
 **![](../assets/images/51009665900.png){ loading=lazy }**
 
@@ -24,7 +24,7 @@ Click on the treatment note that needs to be faxed. You will see 4 different opt
 
 ## Going to your profile page
 
-You will be able to send faxes to your referral consultants/GP's if you have their information saved within Neo. Also, note that consultants will only appear if they have a fax number saved onto their contact details.
+You will be able to send faxes to your referral consultants/GP's if you have their information saved within NEO. Also, note that consultants will only appear if they have a fax number saved onto their contact details.
 
 3\. Click on the consultant drop down menu and select a consultant.
 

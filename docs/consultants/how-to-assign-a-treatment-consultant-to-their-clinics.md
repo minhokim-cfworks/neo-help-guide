@@ -2,7 +2,7 @@
 
 ## Going to the consultant's page
 
-This guide will show you how to assign a consultant to their relevant clinic within Neo. This will allow that treatment consultant to only make changes to the clinics that they are assigned to.
+This guide will show you how to assign a consultant to their relevant clinic within NEO. This will allow that treatment consultant to only make changes to the clinics that they are assigned to.
 
 1\. From the left-hand menu, click on **Consultants**
 

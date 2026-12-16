@@ -1,14 +1,14 @@
 # Quick Start Guide
 
-## Getting started with Neo
+## Getting started with NEO
 
-There are several different settings and paperwork that you should get started so that you have a seamless experience with Neo. Once everything is set up Neo will reduce your administration time and you'll be able to spend more time with your patients.
+There are several different settings and paperwork that you should get started so that you have a seamless experience with NEO. Once everything is set up NEO will reduce your administration time and you'll be able to spend more time with your patients.
 
 ## 1. Medicare Paperwork
 
 If you intend to claim Medicare / DVA services for your clinic, you will need to get started with the paperwork involved. These steps will help you find the necessary information needed to quickly fill in your paperwork.
 
-You will need to fill in this [**HW027**](https://www.servicesaustralia.gov.au/organisations/health-professionals/forms/hw027) form that registers your clinic Neo software with Medicare / DVA. In this form, you will have two key information which include the **PKI key (Public Key Infrastructure)** and the **location ID**.
+You will need to fill in this [**HW027**](https://www.servicesaustralia.gov.au/organisations/health-professionals/forms/hw027) form that registers your clinic NEO software with Medicare / DVA. In this form, you will have two key information which include the **PKI key (Public Key Infrastructure)** and the **location ID**.
 
 **Location ID = [Click here for the link](how-to-find-the-location-minor-id.md)**
 
@@ -20,7 +20,7 @@ If you're coming from another practice management software please contact us at 
 
 ## 3. Appointments
 
-Setting up and getting to know how to create appointments is crucial when using practice management software. Neo has made it very easy to create appointments. Follow this [guide](../appointment/managing-your-appointment-settings/how-to-create-and-edit-an-appointment.md) for a quick and easy way to create appointments. Additionally, follow this [guide](../appointment/managing-your-appointment-settings/index.md) to create different appointment types and reminders.
+Setting up and getting to know how to create appointments is crucial when using practice management software. NEO has made it very easy to create appointments. Follow this [guide](../appointment/managing-your-appointment-settings/how-to-create-and-edit-an-appointment.md) for a quick and easy way to create appointments. Additionally, follow this [guide](../appointment/managing-your-appointment-settings/index.md) to create different appointment types and reminders.
 
 ## 4. Patients
 
@@ -28,7 +28,7 @@ If you've gone through our easy patient data migration then you can follow this 
 
 ## 5. Clinic Setup
 
-The clinic page in Neo allows you to edit multiple different settings. These settings include areas such as the online bookings page, invoicing (clinic bank details for invoices), appointment settings (clinic hours), and reminder settings (SMS subject and texts). You can find the guides at this [link](../clinic/managing-your-clinic/index.md).
+The clinic page in NEO allows you to edit multiple different settings. These settings include areas such as the online bookings page, invoicing (clinic bank details for invoices), appointment settings (clinic hours), and reminder settings (SMS subject and texts). You can find the guides at this [link](../clinic/managing-your-clinic/index.md).
 
 ## 6. Treatment Notes
 
@@ -36,7 +36,7 @@ Treatment notes can be a very important aspect of your clinic. So it's important
 
 ## 7. Medicare / DVA claiming
 
-In Neo, you are able to directly claim for Medicare/DVA services that you perform within your clinics. There is no need to integrate with any third-party applications. Click [here](../medicare-claiming/medicare-claiming/index.md) for all the different guides related to claiming.
+In NEO, you are able to directly claim for Medicare/DVA services that you perform within your clinics. There is no need to integrate with any third-party applications. Click [here](../medicare-claiming/medicare-claiming/index.md) for all the different guides related to claiming.
 
 ## 8. Integration
 

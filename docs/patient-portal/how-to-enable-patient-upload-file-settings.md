@@ -2,7 +2,7 @@
 
 ## Patient Upload file settings
 
-In order for patients to upload various files to your Neo account, you will need to do the following steps. This is to ensure that the correct files are being uploaded to your account. However, if your patient does not have access to the patient portal, [click here](how-to-enable-a-patients-online-access-account.md) for a guide on how to enable this access.
+In order for patients to upload various files to your NEO account, you will need to do the following steps. This is to ensure that the correct files are being uploaded to your account. However, if your patient does not have access to the patient portal, [click here](how-to-enable-a-patients-online-access-account.md) for a guide on how to enable this access.
 
 1\. From the left-hand menu, click on **Patients.**
 

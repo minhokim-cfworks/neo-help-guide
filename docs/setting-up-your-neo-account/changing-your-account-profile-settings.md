@@ -10,7 +10,7 @@ The profile page will contain your account settings. This account settings page 
 
 ## Your profile
 
-Your profile will contain your First Name, Last Name, Email, and Phone Number. For example, if you were to change the email, then you would need to use the changed email to log into Neo.
+Your profile will contain your First Name, Last Name, Email, and Phone Number. For example, if you were to change the email, then you would need to use the changed email to log into NEO.
 
 2\. Click on the Edit button to change the setting.
 
