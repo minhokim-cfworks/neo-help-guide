@@ -1,6 +1,6 @@
 # Patients
 
-This category will guide you in managing the patient settings within NEO.
+This category will guide you in managing the patient settings within Neo.
 
 - [How to create a new patient](how-to-create-a-new-patient.md)
 - [How to Disable/Delete a patient](how-to-disable-delete-a-patient.md)

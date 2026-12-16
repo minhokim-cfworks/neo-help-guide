@@ -10,38 +10,45 @@ Once a PCI is completed either a Statement of Claim and Benefit, or Lodgement Ad
 
 - A Lodgement Advice is provided to the claimant when a patient claim has been lodged in real time and **referred to an agency operator** for action.
 
-1\. From the left-hand menu, click on **Patients**
+<span class="neo-step__num">1</span> From the left-hand menu, click on **Patients**
+{: .neo-step }
 
-2\. Select or search for a patient.
+<span class="neo-step__num">2</span> Select or search for a patient.
+{: .neo-step }
 
 ![](../../assets/images/51024463656.png){ width="366" loading=lazy }
 
-**Medicare page**
+## Medicare page
 
-3\. Click on the Medicare tab to go the claiming page.
+<span class="neo-step__num">3</span> Click on the Medicare tab to go the claiming page.
+{: .neo-step }
 
 ![](../../assets/images/51024494147.png){ loading=lazy }
 
-**Creating the PCI claim**
+## Creating the PCI claim
 
 Patient Interactive Claims that are sent to Medicare and should be processed instantly. These claims should be assessed in real time meaning that a response will come back whether if they have been processed or have failed. Patients should expect their funds to be transferred to their account within a few business days (Once a successful report comes back from Medicare).
 
-4\. Click on the drop-down menu within the Claims tile and select PCI.
+<span class="neo-step__num">4</span> Click on the drop-down menu within the Claims tile and select PCI.
+{: .neo-step }
 
 ![](../../assets/images/51024495210.png){ loading=lazy }
 
-**Entering the PCI claim details**
+## Entering the PCI claim details
 
 The details you must enter are shown in the red boxes below. If there are additional details you have to put in such as the bank details click on the checkboxes to open the additional fields. (In the Account Paid field, Paid in Full = the patient receiving the funds from Medicare, whereas Not Paid = Clinic/Consultant receiving funds from Medicare)
 
-5\. Enter the relevant details as indicated and click Save. (Make sure to enter any additional details if needed)
+<span class="neo-step__num">5</span> Enter the relevant details as indicated and click Save. (Make sure to enter any additional details if needed)
+{: .neo-step }
 
 ![](../../assets/images/51024495280.png){ loading=lazy }
 
-6\. Click the Submit claim button.
+<span class="neo-step__num">6</span> Click the Submit claim button.
+{: .neo-step }
 
 ![](../../assets/images/51027882069.png){ loading=lazy }
 
-7\. Click as indicated to display and print the Statement of Claim and Benefit or Lodgement Advice.
+<span class="neo-step__num">7</span> Click as indicated to display and print the Statement of Claim and Benefit or Lodgement Advice.
+{: .neo-step }
 
 ![](../../assets/images/51027883085.png){ loading=lazy }

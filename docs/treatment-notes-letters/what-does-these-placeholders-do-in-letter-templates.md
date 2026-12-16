@@ -6,13 +6,15 @@ Letter template placeholders were implemented so that treatment consultants coul
 
 ## Going to the settings page
 
-1\. Click on the settings tab on the left hand menu.
+<span class="neo-step__num">1</span> Click on the settings tab on the left hand menu.
+{: .neo-step }
 
 ![](../assets/images/51009620654.png){ width="186" loading=lazy }
 
 ## Click on the Letters button
 
-2\. Click on the letters button within the Templates tile.
+<span class="neo-step__num">2</span> Click on the letters button within the Templates tile.
+{: .neo-step }
 
 ![](../assets/images/51059741396.png){ loading=lazy }
 
@@ -20,7 +22,8 @@ Letter template placeholders were implemented so that treatment consultants coul
 
 You can either edit an exisiting letter template or create a new letter template.
 
-3\. Click on the 'Create Template' button on the right hand side.
+<span class="neo-step__num">3</span> Click on the 'Create Template' button on the right hand side.
+{: .neo-step }
 
 ![](../assets/images/51059741623.png){ loading=lazy }
 

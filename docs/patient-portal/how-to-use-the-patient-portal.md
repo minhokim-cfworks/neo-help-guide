@@ -54,7 +54,7 @@ The documents page contains any type of documents that the consultant wishes to 
 
 ---
 
-## Notes
+**Notes**
 
 **![](../assets/images/51038553349.png){ width="345" loading=lazy }**
 

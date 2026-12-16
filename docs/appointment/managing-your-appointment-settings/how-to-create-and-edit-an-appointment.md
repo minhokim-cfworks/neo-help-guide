@@ -4,7 +4,8 @@
 
 The appointments calendar is where all of your patient's appointments will be saved in. You can create, edit, reschedule, block, and delete appointments through this calendar view.
 
-1\. From the left-hand menu, click on **Appointments**
+<span class="neo-step__num">1</span> From the left-hand menu, click on **Appointments**
+{: .neo-step }
 
 ![](../../assets/images/51009563013.png){ width="314" loading=lazy }
 
@@ -12,11 +13,14 @@ The appointments calendar is where all of your patient's appointments will be sa
 
 You can create a new appointment if the appointment does not clash or overlap with any other appointment.
 
-2\. Double click on an empty time period.
+<span class="neo-step__num">2</span> Double click on an empty time period.
+{: .neo-step }
 
-3\. Enter the details in the red spaces shown below. (Referred consultant can be             empty)
+<span class="neo-step__num">3</span> Enter the details in the red spaces shown below. (Referred consultant can be             empty)
+{: .neo-step }
 
-4\. Click on the 'Save' button
+<span class="neo-step__num">4</span> Click on the 'Save' button
+{: .neo-step }
 
 ![](../../assets/images/51009620259.png){ width="718" loading=lazy }
 
@@ -24,10 +28,13 @@ You can create a new appointment if the appointment does not clash or overlap wi
 
 You can edit an appointment if you have made a mistake or need to reschedule the appointment.
 
-5\. Double click on an existing appointment
+<span class="neo-step__num">5</span> Double click on an existing appointment
+{: .neo-step }
 
-6\. Edit all relevant details
+<span class="neo-step__num">6</span> Edit all relevant details
+{: .neo-step }
 
-7\. Click on the 'Save' button
+<span class="neo-step__num">7</span> Click on the 'Save' button
+{: .neo-step }
 
 ![](../../assets/images/51010201998.png){ width="428" loading=lazy }

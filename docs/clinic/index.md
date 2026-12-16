@@ -1,6 +1,6 @@
 # Clinic
 
-This category will guide you in managing the clinic settings within NEO.
+This category will guide you in managing the clinic settings within Neo.
 
 ## Managing your Clinic
 

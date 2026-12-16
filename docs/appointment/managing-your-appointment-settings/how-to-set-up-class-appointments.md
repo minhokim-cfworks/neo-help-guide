@@ -2,7 +2,8 @@
 
 ## Go to the settings page
 
-1\. Click on the settings tab on the left hand menu.
+<span class="neo-step__num">1</span> Click on the settings tab on the left hand menu.
+{: .neo-step }
 
 ![](../../assets/images/51009656446.png){ width="185" loading=lazy }
 
@@ -10,7 +11,8 @@
 
 You will be able to toggle between single and class appointments through the appointment types page.
 
-2\. Click on the appointment types button within the appointments tile.
+<span class="neo-step__num">2</span> Click on the appointment types button within the appointments tile.
+{: .neo-step }
 
 ![](../../assets/images/51009656489.png){ width="461" loading=lazy }
 
@@ -18,9 +20,11 @@ You will be able to toggle between single and class appointments through the app
 
 Select an appointment type that you want to toggle the class appointment. You will be able to turn on the class appointment setting within the edit page.
 
-3\. Select an appointment type that you wish to change to a class appointment.
+<span class="neo-step__num">3</span> Select an appointment type that you wish to change to a class appointment.
+{: .neo-step }
 
-4\. Click on the edit button on the top right hand corner within the appointment type             tile.
+<span class="neo-step__num">4</span> Click on the edit button on the top right hand corner within the appointment type             tile.
+{: .neo-step }
 
 ![](../../assets/images/51009656589.png){ loading=lazy }
 
@@ -28,11 +32,14 @@ Select an appointment type that you want to toggle the class appointment. You wi
 
 Select an appointment type that you want to toggle the class appointment. You will be able to turn on the class appointment setting within the edit page.
 
-5\. Click on the class appointment box to turn on the class appointment for that                 appointment type.
+<span class="neo-step__num">5</span> Click on the class appointment box to turn on the class appointment for that                 appointment type.
+{: .neo-step }
 
-6\. Type in a number for the class appointment limit. (This limits on how many people may attend the class appointment)
+<span class="neo-step__num">6</span> Type in a number for the class appointment limit. (This limits on how many people may attend the class appointment)
+{: .neo-step }
 
-7\. Click on the save button on the right hand side.
+<span class="neo-step__num">7</span> Click on the save button on the right hand side.
+{: .neo-step }
 
 ![](../../assets/images/51009656806.png){ loading=lazy }
 

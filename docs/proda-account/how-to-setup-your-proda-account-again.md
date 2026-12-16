@@ -4,13 +4,15 @@
 
 If for some reason PRODA or Medicare rejects your claiming forms, setting up your PRODA account again may trigger the system to work again. The following guide will help you setup your PRODA account again.
 
-1\. Click on 'Organisations' on the top right hand corner.
+<span class="neo-step__num">1</span> Click on 'Organisations' on the top right hand corner.
+{: .neo-step }
 
 ![](../assets/images/51091240012.png){ loading=lazy }
 
 ## Selecting the clinic that is linked to your PRODA account
 
-2\. Click on the name of your clinic/business name.
+<span class="neo-step__num">2</span> Click on the name of your clinic/business name.
+{: .neo-step }
 
 ![](../assets/images/51091240438.png){ loading=lazy }
 
@@ -25,9 +27,11 @@ If for some reason PRODA or Medicare rejects your claiming forms, setting up you
 
 ## Remove the Service Provider
 
-4\. Click on the 'Remove Service Provider' button.
+<span class="neo-step__num">4</span> Click on the 'Remove Service Provider' button.
+{: .neo-step }
 
-5\. Then click on the Confirm button Click on the 'Remove Service Provider' button.
+<span class="neo-step__num">5</span> Then click on the Confirm button Click on the 'Remove Service Provider' button.
+{: .neo-step }
 
 ![](../assets/images/51091241176.png){ loading=lazy }
 
@@ -35,9 +39,11 @@ If for some reason PRODA or Medicare rejects your claiming forms, setting up you
 
 ## Readding the service provider
 
-6\. Click on the 'Service Provider' drop-down menu.
+<span class="neo-step__num">6</span> Click on the 'Service Provider' drop-down menu.
+{: .neo-step }
 
-7\. Then click on the 'Add Service Provider' button.
+<span class="neo-step__num">7</span> Then click on the 'Add Service Provider' button.
+{: .neo-step }
 
 ![](../assets/images/51091241631.png){ loading=lazy }
 
@@ -45,9 +51,11 @@ If for some reason PRODA or Medicare rejects your claiming forms, setting up you
 
 ## Adding the Medicare Online/ECLIPSE/DVA/AIR service provider
 
-8\. Click on the 'Medicare Online/ECLIPSE/DVA' option.
+<span class="neo-step__num">8</span> Click on the 'Medicare Online/ECLIPSE/DVA' option.
+{: .neo-step }
 
-9\. Then click on the 'Add Service Provider' button.
+<span class="neo-step__num">9</span> Then click on the 'Add Service Provider' button.
+{: .neo-step }
 
 ![](../assets/images/51091242081.png){ loading=lazy }
 
@@ -55,8 +63,10 @@ If for some reason PRODA or Medicare rejects your claiming forms, setting up you
 
 ## Adding the Medicare Online/ECLIPSE/DVA/AIR service provider
 
-10\. If you have an existing PKI certificate click on Yes. If you don't click on No.
+<span class="neo-step__num">10</span> If you have an existing PKI certificate click on Yes. If you don't click on No.
+{: .neo-step }
 
-11\. Input the Minor ID. (To find where your Minor ID is click on this [link.](../setting-up-your-neo-account/how-to-find-the-location-minor-id.md))
+<span class="neo-step__num">11</span> Input the Minor ID. (To find where your Minor ID is click on this [link.](../setting-up-your-neo-account/how-to-find-the-location-minor-id.md))
+{: .neo-step }
 
 ![](../assets/images/51091242336.png){ loading=lazy }

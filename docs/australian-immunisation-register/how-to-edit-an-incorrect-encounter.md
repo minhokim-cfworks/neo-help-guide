@@ -4,19 +4,22 @@
 
 ## Going to patients
 
-1\. From the left-hand menu, click on **Patients.**
+<span class="neo-step__num">1</span> From the left-hand menu, click on **Patients.**
+{: .neo-step }
 
 ![](../assets/images/51024143416.png){ width="156" loading=lazy }
 
 ## Selecting the patient
 
-2\. Click on the 'Eye' icon or the name of the patient.
+<span class="neo-step__num">2</span> Click on the 'Eye' icon or the name of the patient.
+{: .neo-step }
 
 ![](../assets/images/51161225656.png){ loading=lazy }
 
 ## Going to the Medicare tab
 
-3\. Click on the Medicare tab, once the patient is selected.
+<span class="neo-step__num">3</span> Click on the Medicare tab, once the patient is selected.
+{: .neo-step }
 
 ![](../assets/images/51024143557.png){ loading=lazy }
 
@@ -24,7 +27,8 @@
 
 The request button shown in the form of a link will allow NEO to request the details from AIR.
 
-4\. Click on the 'Request' Link within the Australian immunisation register tile.
+<span class="neo-step__num">4</span> Click on the 'Request' Link within the Australian immunisation register tile.
+{: .neo-step }
 
 ![](../assets/images/51024241061.png){ width="599" loading=lazy }
 
@@ -32,7 +36,8 @@ The request button shown in the form of a link will allow NEO to request the det
 
 Requesting the patient's immunisation details will allow NEO to retrieve and display the patient's immnuisation within the system. If you want to view the patient's immunisation details through Medicare's PDF format [click here.](how-to-request-a-patients-immunisation-history-statement-as-a-medicare.md)
 
-5\. Click on the request link that is shown in the red box below.
+<span class="neo-step__num">5</span> Click on the request link that is shown in the red box below.
+{: .neo-step }
 
 ![](../assets/images/51024241049.png){ width="666" loading=lazy }
 
@@ -42,7 +47,8 @@ Requesting the patient's immunisation details will allow NEO to retrieve and dis
 
 Once you view the list of immunisations, you can observe if there are any errors in immunisations. Clicking on the Edit button will take you to the update encounter page. Within this page, you will be able to edit any of the incorrect details. There will also be various error codes which can mean different things, for a brief explanation on what each code means click [here](air-error-codes.md).
 
-6\. Click on the 'Edit' button.
+<span class="neo-step__num">6</span> Click on the 'Edit' button.
+{: .neo-step }
 
 ![](../assets/images/51027455673.png){ loading=lazy }
 

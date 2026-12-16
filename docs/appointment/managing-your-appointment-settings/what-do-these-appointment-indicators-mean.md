@@ -6,24 +6,29 @@ There are appointment indicators that show on the appointment slot, the status o
 
 ## Medicare / DVA Claim Indicators
 
-## 1. Grey Medicare Icon = Claim has been submitted
+<span class="neo-step__num">1</span> Grey Medicare Icon = Claim has been submitted
+{: .neo-step }
 
 ![](../../assets/images/51059738534.png){ loading=lazy }
 
-## 2. Blue Medicare Icon = Claim is awaiting report
+<span class="neo-step__num">2</span> Blue Medicare Icon = Claim is awaiting report
+{: .neo-step }
 
 ![](../../assets/images/51059739707.png){ loading=lazy }
 
-## 3. Green Medicare Icon = Claim has been completed and paid.
+<span class="neo-step__num">3</span> Green Medicare Icon = Claim has been completed and paid.
+{: .neo-step }
 
 ![](../../assets/images/51059739715.png){ loading=lazy }
 
 ## Invoice Indicators
 
-## 1. Blue Invoice Icon = Invoice has been completed but not paid.
+<span class="neo-step__num">1</span> Blue Invoice Icon = Invoice has been completed but not paid.
+{: .neo-step }
 
 ![](../../assets/images/51059740160.png){ loading=lazy }
 
-## 2. Green Invoice Icon = Invoice has been completed and paid.
+<span class="neo-step__num">2</span> Green Invoice Icon = Invoice has been completed and paid.
+{: .neo-step }
 
 ![](../../assets/images/51059740427.png){ loading=lazy }

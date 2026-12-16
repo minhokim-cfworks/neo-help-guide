@@ -268,3 +268,20 @@ body:has(.neo-hero) .md-header label.md-header__button[for="__search"] { display
   display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .neo-search-results mark { background: rgba(3, 169, 244, .18); color: inherit; border-radius: 3px; padding: 0 1px; }
 .neo-search-empty { padding: 1rem 1.1rem; font-size: .78rem; color: var(--neo-muted); }
+
+/* ---------- Numbered steps in articles ---------- */
+.md-typeset p.neo-step {
+  position: relative;
+  margin: 1.4rem 0 .8rem; padding: .7rem 1rem .7rem 3.1rem;
+  background: var(--neo-brand-soft); border-left: 3px solid var(--neo-sky); border-radius: 0 10px 10px 0;
+  color: var(--neo-brand-dark); font-weight: 600; line-height: 1.55;
+}
+.md-typeset p.neo-step strong { color: var(--neo-charcoal); }
+.md-typeset p.neo-step a { color: var(--neo-brand-dark); text-decoration: underline; text-underline-offset: 2px; }
+.neo-step__num {
+  position: absolute; left: .9rem; top: .68rem;
+  display: grid; place-items: center;
+  width: 1.55rem; height: 1.55rem;
+  border-radius: 50%; background: var(--neo-sky); color: #fff;
+  font-size: .72rem; font-weight: 700; line-height: 1;
+}

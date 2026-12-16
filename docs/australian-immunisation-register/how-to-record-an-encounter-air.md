@@ -4,19 +4,22 @@ Participating health professionals may utilise the services and information prov
 
 ## Going to patients
 
-1\. From the left-hand menu, click on **Patients.**
+<span class="neo-step__num">1</span> From the left-hand menu, click on **Patients.**
+{: .neo-step }
 
 ![](../assets/images/51024143416.png){ width="156" loading=lazy }
 
 ## Selecting the patient
 
-2\. Click on the 'Eye' icon or the name of the patient.
+<span class="neo-step__num">2</span> Click on the 'Eye' icon or the name of the patient.
+{: .neo-step }
 
 ![](../assets/images/51160984843.png){ loading=lazy }
 
 ## Going to the Medicare tab
 
-3\. Click on the Medicare tab, once the patient is selected.
+<span class="neo-step__num">3</span> Click on the Medicare tab, once the patient is selected.
+{: .neo-step }
 
 ![](../assets/images/51024143557.png){ loading=lazy }
 
@@ -24,7 +27,8 @@ Participating health professionals may utilise the services and information prov
 
 If you want to view the patient's previous immunisation details click on this [link here](how-to-view-and-request-the-patients-immunisation-information-from-air.md).
 
-4\. Click on the plus button within the 'Australian Immunisation Register' tile.
+<span class="neo-step__num">4</span> Click on the plus button within the 'Australian Immunisation Register' tile.
+{: .neo-step }
 
 ![](../assets/images/51024145927.png){ loading=lazy }
 
@@ -40,11 +44,12 @@ Possible values: Antenatal, NIP/Commonwealth, Private, State Program.
 - **Route of****Administration**: Required for some vaccines. NEO will prompt if necessary.
 Possible values: Oral, Subcutaneous, Intradermal, Intramuscular.
 
-5\. Fill in the relevant details by filling in the marked fields below. Then click on the record button to save.
+<span class="neo-step__num">5</span> Fill in the relevant details by filling in the marked fields below. Then click on the record button to save.
+{: .neo-step }
 
 ![](../assets/images/51160979605.png){ loading=lazy }
 
-## Note:
+**Note:**
 
 - NEO is constantly updated with the latest vaccine codes released from the Australian Immunisation Register. You can expect all vaccine codes to be automatically updated when using NEO.
 

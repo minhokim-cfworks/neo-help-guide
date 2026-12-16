@@ -4,27 +4,32 @@
 
 This step involves inputting the Clinic's identifier for the location ID (supplied by us) into the Medicare services so that the claims can go through within the specific location (Clinic).
 
-1\. Log into your Proda Account.
+<span class="neo-step__num">1</span> Log into your Proda Account.
+{: .neo-step }
 
-2\. Go to your Organisation.
+<span class="neo-step__num">2</span> Go to your Organisation.
+{: .neo-step }
 
 ![](../assets/images/51035574019.png){ width="456" loading=lazy }
 
 ## Going to your Organisation
 
-3\. Click on your Organisation.
+<span class="neo-step__num">3</span> Click on your Organisation.
+{: .neo-step }
 
 ![](../assets/images/51036740569.png){ width="537" loading=lazy }
 
 ## Selecting the member
 
-4\. Select the required individual within the Member list.
+<span class="neo-step__num">4</span> Select the required individual within the Member list.
+{: .neo-step }
 
 ![](../assets/images/51036741749.png){ width="491" loading=lazy }
 
 ## Delegating attributes to the member
 
-5\. Select the 'Delegate to this member' button.
+<span class="neo-step__num">5</span> Select the 'Delegate to this member' button.
+{: .neo-step }
 
 ![](../assets/images/51036742052.png){ width="516" loading=lazy }
 
@@ -32,8 +37,10 @@ This step involves inputting the Clinic's identifier for the location ID (suppli
 
 The highlighted options below must be selected in order for your member to be able to connect NEO to Medicare.
 
-6\. Select the 'Device Management' first then click on the Delegate button.
+<span class="neo-step__num">6</span> Select the 'Device Management' first then click on the Delegate button.
+{: .neo-step }
 
-7\. Select the 'Service Management' second then click on the Delegate button.
+<span class="neo-step__num">7</span> Select the 'Service Management' second then click on the Delegate button.
+{: .neo-step }
 
 ![](../assets/images/51036741988.png){ loading=lazy }

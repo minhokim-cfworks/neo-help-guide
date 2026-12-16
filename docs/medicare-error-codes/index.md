@@ -1,6 +1,6 @@
 # Medicare Error Codes
 
-This category will give a list of possible Medicare/DVA error codes that shows up on your processing report on NEO.
+This category will give a list of possible Medicare/DVA error codes that shows up on your processing report on Neo.
 
 - [129 Medicare error code (Service is not payable without the base item/s)](129-medicare-error-code-service-is-not-payable-without-the-base-item-s.md)
 - [137 Medicare error code (Details of requesting provider not shown on account / receipt)](137-medicare-error-code-details-of-requesting-provider-not-shown-on-ac.md)

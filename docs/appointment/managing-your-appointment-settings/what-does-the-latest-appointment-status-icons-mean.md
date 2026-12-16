@@ -1,12 +1,12 @@
 # What does the Latest Appointment Status icons mean?
 
-## Latest Appointment Status :
+## Latest Appointment Status
 
 This page outlines the different appointment status's that is shown when creating an appointment for a patient. A yellow indicator outline will appear over the patient box and you can hover your mouse over that indicator to view the patients latest appointment status's. The included information will show you the patient's latest 3 appointment status's.
 
 ![](../../assets/images/51040617940.gif){ loading=lazy }
 
-## Confirmation Status :
+## Confirmation Status
 
 ---
 
@@ -20,7 +20,7 @@ Not Confirmed = The patient has not confirmed the appointment.
 
 Cancelled = The patient has cancelled the appointment.
 
-## Arrival Status :
+## Arrival Status
 
 ---
 

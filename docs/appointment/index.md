@@ -1,6 +1,6 @@
 # Appointment
 
-This category will guide you on how to manage the different appointment settings within NEO.
+This category will guide you on how to manage the different appointment settings within Neo.
 
 ## Managing your Appointment Settings
 

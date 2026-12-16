@@ -10,7 +10,8 @@
 
 ## Creating a product item
 
-1\. Click on the 'Create product item' button.
+<span class="neo-step__num">1</span> Click on the 'Create product item' button.
+{: .neo-step }
 
 ![](../assets/images/51009857499.png){ loading=lazy }
 
@@ -23,6 +24,7 @@ You can fill in the details of the products that you sell at your clinic on this
 - **Tax Percent** = The tax percentage that is applied to the product.
 - **Short Description** = This short description will be shown when on the details page of the product items.
 
-2\. Fill in the relevant details and then click on the 'Save' button.
+<span class="neo-step__num">2</span> Fill in the relevant details and then click on the 'Save' button.
+{: .neo-step }
 
 ![](../assets/images/51024578173.png){ loading=lazy }

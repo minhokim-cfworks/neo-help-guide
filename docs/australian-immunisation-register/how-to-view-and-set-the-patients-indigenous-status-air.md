@@ -4,19 +4,22 @@
 
 ## Going to patients
 
-1\. From the left-hand menu, click on **Patients.**
+<span class="neo-step__num">1</span> From the left-hand menu, click on **Patients.**
+{: .neo-step }
 
 ![](../assets/images/51024253065.png){ width="156" loading=lazy }
 
 ## Selecting the patient
 
-2\. Click on the 'Eye' icon or the name of the patient.
+<span class="neo-step__num">2</span> Click on the 'Eye' icon or the name of the patient.
+{: .neo-step }
 
 ![](../assets/images/51024253066.png){ width="514" loading=lazy }
 
 ## Going to the Medicare tab
 
-3\. Click on the Medicare tab, once the patient is selected.
+<span class="neo-step__num">3</span> Click on the Medicare tab, once the patient is selected.
+{: .neo-step }
 
 ![](../assets/images/51024253064.png){ loading=lazy }
 
@@ -24,7 +27,8 @@
 
 A disclaimer pop-up window will appear show to make sure you select the patient's correct details.
 
-4\. Click on the 'Is Indigenous' link that is within the Australian Immunisation Register tile.
+<span class="neo-step__num">4</span> Click on the 'Is Indigenous' link that is within the Australian Immunisation Register tile.
+{: .neo-step }
 
 ![](../assets/images/51024253106.png){ width="546" loading=lazy }
 

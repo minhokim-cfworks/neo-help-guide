@@ -10,7 +10,8 @@ If you are not sure how to get the page below please click on this [link here](h
 
 Adding the patient's vaccine indicator will prompt a pop-up window that shows a disclaimer. Carefully read through the details and accept the indicator if you want to proceed.
 
-1\. Click on the 'add' Link within the Australian immunisation register tile. (Special Risk Group)
+<span class="neo-step__num">1</span> Click on the 'add' Link within the Australian immunisation register tile. (Special Risk Group)
+{: .neo-step }
 
 ![](../assets/images/51024331906.png){ loading=lazy }
 
@@ -18,7 +19,8 @@ Adding the patient's vaccine indicator will prompt a pop-up window that shows a 
 
 The remove button will also prompt a pop-up window which will warn you of the details regarding removing the indicator. Please read it carefully and proceed.
 
-2\. Click on the 'Remove' Link within the Australian immunisation register tile. (Special Risk Group)
+<span class="neo-step__num">2</span> Click on the 'Remove' Link within the Australian immunisation register tile. (Special Risk Group)
+{: .neo-step }
 
 ![](../assets/images/51024331844.png){ loading=lazy }
 

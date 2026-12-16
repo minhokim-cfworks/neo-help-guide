@@ -1,6 +1,6 @@
 # Medicare Claiming
 
-This category will guide you on how to create Medicare claims through NEO.
+This category will guide you on how to create Medicare claims through Neo.
 
 ## Medicare Claiming
 

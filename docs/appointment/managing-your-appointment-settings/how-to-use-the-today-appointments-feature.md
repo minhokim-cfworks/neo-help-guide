@@ -20,12 +20,16 @@ Once in the grid view, you can select a date range so that you can download/prin
 
 You can view all the appointments for the selected ate range by clicking on the view button as soon as you're on the Dashboard page. Once on the page below you can select a From/To Date Range. E.G. You want to pre-print a consultants appointments for the week ahead.
 
-1\. Select the consultant.
+<span class="neo-step__num">1</span> Select the consultant.
+{: .neo-step }
 
-2\. Select the From Date
+<span class="neo-step__num">2</span> Select the From Date
+{: .neo-step }
 
-3\. Select the To Date
+<span class="neo-step__num">3</span> Select the To Date
+{: .neo-step }
 
-4\. Then click on the Search Button.
+<span class="neo-step__num">4</span> Then click on the Search Button.
+{: .neo-step }
 
 ![](../../assets/images/51075551612.png){ loading=lazy }

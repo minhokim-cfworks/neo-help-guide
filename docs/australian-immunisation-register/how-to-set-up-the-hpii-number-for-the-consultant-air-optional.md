@@ -8,19 +8,22 @@ The hpii number is an optional identifier that should be inputted with the treat
 
 ## Going to the consultant's tab
 
-1\. From the left-hand menu, click on **Consultants.**
+<span class="neo-step__num">1</span> From the left-hand menu, click on **Consultants.**
+{: .neo-step }
 
 ![](../assets/images/51025709618.png){ width="188" loading=lazy }
 
 ## Selecting the relevant consultant
 
-2\. Click on the 'eye icon' or the name of the relevant consultant within the Treatment consultant box. Otherwise, click on the 'window' button if you cannot find the relevant consultant.
+<span class="neo-step__num">2</span> Click on the 'eye icon' or the name of the relevant consultant within the Treatment consultant box. Otherwise, click on the 'window' button if you cannot find the relevant consultant.
+{: .neo-step }
 
 ![](../assets/images/51025709666.png){ width="557" loading=lazy }
 
 ## Editing the consultant's details
 
-3\. Click on the 'edit' button in the Treatment Consultant Details box.
+<span class="neo-step__num">3</span> Click on the 'edit' button in the Treatment Consultant Details box.
+{: .neo-step }
 
 ![](../assets/images/51025709696.png){ width="437" loading=lazy }
 
@@ -28,7 +31,8 @@ The hpii number is an optional identifier that should be inputted with the treat
 
 The hpii number is used to identify the healthcare individual that is to be set within NEO so that all correct information is received and sent.
 
-4\. Input the treatment consultants hpii number in the field marked below**.**Then click on the save button.
+<span class="neo-step__num">4</span> Input the treatment consultants hpii number in the field marked below**.**Then click on the save button.
+{: .neo-step }
 
 ![](../assets/images/51025709736.png){ width="428" loading=lazy }
 

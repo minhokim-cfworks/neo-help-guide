@@ -8,21 +8,25 @@ The ihi number is an optional identifier that should be inputted with the treatm
 
 ## Going to a patient
 
-1\. From the left-hand menu, click on **Patients.**
+<span class="neo-step__num">1</span> From the left-hand menu, click on **Patients.**
+{: .neo-step }
 
 ![](../assets/images/51025708316.png){ width="162" loading=lazy }
 
 ## Selecting the relevant Patient
 
-2\. Click on the relevant Patient by clicking on the name or the 'eye' icon.
+<span class="neo-step__num">2</span> Click on the relevant Patient by clicking on the name or the 'eye' icon.
+{: .neo-step }
 
 **![](../assets/images/51025708385.png){ width="631" loading=lazy }**
 
 ## Editing the Patient Medicare Details
 
-3\. Click on the details tab.
+<span class="neo-step__num">3</span> Click on the details tab.
+{: .neo-step }
 
-4\. Click on the edit button within the 'Medicare Details' box.
+<span class="neo-step__num">4</span> Click on the edit button within the 'Medicare Details' box.
+{: .neo-step }
 
 ![](../assets/images/51025779592.png){ width="394" loading=lazy }
 
@@ -32,9 +36,11 @@ The ihi number is an optional identifier that should be inputted with the treatm
 
 You can input the patient's ihi number in the field marked below in the screenshot. The ihi number is used to identify the healthcare individual who received a vaccination. Please fill in this field to make sure all correct information can be sent and received.
 
-5\. Input the patient's ihi number in the marked box below.
+<span class="neo-step__num">5</span> Input the patient's ihi number in the marked box below.
+{: .neo-step }
 
-6\. Then, click on the 'save' button.
+<span class="neo-step__num">6</span> Then, click on the 'save' button.
+{: .neo-step }
 
 **![](../assets/images/51025708528.png){ width="572" loading=lazy }**
 

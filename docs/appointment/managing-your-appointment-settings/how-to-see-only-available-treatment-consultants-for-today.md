@@ -4,13 +4,15 @@
 
 This feature will allow you to only see the working consultants for today. This may declutter your appointment calendar and allow you to focus on just the appointments for today.
 
-1\. Click on the appointments tab on the left hand menu.
+<span class="neo-step__num">1</span> Click on the appointments tab on the left hand menu.
+{: .neo-step }
 
 ![](../../assets/images/51100985402.png){ loading=lazy }
 
 ## Going to the view option
 
-2\. Click on the View option drop down box.
+<span class="neo-step__num">2</span> Click on the View option drop down box.
+{: .neo-step }
 
 ![](../../assets/images/51100985888.png){ loading=lazy }
 
@@ -18,7 +20,8 @@ This feature will allow you to only see the working consultants for today. This 
 
 This view option is a mandatory requirement for this feature to work. You will not be able to use this feature for any other view options.
 
-3\. Click on the Consultant Day option.
+<span class="neo-step__num">3</span> Click on the Consultant Day option.
+{: .neo-step }
 
 ![](../../assets/images/51100985898.png){ loading=lazy }
 
@@ -26,10 +29,13 @@ This view option is a mandatory requirement for this feature to work. You will n
 
 It is important to select all treatment consultants first then also click on the checkbox to show the only available treatment consultants for this feature to properly show just the working consultants for today.
 
-4\. Click on the select all button within the filter button.
+<span class="neo-step__num">4</span> Click on the select all button within the filter button.
+{: .neo-step }
 
-5\. Click on the 'Show only available consultants' button.
+<span class="neo-step__num">5</span> Click on the 'Show only available consultants' button.
+{: .neo-step }
 
-6\. Click on the apply button.
+<span class="neo-step__num">6</span> Click on the apply button.
+{: .neo-step }
 
 ![](../../assets/images/51100986711.png){ loading=lazy }

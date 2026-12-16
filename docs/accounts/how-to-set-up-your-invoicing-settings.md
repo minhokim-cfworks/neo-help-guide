@@ -4,19 +4,22 @@
 
 There are various ways to customise your invoices in NEO so that you can show all the important information that you need.
 
-1\. From the left-hand menu, click on **Settings.**
+<span class="neo-step__num">1</span> From the left-hand menu, click on **Settings.**
+{: .neo-step }
 
 ![](../assets/images/51009550872.png){ loading=lazy }
 
 ## Going to the invoice defaults page
 
-2\. Click on the '**invoice defaults**' button from the accounts tile.
+<span class="neo-step__num">2</span> Click on the '**invoice defaults**' button from the accounts tile.
+{: .neo-step }
 
 ![](../assets/images/51009550870.png){ loading=lazy }
 
 ## Edit to the invoice defaults page
 
-3\. Click on the 'Edit' pencil and paper button.
+<span class="neo-step__num">3</span> Click on the 'Edit' pencil and paper button.
+{: .neo-step }
 
 ![](../assets/images/51009550873.png){ width="715" loading=lazy }
 
@@ -30,6 +33,7 @@ The following steps will explain what boxes are for:
 - **Clinic Marketing Message** = This message will be displayed above the operational message. If you have any marketing-related or general information that you want to show to the patients, input details here.
 - Change Image = This button will allow you to upload the Clinic Logo or an image of your choice that will be shown on the invoice
 
-4\. After filling in the relevant details you can press the 'Save' button.
+<span class="neo-step__num">4</span> After filling in the relevant details you can press the 'Save' button.
+{: .neo-step }
 
 ![](../assets/images/51136522678.png){ loading=lazy }

@@ -4,19 +4,22 @@
 
 ## Going to patients
 
-1\. From the left-hand menu, click on **Patients.**
+<span class="neo-step__num">1</span> From the left-hand menu, click on **Patients.**
+{: .neo-step }
 
 ![](../assets/images/51024143416.png){ width="156" loading=lazy }
 
 ## Selecting the patient
 
-2\. Click on the 'Eye' icon or the name of the patient.
+<span class="neo-step__num">2</span> Click on the 'Eye' icon or the name of the patient.
+{: .neo-step }
 
 ![](../assets/images/51024143492.png){ width="514" loading=lazy }
 
 ## Going to the Medicare tab
 
-3\. Click on the Medicare tab, once the patient is selected.
+<span class="neo-step__num">3</span> Click on the Medicare tab, once the patient is selected.
+{: .neo-step }
 
 ![](../assets/images/51024143557.png){ loading=lazy }
 
@@ -24,7 +27,8 @@
 
 The planned catch up date link is located at the bottom of the page within the tile named Australian Immunisation Register. Clicking on this link will prompt you with another popup screen in which you would have read the disclaimer and accept it, for NEO to activate with all the planned catch up dates.
 
-4\. Click on the link that is within the Australian Immunisation Register tile named ' Planned Catch Up Date'.
+<span class="neo-step__num">4</span> Click on the link that is within the Australian Immunisation Register tile named ' Planned Catch Up Date'.
+{: .neo-step }
 
 ![](../assets/images/51024143669.png){ loading=lazy }
 

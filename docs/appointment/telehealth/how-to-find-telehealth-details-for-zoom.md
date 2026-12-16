@@ -4,15 +4,17 @@ This page will show you how to find your telehealth details for Zoom. Once you f
 
 ## Go to Zoom and Log In
 
-1\. Log into Zoom via your preferred browser, <https://us04web.zoom.us/signin>
+<span class="neo-step__num">1</span> Log into Zoom via your preferred browser, <https://us04web.zoom.us/signin>
+{: .neo-step }
 
 ![](../../assets/images/51023836241.png){ loading=lazy }
 
-## Go to your profile page.
+## Go to your profile page
 
 If you are on the Zoom homepage, click on 'My Account' in the top right hand corner and you will be on your profile page.
 
-2\. If you are on the Zoom homepage, click on 'My Account' in the top right-hand corner and you will be on your profile page.
+<span class="neo-step__num">2</span> If you are on the Zoom homepage, click on 'My Account' in the top right-hand corner and you will be on your profile page.
+{: .neo-step }
 
 ## Go to the 'Meeting' section
 
@@ -21,6 +23,7 @@ The information you are after is in this section.
 - Personal Meeting ID: Telehealth Meeting URL
 - Host Key: Telehealth Meeting Password
 
-3\. Scroll down to the 'Meeting' Section to find the Personal Meeting ID and Host Key.
+<span class="neo-step__num">3</span> Scroll down to the 'Meeting' Section to find the Personal Meeting ID and Host Key.
+{: .neo-step }
 
 ![](../../assets/images/51023836663.png){ loading=lazy }

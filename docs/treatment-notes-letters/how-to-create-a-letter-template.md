@@ -14,7 +14,8 @@ This page will guide you on how to create a letter template. This template will 
 
 Creating a letter template means that you will be able to create letters for patients or consultants with your customised template. If you prefer to have your own customised template you will be able to copy over an existing template such as from Microsoft Office Word and then paste it onto the template. Or you can make it from scratch with our template maker.
 
-1\. Click on the create template button.
+<span class="neo-step__num">1</span> Click on the create template button.
+{: .neo-step }
 
 ![](../assets/images/51009668670.png){ loading=lazy }
 
@@ -26,6 +27,7 @@ Placeholders: Different types of options, where putting a placeholder within the
 
 Template: The template itself has many different options in which you can change the font, style, and colour. You can customise it to your liking!
 
-2\. Fill in the details: Name and Template then click on the 'Save button'.
+<span class="neo-step__num">2</span> Fill in the details: Name and Template then click on the 'Save button'.
+{: .neo-step }
 
 ![](../assets/images/51009668676.png){ loading=lazy }

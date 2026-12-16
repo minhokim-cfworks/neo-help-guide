@@ -4,15 +4,18 @@
 
 In order to setup patient confirmation/cancellations you must have a dedicated number through our provider. Please contact our support email and we can help you setup a number very easily.
 
-1\. Click on the 'Settings' button on the left hand side menu.
+<span class="neo-step__num">1</span> Click on the 'Settings' button on the left hand side menu.
+{: .neo-step }
 
 ![](../../assets/images/51114713244.png){ loading=lazy }
 
 ## Selecting the clinic
 
-2\. Click on the 'Clinics' button.
+<span class="neo-step__num">2</span> Click on the 'Clinics' button.
+{: .neo-step }
 
-3\. Select the relevant clinic.
+<span class="neo-step__num">3</span> Select the relevant clinic.
+{: .neo-step }
 
 ![](../../assets/images/51114713578.png){ loading=lazy }
 
@@ -24,9 +27,11 @@ You can either create a new reminder for telehealth or edit an existing reminder
 
 Note: You will need to contact us to get a fixed number for confirmation and cancellations to go through.
 
-4\. Click on the edit button.
+<span class="neo-step__num">4</span> Click on the edit button.
+{: .neo-step }
 
-5\. Click on the checkbox 'Confirm or Cancel'. Then click on the save button
+<span class="neo-step__num">5</span> Click on the checkbox 'Confirm or Cancel'. Then click on the save button
+{: .neo-step }
 
 ![](../../assets/images/51114713816.png){ loading=lazy }
 
@@ -44,6 +49,7 @@ The system will pick up the following letters for the appointments to be updated
 
 E.G. Hi [Patient] you have an appointment on [Appointment Date] at [Time]. To confirm reply with Yes or to cancel reply with No.
 
-6\. Once successfully editing the messaging settings, go to your appointment reminder settings and enter in a message so that your patients can respond accordingly.
+<span class="neo-step__num">6</span> Once successfully editing the messaging settings, go to your appointment reminder settings and enter in a message so that your patients can respond accordingly.
+{: .neo-step }
 
 ![](../../assets/images/51114714510.png){ width="718" loading=lazy }

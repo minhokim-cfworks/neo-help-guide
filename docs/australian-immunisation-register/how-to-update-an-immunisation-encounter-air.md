@@ -6,7 +6,8 @@
 
 You are able to update a patient's immunisation encounter after requesting the patients immunisation history through NEO. If you are not sure how to get to this stage, please [click here](how-to-view-and-request-the-patients-immunisation-information-from-air.md).
 
-5\. Click on the request link that is shown in the red box below.
+<span class="neo-step__num">5</span> Click on the request link that is shown in the red box below.
+{: .neo-step }
 
 ![](../assets/images/51024327483.png){ loading=lazy }**
 

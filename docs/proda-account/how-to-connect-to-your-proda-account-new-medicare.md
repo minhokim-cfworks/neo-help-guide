@@ -4,17 +4,21 @@
 
 Provider Digital Access known as PRODA is an online identity proofing and authentication management system administered by Services Australia used to link Medicare, NEO, and Your Organisation. You will need to create an account with PRODA and connect to the Medicare Online/ECLIPSE/DVA/AIR Service Provider. (Note - NEO does not currently provide ECLIPSE functions). For more information about PRODA please visit this link: <https://www.servicesaustralia.gov.au/organisations/business/services/proda-provider-digital-access>.
 
-1\. <https://proda.humanservices.gov.au/prodalogin/pages/public/login.jsf?TAM_OP=login&USER>
+<span class="neo-step__num">1</span> <https://proda.humanservices.gov.au/prodalogin/pages/public/login.jsf?TAM_OP=login&USER>
+{: .neo-step }
 
-## Register your Organisation (Clinic) with PRODA.
+## Register your Organisation (Clinic) with PRODA
 
 After successfully creating an account with PRODA and authenticating your account, you will need to create your Organisation (Clinic) within PRODA.
 
-2\. Click on the Organisation button on the top right hand.
+<span class="neo-step__num">2</span> Click on the Organisation button on the top right hand.
+{: .neo-step }
 
-3\. Fill in the clinic's relevant details then click on the 'Submit' button.
+<span class="neo-step__num">3</span> Fill in the clinic's relevant details then click on the 'Submit' button.
+{: .neo-step }
 
-4\. You will then need to Verify the organisation with a verification code. Please complete this process to proceed to the next step.
+<span class="neo-step__num">4</span> You will then need to Verify the organisation with a verification code. Please complete this process to proceed to the next step.
+{: .neo-step }
 
 ![](../assets/images/51019239175.png){ loading=lazy }
 
@@ -24,15 +28,20 @@ After successfully creating an account with PRODA and authenticating your accoun
 
 This step allows your organisation to communicate with Medicare.
 
-5\. Select your organisation and then click 'Service Provider'.
+<span class="neo-step__num">5</span> Select your organisation and then click 'Service Provider'.
+{: .neo-step }
 
-6\. Click the 'Add Service Provider' button.
+<span class="neo-step__num">6</span> Click the 'Add Service Provider' button.
+{: .neo-step }
 
-7\. Select 'Medicare Online/ECLIPSE/DVA/AIR'.
+<span class="neo-step__num">7</span> Select 'Medicare Online/ECLIPSE/DVA/AIR'.
+{: .neo-step }
 
-8\. Click the 'Add Service Provider' button.
+<span class="neo-step__num">8</span> Click the 'Add Service Provider' button.
+{: .neo-step }
 
-9\. Accept the Terms and Conditions and click 'Accept'.
+<span class="neo-step__num">9</span> Accept the Terms and Conditions and click 'Accept'.
+{: .neo-step }
 
 ![](../assets/images/51026657118.png){ width="590" loading=lazy }
 
@@ -42,11 +51,14 @@ This step allows your organisation to communicate with Medicare.
 
 **![](../assets/images/51026663284.png){ width="584" loading=lazy }**
 
-10\. Click on the 'No' checkbox for the PKI Site certificate.
+<span class="neo-step__num">10</span> Click on the 'No' checkbox for the PKI Site certificate.
+{: .neo-step }
 
-11\. [Click here: to Find your Clinic's Minor ID](../setting-up-your-neo-account/how-to-find-the-location-minor-id.md).
+<span class="neo-step__num">11</span> [Click here: to Find your Clinic's Minor ID](../setting-up-your-neo-account/how-to-find-the-location-minor-id.md).
+{: .neo-step }
 
-12\. Then the click Next and follow the prompts.
+<span class="neo-step__num">12</span> Then the click Next and follow the prompts.
+{: .neo-step }
 
 ![](../assets/images/51026668404.png){ loading=lazy }
 
@@ -54,11 +66,14 @@ This step allows your organisation to communicate with Medicare.
 
 This step creates a virtual device within PRODA to allow communication between Medicare and NEO on behalf of your organisation. During this step, credentials are created within PRODA which must be entered into your NEO account.
 
-13\. Select the organisation.
+<span class="neo-step__num">13</span> Select the organisation.
+{: .neo-step }
 
-14\. Then Click on the Register New B2B Device. (Then name the Device E.G. NEO Practice Management)
+<span class="neo-step__num">14</span> Then Click on the Register New B2B Device. (Then name the Device E.G. NEO Practice Management)
+{: .neo-step }
 
-15\. Once clicking on 'Register Device', there will be 3 sections in which have to be saved separately. This is crucial as these numbers and letters will disappear when you go out of the webpage. (So please write this down somewhere, or you will have to repeat this step).
+<span class="neo-step__num">15</span> Once clicking on 'Register Device', there will be 3 sections in which have to be saved separately. This is crucial as these numbers and letters will disappear when you go out of the webpage. (So please write this down somewhere, or you will have to repeat this step).
+{: .neo-step }
 
 ![](../assets/images/51019241552.png){ width="545" loading=lazy }
 
@@ -68,17 +83,21 @@ This step creates a virtual device within PRODA to allow communication between M
 
 \* Make sure to enter the codes that are on your webpage, not the ones in this image\*
 
-## Entering the codes into NEO.
+## Entering the codes into NEO
 
 Now after writing down the activation code and RA codes, it's time to enter these onto NEO so that they are connected and you are able to make Medicare claims (New Technical Changes from Medicare).
 
-16\. Click on the Settings button the left hand Menu (NEO).
+<span class="neo-step__num">16</span> Click on the Settings button the left hand Menu (NEO).
+{: .neo-step }
 
-17\. Click on the Medicare button within the Integration tile. Then Click on the Connect Button.
+<span class="neo-step__num">17</span> Click on the Medicare button within the Integration tile. Then Click on the Connect Button.
+{: .neo-step }
 
-18\. Fill in the details that you have written down from PRODA. Refer to the image below to see which code goes into which box.
+<span class="neo-step__num">18</span> Fill in the details that you have written down from PRODA. Refer to the image below to see which code goes into which box.
+{: .neo-step }
 
-19\. Then click on the 'Save' button.
+<span class="neo-step__num">19</span> Then click on the 'Save' button.
+{: .neo-step }
 
 ![](../assets/images/51019243143.png){ width="151" loading=lazy }
 
