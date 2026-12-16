@@ -1,0 +1,74 @@
+site_name: NEO Help Centre
+site_description: Guides, answers and support for NEO.
+# Set this once the final address is known, e.g. https://help.cfworks.com.au/
+# site_url: https://help.cfworks.com.au/
+
+theme:
+  name: material
+  custom_dir: overrides
+  language: en
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  icon:
+    logo: material/lifebuoy
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - toc:
+      permalink: true
+
+extra:
+  # ---------------------------------------------------------------
+  # SUPPORT SETTINGS — fill these in, then commit.
+  # ---------------------------------------------------------------
+  # The support email lives in docs/contact/index.md (search for TODO).
+  #
+  # Tawk.to live chat. Leave both blank to hide the chat widget.
+  # Find them in Tawk.to: Administration > Channels > Chat Widget.
+  # The widget link looks like https://embed.tawk.to/<PROPERTY_ID>/<WIDGET_ID>
+  tawk_property_id: ""   # TODO: paste PROPERTY_ID
+  tawk_widget_id: ""     # TODO: paste WIDGET_ID (often "default")
+  # ---------------------------------------------------------------
+  generator: false
+
+copyright: Copyright &copy; CF Works
+
+nav:
+  - Home: index.md
+  - Getting started:
+      - getting-started/index.md
+      - First steps: getting-started/first-steps.md
+  - FAQ: faq/index.md
+  - Contact support: contact/index.md
