@@ -216,3 +216,14 @@
   /* On small screens the logo moves into the menu, so spell out the name */
   .md-header__title .md-header__topic:first-child .md-ellipsis::after { content: "NEO Help Centre"; color: var(--neo-ink); border-left: 0; padding-left: 0; font-weight: 700; }
 }
+
+/* ---------- Home vs article pages ---------- */
+/* No heading-link marker (¶) on the home page sections */
+.neo-hero .headerlink, .neo-section .headerlink, .neo-cta .headerlink { display: none; }
+
+/* Home page: the big hero search replaces the header search.
+   The header search stays in the page so the hero can still open the search overlay. */
+body:has(.neo-hero) [data-md-toggle="search"]:not(:checked) ~ .md-header .md-search,
+body:has(.neo-hero) [data-md-toggle="search"]:not(:checked) ~ .md-header label.md-header__button[for="__search"] {
+  visibility: hidden;
+}

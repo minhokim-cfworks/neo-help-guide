@@ -129,5 +129,5 @@ hide:
 <h2>Still need help?</h2>
 <p>Email our support team at <a href="mailto:support@neoclaiming.com.au">support@neoclaiming.com.au</a> and we'll get back to you.</p>
 </div>
-<a class="neo-cta__button" href="contact/">Contact support</a>
+<a class="neo-cta__button" href="mailto:support@neoclaiming.com.au">Email support</a>
 </section>
