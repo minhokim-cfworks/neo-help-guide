@@ -227,3 +227,14 @@ body:has(.neo-hero) [data-md-toggle="search"]:not(:checked) ~ .md-header .md-sea
 body:has(.neo-hero) [data-md-toggle="search"]:not(:checked) ~ .md-header label.md-header__button[for="__search"] {
   visibility: hidden;
 }
+
+/* Sidebar shows only the current category (navigation.tabs), but the tab bar itself is hidden:
+   the home page cards and the breadcrumb-style category pages do that job. */
+.md-tabs { display: none; }
+@media screen and (min-width: 76.25em) {
+  /* Category name above its article list */
+  .md-sidebar--primary .md-nav--lifted > .md-nav__list > .md-nav__item--active > .md-nav__link {
+    font-size: .8rem; font-weight: 700; color: var(--neo-ink); margin: 0 0 .4rem; padding: .3rem .5rem;
+    background: var(--md-default-bg-color); box-shadow: 0 0 .4rem .4rem var(--md-default-bg-color); z-index: 1;
+  }
+}
